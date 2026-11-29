@@ -1,8 +1,8 @@
 {
   "kind": "daily",
   "period": "2026-11-29",
-  "start": "2026-11-28T13:57:49.376322+00:00",
-  "end": "2026-11-29T13:57:49.376322+00:00",
+  "start": "2026-11-28T14:42:12.903649+00:00",
+  "end": "2026-11-29T14:42:12.903649+00:00",
   "timezone": "Europe/Amsterdam",
   "synthetic": false,
   "items": [
@@ -606,6 +606,101 @@
       "included": false
     },
     {
+      "cluster_id": "f5da9e15c2fe7add162c6f56",
+      "headline": "Webz.io launches self-service dark web monitoring APIs with pay-as-you-go pricing",
+      "summary": "Webz.io has released five self-service APIs that let security teams search dark web sources. The APIs look for breached accounts, stolen session cookies, exposed API keys and underground discussions about an organization. Pricing is pay-as-you-go and includes a small amount of free credit each month.",
+      "category": "vendor_product",
+      "importance": "low",
+      "importance_rationale": "This is a product launch with no new vulnerability, incident or threat, so it does not raise operational risk.",
+      "location_relevance": {
+        "US": 20,
+        "Europe": 20,
+        "MEA": 20,
+        "Other": 20
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 10,
+        "telecommunications": 10,
+        "private_banking": 15,
+        "investment_management": 12,
+        "government": 10,
+        "retail_banking": 15,
+        "global_it_services": 15,
+        "logistics": 10,
+        "industrial_manufacturing": 10,
+        "automotive": 10
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 25,
+        "devsecops": 10,
+        "siem_detection": 20,
+        "iam_pam": 25,
+        "email_phishing": 5,
+        "data_protection_dlp": 20,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 25,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "No detection content applies. Our assessment is that dark web data feeds can add context to identity and credential-exposure monitoring.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action is needed. Teams that already track credential exposure can test the APIs against their current threat-intelligence sources.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+          "source": "BleepingComputer",
+          "published": "2026-11-29T14:20:29+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a product launch with no new vulnerability, incident or threat, so it does not raise operational risk.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 17.25,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 3.0,
+        "industry": 1.5,
+        "practice": 3.75,
+        "weighted_total": 17.25,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
       "cluster_id": "dd05f6b63cb654859afd2830",
       "headline": "Blog post argues code-generated AI illustrations beat dedicated image models",
       "summary": "An opinion post argues that recent LLMs can produce editable images by writing code such as SVG, and that these are often more useful than output from bitmap image models. The post covers design workflows and has no security content.",
@@ -800,7 +895,7 @@
     "critical": 1,
     "high": 1,
     "medium": 2,
-    "low": 4
+    "low": 5
   },
   "unclassified": 0,
   "duplicates_removed": 0,
@@ -816,12 +911,12 @@
     ]
   },
   "regulations": {},
-  "other_count": 4,
+  "other_count": 5,
   "source_health": {
-    "at": "2026-11-29T13:57:49.376322+00:00",
+    "at": "2026-11-29T14:42:12.903649+00:00",
     "enabled": 41,
     "failures": 2,
-    "new": 12,
+    "new": 1,
     "updated": 0,
     "sources": [
       {
@@ -832,7 +927,7 @@
       {
         "name": "BleepingComputer",
         "ok": true,
-        "new": 2
+        "new": 1
       },
       {
         "name": "Ars Technica Security",
@@ -842,17 +937,17 @@
       {
         "name": "Help Net Security",
         "ok": true,
-        "new": 1
+        "new": 0
       },
       {
         "name": "SecurityWeek",
         "ok": true,
-        "new": 1
+        "new": 0
       },
       {
         "name": "Dark Reading",
         "ok": true,
-        "new": 2
+        "new": 0
       },
       {
         "name": "Infosecurity Magazine",
@@ -920,7 +1015,7 @@
       {
         "name": "Simon Willison (prompt injection)",
         "ok": true,
-        "new": 2
+        "new": 0
       },
       {
         "name": "Socket.dev Blog",
@@ -930,7 +1025,7 @@
       {
         "name": "SANS ISC",
         "ok": true,
-        "new": 3
+        "new": 0
       },
       {
         "name": "CISA IT Advisories",
@@ -1041,11 +1136,7 @@
       {
         "name": "Amazon Linux Security Center",
         "ok": true,
-        "new": 1,
-        "entries": 36053,
-        "invalid": 0,
-        "future": 0,
-        "ignored": 2
+        "new": 0
       },
       {
         "name": "Anthropic Research",
