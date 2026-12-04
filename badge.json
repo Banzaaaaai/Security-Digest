@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "label": "secdigest",
-  "message": "success · 2026-11-30",
-  "color": "brightgreen",
+  "message": "failure · 2026-12-04",
+  "color": "red",
   "namedLogo": "github-actions"
 }
