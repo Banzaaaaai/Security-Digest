@@ -33244,5 +33244,438 @@
     "estimated_usd": 2.237122,
     "email_type": "failure",
     "email_sent": true
+  },
+  {
+    "timestamp": "2026-12-05T13:59:46.678216+00:00",
+    "status": "success",
+    "stage": "retention",
+    "emails": [
+      {
+        "email_type": "daily",
+        "email_sent": true
+      }
+    ],
+    "synthetic": false,
+    "ingestion": {
+      "at": "2026-12-05T13:59:46.955686+00:00",
+      "enabled": 41,
+      "failures": 3,
+      "new": 85,
+      "updated": 0,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "ok": true,
+          "new": 11
+        },
+        {
+          "name": "BleepingComputer",
+          "ok": true,
+          "new": 10
+        },
+        {
+          "name": "Ars Technica Security",
+          "ok": true,
+          "new": 1
+        },
+        {
+          "name": "Help Net Security",
+          "ok": true,
+          "new": 9
+        },
+        {
+          "name": "SecurityWeek",
+          "ok": true,
+          "new": 8
+        },
+        {
+          "name": "Dark Reading",
+          "ok": true,
+          "new": 5
+        },
+        {
+          "name": "Infosecurity Magazine",
+          "ok": true,
+          "new": 4
+        },
+        {
+          "name": "Cybersecurity Dive",
+          "ok": true,
+          "new": 2
+        },
+        {
+          "name": "KrebsOnSecurity",
+          "ok": true,
+          "new": 0
+        },
+        {
+          "name": "The Record",
+          "ok": true,
+          "new": 5
+        },
+        {
+          "name": "CyberScoop",
+          "ok": true,
+          "new": 3
+        },
+        {
+          "name": "Schneier on Security",
+          "ok": true,
+          "new": 2
+        },
+        {
+          "name": "Microsoft Security Blog",
+          "ok": true,
+          "new": 0
+        },
+        {
+          "name": "Unit 42",
+          "ok": true,
+          "new": 0
+        },
+        {
+          "name": "Cisco Talos",
+          "ok": true,
+          "new": 0
+        },
+        {
+          "name": "CISA OT Advisories",
+          "ok": true,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 217,
+          "failed": 0
+        },
+        {
+          "name": "Claroty Team82",
+          "ok": true,
+          "new": 0
+        },
+        {
+          "name": "OWASP GenAI Security Project",
+          "ok": true,
+          "new": 0
+        },
+        {
+          "name": "Simon Willison (prompt injection)",
+          "ok": true,
+          "new": 4
+        },
+        {
+          "name": "Socket.dev Blog",
+          "ok": true,
+          "new": 1
+        },
+        {
+          "name": "SANS ISC",
+          "ok": true,
+          "new": 1
+        },
+        {
+          "name": "CISA IT Advisories",
+          "ok": false,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 35,
+          "failed": 1,
+          "failed_advisories": [
+            {
+              "status": "failed",
+              "advisory_id": "VA-26-274-03",
+              "error": "HTTPStatusError",
+              "http_status": 404
+            }
+          ],
+          "error": "Invalid or unavailable ROLIE/CSAF data; failed documents will be retried"
+        },
+        {
+          "name": "CISA Vulnerability Advisories",
+          "ok": true,
+          "new": 0,
+          "updated": 0,
+          "unchanged": 6,
+          "failed": 0
+        },
+        {
+          "name": "MSRC Update Guide",
+          "ok": true,
+          "new": 1
+        },
+        {
+          "name": "CERT-EU Security Advisories",
+          "ok": true,
+          "new": 0
+        },
+        {
+          "name": "CERT-EU Threat Intelligence",
+          "ok": true,
+          "new": 0
+        },
+        {
+          "name": "Security.NL",
+          "ok": true,
+          "new": 15
+        },
+        {
+          "name": "Contagio",
+          "ok": true,
+          "new": 0
+        },
+        {
+          "name": "GitHub Security Blog",
+          "ok": true,
+          "new": 0
+        },
+        {
+          "name": "Google Project Zero",
+          "ok": true,
+          "new": 0
+        },
+        {
+          "name": "GreyNoise Blog",
+          "ok": true,
+          "new": 1
+        },
+        {
+          "name": "GreyNoise Labs",
+          "ok": true,
+          "new": 0
+        },
+        {
+          "name": "Metasploit Blog",
+          "ok": true,
+          "new": 0
+        },
+        {
+          "name": "Qualys Vulnerabilities and Threat Research",
+          "ok": true,
+          "new": 0
+        },
+        {
+          "name": "ReversingLabs Blog",
+          "ok": true,
+          "new": 1
+        },
+        {
+          "name": "Qualys ThreatPROTECT",
+          "ok": true,
+          "new": 0
+        },
+        {
+          "name": "Seebug Vulnerabilities",
+          "ok": false,
+          "new": 0,
+          "error": "ValueError"
+        },
+        {
+          "name": "Censys Blog",
+          "ok": true,
+          "new": 0
+        },
+        {
+          "name": "Shodan Blog",
+          "ok": true,
+          "new": 0
+        },
+        {
+          "name": "Amazon Linux Security Center",
+          "ok": false,
+          "new": 0,
+          "error": "ValueError"
+        },
+        {
+          "name": "Anthropic Research",
+          "ok": true,
+          "new": 1,
+          "entries": 24,
+          "invalid": 0,
+          "future": 0,
+          "ignored": 0
+        }
+      ]
+    },
+    "enrichment_warnings": [],
+    "classification": {
+      "classified": 45,
+      "usage": [
+        {
+          "model": "claude-opus-5-5",
+          "input_tokens": 1071,
+          "output_tokens": 5372,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 13990,
+          "estimated_usd": 0.181674,
+          "batch": false
+        },
+        {
+          "model": "claude-opus-5-5",
+          "input_tokens": 1159,
+          "output_tokens": 4949,
+          "cache_read_input_tokens": 13990,
+          "cache_creation_input_tokens": 0,
+          "estimated_usd": 0.106414,
+          "batch": false
+        },
+        {
+          "model": "claude-opus-5-5",
+          "input_tokens": 1479,
+          "output_tokens": 5255,
+          "cache_read_input_tokens": 13990,
+          "cache_creation_input_tokens": 0,
+          "estimated_usd": 0.113814,
+          "batch": false
+        },
+        {
+          "model": "claude-opus-5-5",
+          "input_tokens": 1238,
+          "output_tokens": 5238,
+          "cache_read_input_tokens": 13990,
+          "cache_creation_input_tokens": 0,
+          "estimated_usd": 0.11251,
+          "batch": false
+        },
+        {
+          "model": "claude-opus-5-5",
+          "input_tokens": 1567,
+          "output_tokens": 5255,
+          "cache_read_input_tokens": 13990,
+          "cache_creation_input_tokens": 0,
+          "estimated_usd": 0.114166,
+          "batch": false
+        },
+        {
+          "model": "claude-opus-5-5",
+          "input_tokens": 1750,
+          "output_tokens": 5176,
+          "cache_read_input_tokens": 13990,
+          "cache_creation_input_tokens": 0,
+          "estimated_usd": 0.113318,
+          "batch": false
+        },
+        {
+          "model": "claude-opus-5-5",
+          "input_tokens": 2059,
+          "output_tokens": 5252,
+          "cache_read_input_tokens": 13990,
+          "cache_creation_input_tokens": 0,
+          "estimated_usd": 0.116074,
+          "batch": false
+        },
+        {
+          "model": "claude-opus-5-5",
+          "input_tokens": 1251,
+          "output_tokens": 5095,
+          "cache_read_input_tokens": 13990,
+          "cache_creation_input_tokens": 0,
+          "estimated_usd": 0.109702,
+          "batch": false
+        },
+        {
+          "model": "claude-opus-5-5",
+          "input_tokens": 1365,
+          "output_tokens": 5289,
+          "cache_read_input_tokens": 13990,
+          "cache_creation_input_tokens": 0,
+          "estimated_usd": 0.114038,
+          "batch": false
+        }
+      ]
+    },
+    "period": "2026-12-05",
+    "counts": {
+      "critical": 3,
+      "high": 10,
+      "medium": 17,
+      "low": 16
+    },
+    "items": 46,
+    "duplicates_removed": 0,
+    "duration_s": 441.89,
+    "usage": [
+      {
+        "model": "claude-opus-5-5",
+        "input_tokens": 1071,
+        "output_tokens": 5372,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 13990,
+        "estimated_usd": 0.181674,
+        "batch": false
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input_tokens": 1159,
+        "output_tokens": 4949,
+        "cache_read_input_tokens": 13990,
+        "cache_creation_input_tokens": 0,
+        "estimated_usd": 0.106414,
+        "batch": false
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input_tokens": 1479,
+        "output_tokens": 5255,
+        "cache_read_input_tokens": 13990,
+        "cache_creation_input_tokens": 0,
+        "estimated_usd": 0.113814,
+        "batch": false
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input_tokens": 1238,
+        "output_tokens": 5238,
+        "cache_read_input_tokens": 13990,
+        "cache_creation_input_tokens": 0,
+        "estimated_usd": 0.11251,
+        "batch": false
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input_tokens": 1567,
+        "output_tokens": 5255,
+        "cache_read_input_tokens": 13990,
+        "cache_creation_input_tokens": 0,
+        "estimated_usd": 0.114166,
+        "batch": false
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input_tokens": 1750,
+        "output_tokens": 5176,
+        "cache_read_input_tokens": 13990,
+        "cache_creation_input_tokens": 0,
+        "estimated_usd": 0.113318,
+        "batch": false
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input_tokens": 2059,
+        "output_tokens": 5252,
+        "cache_read_input_tokens": 13990,
+        "cache_creation_input_tokens": 0,
+        "estimated_usd": 0.116074,
+        "batch": false
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input_tokens": 1251,
+        "output_tokens": 5095,
+        "cache_read_input_tokens": 13990,
+        "cache_creation_input_tokens": 0,
+        "estimated_usd": 0.109702,
+        "batch": false
+      },
+      {
+        "model": "claude-opus-5-5",
+        "input_tokens": 1365,
+        "output_tokens": 5289,
+        "cache_read_input_tokens": 13990,
+        "cache_creation_input_tokens": 0,
+        "estimated_usd": 0.114038,
+        "batch": false
+      }
+    ],
+    "estimated_usd": 1.08171,
+    "email_type": "daily",
+    "email_sent": true
   }
 ]
