@@ -1,8 +1,8 @@
 {
   "kind": "daily",
   "period": "2026-12-05",
-  "start": "2026-12-04T13:59:46.955686+00:00",
-  "end": "2026-12-05T13:59:46.955686+00:00",
+  "start": "2026-12-04T14:51:23.346790+00:00",
+  "end": "2026-12-05T14:51:23.346790+00:00",
   "timezone": "Europe/Amsterdam",
   "synthetic": false,
   "items": [
@@ -448,104 +448,6 @@
       "included": true
     },
     {
-      "cluster_id": "b65fabbb66181072e1f250bc",
-      "headline": "Researchers report Iran-linked actor renewing attacks on water and energy utilities",
-      "summary": "Researchers say an Iran-linked threat actor has started targeting water and energy utilities again. They also say the group has expanded its capabilities. The source does not name the actor or list specific victims, regions or techniques.",
-      "category": "apt_nation_state",
-      "importance": "high",
-      "importance_rationale": "A nation-state campaign against critical infrastructure. Target regions are not confirmed, so this is rated high rather than critical.",
-      "location_relevance": {
-        "US": 75,
-        "Europe": 50,
-        "MEA": 65,
-        "Other": 35
-      },
-      "countries_mentioned": [],
-      "industry_relevance": {
-        "energy_services": 95,
-        "telecommunications": 20,
-        "private_banking": 5,
-        "investment_management": 5,
-        "government": 50,
-        "retail_banking": 5,
-        "global_it_services": 20,
-        "logistics": 15,
-        "industrial_manufacturing": 45,
-        "automotive": 5
-      },
-      "practice_area_relevance": {
-        "zero_trust_cloud": 25,
-        "vuln_exposure_mgmt": 55,
-        "devsecops": 5,
-        "siem_detection": 65,
-        "iam_pam": 40,
-        "email_phishing": 25,
-        "data_protection_dlp": 15,
-        "ot_ics": 90,
-        "grc_audit": 30,
-        "security_automation": 20,
-        "ai_governance": 0
-      },
-      "affected_technologies": [],
-      "cves": [],
-      "threat_actors": [],
-      "regulations": [],
-      "attack_techniques": [],
-      "detection_refs": [],
-      "detection_coverage_note": "Our assessment: OT network monitoring and checks on internet-exposed HMIs and PLCs are the main ways to detect this. The source gives no specific indicators or techniques.",
-      "related_case_studies": [
-        "securing-offshore-operations",
-        "zero-trust-at-enterprise-scale"
-      ],
-      "business_signal": {
-        "present": false,
-        "type": "sector_campaign",
-        "sector": "energy_services",
-        "region": "US",
-        "rationale": ""
-      },
-      "recommended_action": "Utilities should find internet-exposed OT devices and remove or restrict them, change any default credentials, and check OT monitoring. Update this response once researchers publish more details.",
-      "confidence": 0.6,
-      "sources": [
-        {
-          "url": "https://www.cybersecuritydive.com/news/iran-cyberattacks-water-energy/876333/",
-          "source": "Cybersecurity Dive",
-          "published": "2026-12-04T14:00:00+00:00",
-          "date_inferred": false
-        }
-      ],
-      "overrides": [],
-      "model_importance": "high",
-      "model_importance_rationale": "A nation-state campaign against critical infrastructure. Target regions are not confirmed, so this is rated high rather than critical.",
-      "watch_tech": [],
-      "cve_details": {},
-      "risk_evidence": {
-        "exploitation_reported": [],
-        "rce": [],
-        "critical_flaw": [],
-        "emergency_patch": [],
-        "public_poc": [],
-        "supply_chain_compromise": [],
-        "certificate_compromise": [],
-        "worldwide": []
-      },
-      "exposure_scope": "Source-specific or unestablished",
-      "independent_sources_24h": 1,
-      "priority": 79.25,
-      "priority_breakdown": {
-        "importance": 45.0,
-        "location": 11.25,
-        "industry": 9.5,
-        "practice": 13.5,
-        "weighted_total": 79.25,
-        "severity_band": [
-          65,
-          84.99
-        ]
-      },
-      "included": true
-    },
-    {
       "cluster_id": "8c9e07c24d82057aadb23fb3",
       "headline": "JetBrains fixes critical TeamCity On-Premises authentication bypass enabling build agent impersonation",
       "summary": "JetBrains patched CVE-2026-136858 (CVSS 9.1) in TeamCity On-Premises. An unauthenticated attacker who can reach the server could impersonate build agents, intercept builds, steal the secrets passed to them and tamper with artifacts. The sources do not report any exploitation in the wild.",
@@ -772,116 +674,6 @@
         "industry": 6.5,
         "practice": 13.5,
         "weighted_total": 78.5,
-        "severity_band": [
-          65,
-          84.99
-        ]
-      },
-      "included": true
-    },
-    {
-      "cluster_id": "ab8d41dff1d0d80fe50a7b92",
-      "headline": "Cato Networks reports three zero-click 'ReLeak' flaws in Microsoft 365 Copilot",
-      "summary": "Cato Networks researchers report three new zero-click vulnerabilities in Microsoft 365 Copilot and have named them ReLeak. The report follows the EchoLeak findings from about a year ago. The source does not mention exploitation in the wild, CVEs or a patch status.",
-      "category": "vulnerability",
-      "importance": "high",
-      "importance_rationale": "Zero-click flaws in a widely deployed enterprise AI assistant. No exploitation has been reported.",
-      "location_relevance": {
-        "US": 85,
-        "Europe": 85,
-        "MEA": 85,
-        "Other": 85
-      },
-      "countries_mentioned": [],
-      "industry_relevance": {
-        "energy_services": 50,
-        "telecommunications": 50,
-        "private_banking": 55,
-        "investment_management": 55,
-        "government": 55,
-        "retail_banking": 55,
-        "global_it_services": 60,
-        "logistics": 50,
-        "industrial_manufacturing": 50,
-        "automotive": 50
-      },
-      "practice_area_relevance": {
-        "zero_trust_cloud": 50,
-        "vuln_exposure_mgmt": 60,
-        "devsecops": 15,
-        "siem_detection": 40,
-        "iam_pam": 25,
-        "email_phishing": 45,
-        "data_protection_dlp": 80,
-        "ot_ics": 0,
-        "grc_audit": 30,
-        "security_automation": 10,
-        "ai_governance": 90
-      },
-      "affected_technologies": [
-        "Microsoft 365",
-        "Microsoft 365 Copilot"
-      ],
-      "cves": [],
-      "threat_actors": [],
-      "regulations": [],
-      "attack_techniques": [],
-      "detection_refs": [],
-      "detection_coverage_note": "Our assessment: zero-click prompt injection is hard to catch with standard detections. Copilot audit logs and Purview DLP may give partial visibility.",
-      "related_case_studies": [],
-      "business_signal": {
-        "present": false,
-        "type": "technology_shift",
-        "sector": "global_it_services",
-        "region": "Other",
-        "rationale": ""
-      },
-      "recommended_action": "Check whether Microsoft has released fixes. Review what data Copilot can access and how sensitivity labels apply to it, and enable Copilot audit logging.",
-      "confidence": 0.6,
-      "sources": [
-        {
-          "url": "https://www.infosecurity-magazine.com/news/releak-vulnerabilities-microsoft/",
-          "source": "Infosecurity Magazine",
-          "published": "2026-12-04T14:10:00+00:00",
-          "date_inferred": false
-        }
-      ],
-      "overrides": [
-        "Global deployment applicability: every region 85%; cross-industry relevance at least 50%"
-      ],
-      "model_importance": "high",
-      "model_importance_rationale": "Zero-click flaws in a widely deployed enterprise AI assistant. No exploitation has been reported.",
-      "watch_tech": [
-        {
-          "name": "Microsoft 365",
-          "aliases": [
-            "Office 365",
-            "M365"
-          ],
-          "cross_industry": true,
-          "vendor": "microsoft"
-        }
-      ],
-      "cve_details": {},
-      "risk_evidence": {
-        "exploitation_reported": [],
-        "rce": [],
-        "critical_flaw": [],
-        "emergency_patch": [],
-        "public_poc": [],
-        "supply_chain_compromise": [],
-        "certificate_compromise": [],
-        "worldwide": []
-      },
-      "exposure_scope": "Globally deployed watch technology",
-      "independent_sources_24h": 1,
-      "priority": 77.25,
-      "priority_breakdown": {
-        "importance": 45.0,
-        "location": 12.75,
-        "industry": 6.0,
-        "practice": 13.5,
-        "weighted_total": 77.25,
         "severity_band": [
           65,
           84.99
@@ -1706,105 +1498,6 @@
       "included": true
     },
     {
-      "cluster_id": "90b4682e71474227735183ed",
-      "headline": "US agencies and experts urge faster post-quantum crypto migration amid unclear AI-found weaknesses",
-      "summary": "US government agencies, tech companies and security experts warn of new weaknesses in widely used encryption standards and say AI helped find them. They are urging faster migration to post-quantum cryptography. The details of the weaknesses are still unclear.",
-      "category": "regulation_policy",
-      "importance": "medium",
-      "importance_rationale": "Guidance-level pressure with no confirmed technical details or binding deadlines.",
-      "location_relevance": {
-        "US": 80,
-        "Europe": 50,
-        "MEA": 45,
-        "Other": 45
-      },
-      "countries_mentioned": [
-        "US"
-      ],
-      "industry_relevance": {
-        "energy_services": 40,
-        "telecommunications": 50,
-        "private_banking": 50,
-        "investment_management": 50,
-        "government": 65,
-        "retail_banking": 50,
-        "global_it_services": 50,
-        "logistics": 40,
-        "industrial_manufacturing": 40,
-        "automotive": 40
-      },
-      "practice_area_relevance": {
-        "zero_trust_cloud": 30,
-        "vuln_exposure_mgmt": 35,
-        "devsecops": 30,
-        "siem_detection": 5,
-        "iam_pam": 25,
-        "email_phishing": 0,
-        "data_protection_dlp": 50,
-        "ot_ics": 10,
-        "grc_audit": 55,
-        "security_automation": 10,
-        "ai_governance": 30
-      },
-      "affected_technologies": [
-        "cryptographic standards"
-      ],
-      "cves": [],
-      "threat_actors": [],
-      "regulations": [],
-      "attack_techniques": [],
-      "detection_refs": [],
-      "detection_coverage_note": "Detection does not apply here. This is a cryptographic agility and migration issue.",
-      "related_case_studies": [],
-      "business_signal": {
-        "present": false,
-        "type": "technology_shift",
-        "sector": "government",
-        "region": "US",
-        "rationale": ""
-      },
-      "recommended_action": "Build an inventory of where cryptography is used and start planning a post-quantum migration. Treat the reported weaknesses as unverified until details are published.",
-      "confidence": 0.5,
-      "sources": [
-        {
-          "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-          "source": "Dark Reading",
-          "published": "2026-12-04T14:14:58+00:00",
-          "date_inferred": false
-        }
-      ],
-      "overrides": [],
-      "model_importance": "medium",
-      "model_importance_rationale": "Guidance-level pressure with no confirmed technical details or binding deadlines.",
-      "watch_tech": [],
-      "cve_details": {},
-      "risk_evidence": {
-        "exploitation_reported": [],
-        "rce": [],
-        "critical_flaw": [],
-        "emergency_patch": [],
-        "public_poc": [],
-        "supply_chain_compromise": [],
-        "certificate_compromise": [],
-        "worldwide": []
-      },
-      "exposure_scope": "Source-specific or unestablished",
-      "independent_sources_24h": 1,
-      "priority": 53.75,
-      "priority_breakdown": {
-        "importance": 27.0,
-        "location": 12.0,
-        "industry": 6.5,
-        "practice": 8.25,
-        "weighted_total": 53.75,
-        "severity_band": [
-          35,
-          64.99
-        ]
-      },
-      "included": true
-    },
-    {
       "cluster_id": "d683d40c566b285c7e42a2e3",
       "headline": "Chrome to stop trusting ECDSA P-256 CA certificates in March 2027 as part of its post-quantum shift",
       "summary": "Google says Chrome will stop trusting certificates issued by certificate authorities that use ECDSA P-256 keys, starting in March 2027. The change is part of a faster move to post-quantum cryptography. Organisations whose certificate chains rely on affected CAs may need to replace them.",
@@ -2095,103 +1788,6 @@
         "industry": 5.5,
         "practice": 9.75,
         "weighted_total": 51.25,
-        "severity_band": [
-          35,
-          64.99
-        ]
-      },
-      "included": true
-    },
-    {
-      "cluster_id": "c479cb44db15c7532a940363",
-      "headline": "Poland's National Public Health Institute restricts IT access after November 30 cyber incident",
-      "summary": "A cyber incident on November 30 led Poland's National Public Health Institute to cut connections to some external services. The source does not state the nature of the incident or who was behind it.",
-      "category": "other",
-      "importance": "medium",
-      "importance_rationale": "A disruption at a national public body in Europe, but its scope and impact are unclear.",
-      "location_relevance": {
-        "US": 5,
-        "Europe": 60,
-        "MEA": 0,
-        "Other": 0
-      },
-      "countries_mentioned": [
-        "PL"
-      ],
-      "industry_relevance": {
-        "energy_services": 0,
-        "telecommunications": 0,
-        "private_banking": 0,
-        "investment_management": 0,
-        "government": 85,
-        "retail_banking": 0,
-        "global_it_services": 10,
-        "logistics": 0,
-        "industrial_manufacturing": 0,
-        "automotive": 0
-      },
-      "practice_area_relevance": {
-        "zero_trust_cloud": 20,
-        "vuln_exposure_mgmt": 15,
-        "devsecops": 0,
-        "siem_detection": 35,
-        "iam_pam": 15,
-        "email_phishing": 10,
-        "data_protection_dlp": 30,
-        "ot_ics": 0,
-        "grc_audit": 30,
-        "security_automation": 10,
-        "ai_governance": 0
-      },
-      "affected_technologies": [],
-      "cves": [],
-      "threat_actors": [],
-      "regulations": [],
-      "attack_techniques": [],
-      "detection_refs": [],
-      "detection_coverage_note": "The source gives no technical details, so detection coverage cannot be assessed.",
-      "related_case_studies": [],
-      "business_signal": {
-        "present": false,
-        "type": "major_incident_wave",
-        "sector": "government",
-        "region": "Europe",
-        "rationale": ""
-      },
-      "recommended_action": "Follow official updates for more detail. Public bodies can use this as a reason to review their incident containment playbooks.",
-      "confidence": 0.55,
-      "sources": [
-        {
-          "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
-          "source": "The Record",
-          "published": "2026-12-04T14:13:00+00:00",
-          "date_inferred": false
-        }
-      ],
-      "overrides": [],
-      "model_importance": "medium",
-      "model_importance_rationale": "A disruption at a national public body in Europe, but its scope and impact are unclear.",
-      "watch_tech": [],
-      "cve_details": {},
-      "risk_evidence": {
-        "exploitation_reported": [],
-        "rce": [],
-        "critical_flaw": [],
-        "emergency_patch": [],
-        "public_poc": [],
-        "supply_chain_compromise": [],
-        "certificate_compromise": [],
-        "worldwide": []
-      },
-      "exposure_scope": "Source-specific or unestablished",
-      "independent_sources_24h": 1,
-      "priority": 49.75,
-      "priority_breakdown": {
-        "importance": 27.0,
-        "location": 9.0,
-        "industry": 8.5,
-        "practice": 5.25,
-        "weighted_total": 49.75,
         "severity_band": [
           35,
           64.99
@@ -2887,6 +2483,106 @@
       "included": true
     },
     {
+      "cluster_id": "59e0e37d0414d79f2ad6fe0c",
+      "headline": "CTM360 reports fake Google Play and App Store pages promoting casino scams",
+      "summary": "CTM360 says scammers are using fake pages made to look like Google Play and the Apple App Store to push fraudulent casino and gambling apps. The source gave few details, so we cannot tell which regions, how many victims or what losses are involved.",
+      "category": "fraud_phishing",
+      "importance": "medium",
+      "importance_rationale": "This is a consumer fraud campaign reported by threat research. It is not shown to target the configured enterprise industries, and no enterprise compromise has been reported.",
+      "location_relevance": {
+        "US": 40,
+        "Europe": 40,
+        "MEA": 40,
+        "Other": 40
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 20,
+        "private_banking": 20,
+        "investment_management": 10,
+        "government": 10,
+        "retail_banking": 35,
+        "global_it_services": 10,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 5,
+        "devsecops": 0,
+        "siem_detection": 15,
+        "iam_pam": 10,
+        "email_phishing": 45,
+        "data_protection_dlp": 10,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Google Play",
+        "Apple App Store",
+        "Android",
+        "iOS"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "This is an assessment, not an observed fact: brand-impersonation monitoring and checks on domains that look like app stores would likely be the main way to detect this. The source did not provide any detection rules.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "sector_campaign",
+        "sector": "retail_banking",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Tell staff to install apps only through managed or official stores. Consider monitoring for lookalike app-store domains. Wait for fuller indicators before tuning controls, because the source details are limited.",
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+          "source": "BleepingComputer",
+          "published": "2026-12-05T14:10:19+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is a consumer fraud campaign reported by threat research. It is not shown to target the configured enterprise industries, and no enterprise compromise has been reported.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 43.25,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 6.0,
+        "industry": 3.5,
+        "practice": 6.75,
+        "weighted_total": 43.25,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
       "cluster_id": "322ef4cd23dd91767bf6627f",
       "headline": "ReversingLabs links fake GTA VI launchers to a wider infostealer operation called MoggyDay Hub",
       "summary": "ReversingLabs links fake GTA VI game launchers to a wider malware distribution operation it calls MoggyDay Hub. The researchers traced related credential-stealing malware back nearly two months before the GTA VI lure appeared. They also found infrastructure that had not been documented before.",
@@ -2974,104 +2670,6 @@
         "industry": 2.0,
         "practice": 7.5,
         "weighted_total": 42.5,
-        "severity_band": [
-          35,
-          64.99
-        ]
-      },
-      "included": true
-    },
-    {
-      "cluster_id": "529eb14ae2c212f98df0c066",
-      "headline": "Campaign uses 820 YouTube videos to push Roblox-themed Chrome extensions delivering infostealers",
-      "summary": "A campaign aimed at Roblox users promoted malicious Chrome extensions through about 820 YouTube videos. The extensions delivered information-stealing malware.",
-      "category": "fraud_phishing",
-      "importance": "medium",
-      "importance_rationale": "A consumer-focused infostealer campaign. Enterprise exposure is limited to stolen credentials on managed or BYOD browsers.",
-      "location_relevance": {
-        "US": 40,
-        "Europe": 40,
-        "MEA": 35,
-        "Other": 40
-      },
-      "countries_mentioned": [],
-      "industry_relevance": {
-        "energy_services": 10,
-        "telecommunications": 10,
-        "private_banking": 10,
-        "investment_management": 10,
-        "government": 10,
-        "retail_banking": 20,
-        "global_it_services": 15,
-        "logistics": 10,
-        "industrial_manufacturing": 10,
-        "automotive": 10
-      },
-      "practice_area_relevance": {
-        "zero_trust_cloud": 20,
-        "vuln_exposure_mgmt": 10,
-        "devsecops": 5,
-        "siem_detection": 40,
-        "iam_pam": 35,
-        "email_phishing": 25,
-        "data_protection_dlp": 25,
-        "ot_ics": 0,
-        "grc_audit": 5,
-        "security_automation": 10,
-        "ai_governance": 0
-      },
-      "affected_technologies": [
-        "Google Chrome",
-        "YouTube"
-      ],
-      "cves": [],
-      "threat_actors": [],
-      "regulations": [],
-      "attack_techniques": [],
-      "detection_refs": [],
-      "detection_coverage_note": "Our assessment: an inventory of browser extensions and an allowlist policy are the best ways to catch this.",
-      "related_case_studies": [],
-      "business_signal": {
-        "present": false,
-        "type": "sector_campaign",
-        "sector": "global_it_services",
-        "region": "Other",
-        "rationale": ""
-      },
-      "recommended_action": "Use an allowlist for Chrome extensions on managed browsers. Monitor for stolen credentials that may have come from infostealers.",
-      "confidence": 0.65,
-      "sources": [
-        {
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-          "source": "BleepingComputer",
-          "published": "2026-12-04T14:15:23+00:00",
-          "date_inferred": false
-        }
-      ],
-      "overrides": [],
-      "model_importance": "medium",
-      "model_importance_rationale": "A consumer-focused infostealer campaign. Enterprise exposure is limited to stolen credentials on managed or BYOD browsers.",
-      "watch_tech": [],
-      "cve_details": {},
-      "risk_evidence": {
-        "exploitation_reported": [],
-        "rce": [],
-        "critical_flaw": [],
-        "emergency_patch": [],
-        "public_poc": [],
-        "supply_chain_compromise": [],
-        "certificate_compromise": [],
-        "worldwide": []
-      },
-      "exposure_scope": "Source-specific or unestablished",
-      "independent_sources_24h": 1,
-      "priority": 41.0,
-      "priority_breakdown": {
-        "importance": 27.0,
-        "location": 6.0,
-        "industry": 2.0,
-        "practice": 6.0,
-        "weighted_total": 41.0,
         "severity_band": [
           35,
           64.99
@@ -3175,112 +2773,6 @@
         "industry": 5.5,
         "practice": 6.0,
         "weighted_total": 28.0,
-        "severity_band": [
-          0,
-          34.99
-        ]
-      },
-      "included": false
-    },
-    {
-      "cluster_id": "32aca19150efe8df229b8210",
-      "headline": "F5 to acquire AI agent security firm Zenity for about $700 million",
-      "summary": "F5 announced plans to acquire Zenity, a New York-based AI agent security company, for roughly $700 million. The deal reflects growing vendor focus on securing autonomous agents that call APIs and tools with employee authority.",
-      "category": "vendor_product",
-      "importance": "low",
-      "importance_rationale": "M&A news with no direct operational risk.",
-      "location_relevance": {
-        "US": 50,
-        "Europe": 30,
-        "MEA": 25,
-        "Other": 25
-      },
-      "countries_mentioned": [
-        "US"
-      ],
-      "industry_relevance": {
-        "energy_services": 15,
-        "telecommunications": 15,
-        "private_banking": 15,
-        "investment_management": 15,
-        "government": 15,
-        "retail_banking": 15,
-        "global_it_services": 30,
-        "logistics": 15,
-        "industrial_manufacturing": 15,
-        "automotive": 15
-      },
-      "practice_area_relevance": {
-        "zero_trust_cloud": 20,
-        "vuln_exposure_mgmt": 5,
-        "devsecops": 10,
-        "siem_detection": 5,
-        "iam_pam": 20,
-        "email_phishing": 0,
-        "data_protection_dlp": 10,
-        "ot_ics": 0,
-        "grc_audit": 10,
-        "security_automation": 10,
-        "ai_governance": 55
-      },
-      "affected_technologies": [
-        "AI agent frameworks"
-      ],
-      "cves": [],
-      "threat_actors": [],
-      "regulations": [],
-      "attack_techniques": [],
-      "detection_refs": [],
-      "detection_coverage_note": "Not applicable; this is acquisition news.",
-      "related_case_studies": [],
-      "business_signal": {
-        "present": false,
-        "type": "technology_shift",
-        "sector": "global_it_services",
-        "region": "US",
-        "rationale": ""
-      },
-      "recommended_action": "No immediate action. F5 and Zenity customers should watch for roadmap and contract changes.",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "url": "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/",
-          "source": "CyberScoop",
-          "published": "2026-12-04T14:22:21+00:00",
-          "date_inferred": false
-        }
-      ],
-      "overrides": [],
-      "model_importance": "low",
-      "model_importance_rationale": "M&A news with no direct operational risk.",
-      "watch_tech": [
-        {
-          "name": "AI agent frameworks",
-          "aliases": [],
-          "cross_industry": false,
-          "vendor": "ai"
-        }
-      ],
-      "cve_details": {},
-      "risk_evidence": {
-        "exploitation_reported": [],
-        "rce": [],
-        "critical_flaw": [],
-        "emergency_patch": [],
-        "public_poc": [],
-        "supply_chain_compromise": [],
-        "certificate_compromise": [],
-        "worldwide": []
-      },
-      "exposure_scope": "Source-specific or unestablished",
-      "independent_sources_24h": 1,
-      "priority": 27.75,
-      "priority_breakdown": {
-        "importance": 9.0,
-        "location": 7.5,
-        "industry": 3.0,
-        "practice": 8.25,
-        "weighted_total": 27.75,
         "severity_band": [
           0,
           34.99
@@ -3902,110 +3394,6 @@
         "industry": 2.0,
         "practice": 8.25,
         "weighted_total": 23.0,
-        "severity_band": [
-          0,
-          34.99
-        ]
-      },
-      "included": false
-    },
-    {
-      "cluster_id": "1b4bce86d595c3e5a503ed7e",
-      "headline": "Socket launches automated remediation pull requests for GitHub dependencies",
-      "summary": "Socket announced a feature that opens automated pull requests for security patches and dependency upgrades in GitHub repositories. This is a product announcement.",
-      "category": "vendor_product",
-      "importance": "low",
-      "importance_rationale": "Vendor product marketing with no new threat.",
-      "location_relevance": {
-        "US": 25,
-        "Europe": 25,
-        "MEA": 25,
-        "Other": 25
-      },
-      "countries_mentioned": [],
-      "industry_relevance": {
-        "energy_services": 10,
-        "telecommunications": 10,
-        "private_banking": 10,
-        "investment_management": 10,
-        "government": 10,
-        "retail_banking": 10,
-        "global_it_services": 25,
-        "logistics": 10,
-        "industrial_manufacturing": 10,
-        "automotive": 10
-      },
-      "practice_area_relevance": {
-        "zero_trust_cloud": 0,
-        "vuln_exposure_mgmt": 30,
-        "devsecops": 50,
-        "siem_detection": 0,
-        "iam_pam": 0,
-        "email_phishing": 0,
-        "data_protection_dlp": 0,
-        "ot_ics": 0,
-        "grc_audit": 5,
-        "security_automation": 30,
-        "ai_governance": 0
-      },
-      "affected_technologies": [
-        "GitHub"
-      ],
-      "cves": [],
-      "threat_actors": [],
-      "regulations": [],
-      "attack_techniques": [],
-      "detection_refs": [],
-      "detection_coverage_note": "Not applicable.",
-      "related_case_studies": [],
-      "business_signal": {
-        "present": false,
-        "type": "technology_shift",
-        "sector": "global_it_services",
-        "region": "Other",
-        "rationale": ""
-      },
-      "recommended_action": "No action needed. Teams evaluating SCA tooling can review the feature.",
-      "confidence": 0.9,
-      "sources": [
-        {
-          "url": "https://socket.dev/blog/automated-remediation-prs",
-          "source": "Socket.dev Blog",
-          "published": "2026-12-04T14:43:37+00:00",
-          "date_inferred": false
-        }
-      ],
-      "overrides": [],
-      "model_importance": "low",
-      "model_importance_rationale": "Vendor product marketing with no new threat.",
-      "watch_tech": [
-        {
-          "name": "GitHub",
-          "aliases": [],
-          "cross_industry": false,
-          "vendor": "devops_appsec"
-        }
-      ],
-      "cve_details": {},
-      "risk_evidence": {
-        "exploitation_reported": [],
-        "rce": [],
-        "critical_flaw": [],
-        "emergency_patch": [],
-        "public_poc": [],
-        "supply_chain_compromise": [],
-        "certificate_compromise": [],
-        "worldwide": []
-      },
-      "exposure_scope": "Source-specific or unestablished",
-      "independent_sources_24h": 1,
-      "priority": 22.75,
-      "priority_breakdown": {
-        "importance": 9.0,
-        "location": 3.75,
-        "industry": 2.5,
-        "practice": 7.5,
-        "weighted_total": 22.75,
         "severity_band": [
           0,
           34.99
@@ -4687,9 +4075,9 @@
   ],
   "counts": {
     "critical": 3,
-    "high": 10,
-    "medium": 17,
-    "low": 16
+    "high": 8,
+    "medium": 15,
+    "low": 14
   },
   "unclassified": 0,
   "duplicates_removed": 0,
@@ -4722,18 +4110,13 @@
       "knownRansomwareCampaignUse": "Unknown"
     }
   ],
-  "watch_hits": 7,
+  "watch_hits": 4,
   "watch": {
     "microsoft": [
       {
         "technology": "Azure",
         "headline": "CISA adds three exploited PingIDM and Azure API Management flaws to KEV catalog",
         "cluster_id": "161b9f91c0fec8d8ee8529e6"
-      },
-      {
-        "technology": "Microsoft 365",
-        "headline": "Cato Networks reports three zero-click 'ReLeak' flaws in Microsoft 365 Copilot",
-        "cluster_id": "ab8d41dff1d0d80fe50a7b92"
       },
       {
         "technology": "Microsoft 365",
@@ -4744,11 +4127,6 @@
     "ai": [
       {
         "technology": "AI agent frameworks",
-        "headline": "F5 to acquire AI agent security firm Zenity for about $700 million",
-        "cluster_id": "32aca19150efe8df229b8210"
-      },
-      {
-        "technology": "AI agent frameworks",
         "headline": "Gen Digital examines how AI-assisted \"vibe hacking\" lowers barriers for attackers",
         "cluster_id": "b34a9440190f077017793188"
       },
@@ -4756,13 +4134,6 @@
         "technology": "AI agent frameworks",
         "headline": "Opinion: AI agents need clear ownership and authorization before deployment",
         "cluster_id": "ff7299a6206c7f6c60c816eb"
-      }
-    ],
-    "devops_appsec": [
-      {
-        "technology": "GitHub",
-        "headline": "Socket launches automated remediation pull requests for GitHub dependencies",
-        "cluster_id": "1b4bce86d595c3e5a503ed7e"
       }
     ]
   },
@@ -4815,53 +4186,53 @@
       }
     ]
   },
-  "other_count": 15,
+  "other_count": 13,
   "source_health": {
-    "at": "2026-12-05T13:59:46.955686+00:00",
+    "at": "2026-12-05T14:51:23.346790+00:00",
     "enabled": 41,
     "failures": 3,
-    "new": 85,
+    "new": 1,
     "updated": 0,
     "sources": [
       {
         "name": "The Hacker News",
         "ok": true,
-        "new": 11
+        "new": 0
       },
       {
         "name": "BleepingComputer",
         "ok": true,
-        "new": 10
+        "new": 1
       },
       {
         "name": "Ars Technica Security",
         "ok": true,
-        "new": 1
+        "new": 0
       },
       {
         "name": "Help Net Security",
         "ok": true,
-        "new": 9
+        "new": 0
       },
       {
         "name": "SecurityWeek",
         "ok": true,
-        "new": 8
+        "new": 0
       },
       {
         "name": "Dark Reading",
         "ok": true,
-        "new": 5
+        "new": 0
       },
       {
         "name": "Infosecurity Magazine",
         "ok": true,
-        "new": 4
+        "new": 0
       },
       {
         "name": "Cybersecurity Dive",
         "ok": true,
-        "new": 2
+        "new": 0
       },
       {
         "name": "KrebsOnSecurity",
@@ -4871,17 +4242,17 @@
       {
         "name": "The Record",
         "ok": true,
-        "new": 5
+        "new": 0
       },
       {
         "name": "CyberScoop",
         "ok": true,
-        "new": 3
+        "new": 0
       },
       {
         "name": "Schneier on Security",
         "ok": true,
-        "new": 2
+        "new": 0
       },
       {
         "name": "Microsoft Security Blog",
@@ -4919,17 +4290,17 @@
       {
         "name": "Simon Willison (prompt injection)",
         "ok": true,
-        "new": 4
+        "new": 0
       },
       {
         "name": "Socket.dev Blog",
         "ok": true,
-        "new": 1
+        "new": 0
       },
       {
         "name": "SANS ISC",
         "ok": true,
-        "new": 1
+        "new": 0
       },
       {
         "name": "CISA IT Advisories",
@@ -4959,7 +4330,7 @@
       {
         "name": "MSRC Update Guide",
         "ok": true,
-        "new": 1
+        "new": 0
       },
       {
         "name": "CERT-EU Security Advisories",
@@ -4974,7 +4345,7 @@
       {
         "name": "Security.NL",
         "ok": true,
-        "new": 15
+        "new": 0
       },
       {
         "name": "Contagio",
@@ -4994,7 +4365,7 @@
       {
         "name": "GreyNoise Blog",
         "ok": true,
-        "new": 1
+        "new": 0
       },
       {
         "name": "GreyNoise Labs",
@@ -5014,7 +4385,7 @@
       {
         "name": "ReversingLabs Blog",
         "ok": true,
-        "new": 1
+        "new": 0
       },
       {
         "name": "Qualys ThreatPROTECT",
@@ -5046,7 +4417,7 @@
       {
         "name": "Anthropic Research",
         "ok": true,
-        "new": 1,
+        "new": 0,
         "entries": 24,
         "invalid": 0,
         "future": 0,
@@ -5074,15 +4445,13 @@
       "62035a9d99b5520df67e981c"
     ],
     "zero-trust-at-enterprise-scale": [
-      "161b9f91c0fec8d8ee8529e6",
-      "b65fabbb66181072e1f250bc"
+      "161b9f91c0fec8d8ee8529e6"
     ],
     "security-visibility-for-manufacturing": [
       "5124b6785ac17cf01c9be9ba"
     ],
     "securing-offshore-operations": [
-      "5124b6785ac17cf01c9be9ba",
-      "b65fabbb66181072e1f250bc"
+      "5124b6785ac17cf01c9be9ba"
     ],
     "security-in-the-delivery-path": [
       "8c9e07c24d82057aadb23fb3"
