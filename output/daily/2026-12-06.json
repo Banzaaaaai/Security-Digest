@@ -1,8 +1,8 @@
 {
   "kind": "daily",
   "period": "2026-12-06",
-  "start": "2026-12-05T14:11:26.980017+00:00",
-  "end": "2026-12-06T14:11:26.980017+00:00",
+  "start": "2026-12-05T14:49:37.661736+00:00",
+  "end": "2026-12-06T14:49:37.661736+00:00",
   "timezone": "Europe/Amsterdam",
   "synthetic": false,
   "items": [
@@ -2304,21 +2304,21 @@
   },
   "other_count": 3,
   "source_health": {
-    "at": "2026-12-06T14:11:26.980017+00:00",
+    "at": "2026-12-06T14:49:37.661736+00:00",
     "enabled": 41,
-    "failures": 4,
-    "new": 23,
+    "failures": 3,
+    "new": 0,
     "updated": 0,
     "sources": [
       {
         "name": "The Hacker News",
         "ok": true,
-        "new": 2
+        "new": 0
       },
       {
         "name": "BleepingComputer",
         "ok": true,
-        "new": 3
+        "new": 0
       },
       {
         "name": "Ars Technica Security",
@@ -2328,17 +2328,17 @@
       {
         "name": "Help Net Security",
         "ok": true,
-        "new": 1
+        "new": 0
       },
       {
         "name": "SecurityWeek",
         "ok": true,
-        "new": 1
+        "new": 0
       },
       {
         "name": "Dark Reading",
         "ok": true,
-        "new": 2
+        "new": 0
       },
       {
         "name": "Infosecurity Magazine",
@@ -2347,9 +2347,8 @@
       },
       {
         "name": "Cybersecurity Dive",
-        "ok": false,
-        "new": 0,
-        "error": "ReadTimeout"
+        "ok": true,
+        "new": 0
       },
       {
         "name": "KrebsOnSecurity",
@@ -2407,7 +2406,7 @@
       {
         "name": "Simon Willison (prompt injection)",
         "ok": true,
-        "new": 3
+        "new": 0
       },
       {
         "name": "Socket.dev Blog",
@@ -2447,7 +2446,7 @@
       {
         "name": "MSRC Update Guide",
         "ok": true,
-        "new": 7
+        "new": 0
       },
       {
         "name": "CERT-EU Security Advisories",
@@ -2462,7 +2461,7 @@
       {
         "name": "Security.NL",
         "ok": true,
-        "new": 4
+        "new": 0
       },
       {
         "name": "Contagio",
