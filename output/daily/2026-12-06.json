@@ -1,0 +1,2565 @@
+{
+  "kind": "daily",
+  "period": "2026-12-06",
+  "start": "2026-12-05T14:11:26.980017+00:00",
+  "end": "2026-12-06T14:11:26.980017+00:00",
+  "timezone": "Europe/Amsterdam",
+  "synthetic": false,
+  "items": [
+    {
+      "cluster_id": "3ccc371bffd4038af5fafcd0",
+      "headline": "FBI warns attackers are using autonomous AI frameworks against government and critical infrastructure",
+      "summary": "The FBI warns that attackers have been using autonomous AI frameworks against government, law enforcement and critical infrastructure organizations worldwide since at least October. The tools automate intrusion steps from reconnaissance to data theft, but humans still direct them.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "No source-reported exploitation or recent KEV evidence; vulnerability capped at high.",
+      "location_relevance": {
+        "US": 90,
+        "Europe": 85,
+        "MEA": 85,
+        "Other": 85
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 80,
+        "telecommunications": 70,
+        "private_banking": 40,
+        "investment_management": 40,
+        "government": 95,
+        "retail_banking": 45,
+        "global_it_services": 55,
+        "logistics": 55,
+        "industrial_manufacturing": 60,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 50,
+        "vuln_exposure_mgmt": 65,
+        "devsecops": 20,
+        "siem_detection": 85,
+        "iam_pam": 55,
+        "email_phishing": 30,
+        "data_protection_dlp": 60,
+        "ot_ics": 50,
+        "grc_audit": 30,
+        "security_automation": 55,
+        "ai_governance": 75
+      },
+      "affected_technologies": [
+        "AI agent frameworks"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: high-speed, machine-paced scanning and intrusion sequences may stand out from normal activity in SIEM analytics. The source gives no rules or indicators.",
+      "related_case_studies": [
+        "zero-trust-at-enterprise-scale"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "government",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Review the FBI advisory for indicators when available. Tune detection for fast, automated reconnaissance and exfiltration, and tighten exposure management.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+          "source": "The Hacker News",
+          "published": "2026-12-05T17:28:53+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [
+        "No source-reported exploitation or recent KEV evidence; vulnerability capped at high"
+      ],
+      "model_importance": "critical",
+      "model_importance_rationale": "The FBI reports an active campaign against government and critical infrastructure worldwide, which includes target regions.",
+      "watch_tech": [
+        {
+          "name": "AI agent frameworks",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "ai"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [
+          "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+        ],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 80.75,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 13.5,
+        "industry": 9.5,
+        "practice": 12.75,
+        "weighted_total": 80.75,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "5c77d82f12d5ea516aadd129",
+      "headline": "OpenAI and Anthropic say their AI model testing found the cryptographic weaknesses behind US warning",
+      "summary": "OpenAI and Anthropic say their researchers separately found the weaknesses in widely used internet cryptography that led to this week's US government warning. The companies say the weaknesses lie in the underlying mathematics and turned up while testing unreleased models.",
+      "category": "research",
+      "importance": "high",
+      "importance_rationale": "Weaknesses in foundational cryptography have prompted a government warning, but no exploitation has been reported.",
+      "location_relevance": {
+        "US": 95,
+        "Europe": 85,
+        "MEA": 85,
+        "Other": 85
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 50,
+        "telecommunications": 60,
+        "private_banking": 60,
+        "investment_management": 55,
+        "government": 65,
+        "retail_banking": 60,
+        "global_it_services": 60,
+        "logistics": 45,
+        "industrial_manufacturing": 45,
+        "automotive": 45
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 50,
+        "vuln_exposure_mgmt": 50,
+        "devsecops": 40,
+        "siem_detection": 10,
+        "iam_pam": 40,
+        "email_phishing": 5,
+        "data_protection_dlp": 60,
+        "ot_ics": 20,
+        "grc_audit": 60,
+        "security_automation": 10,
+        "ai_governance": 50
+      },
+      "affected_technologies": [
+        "Public-key cryptography",
+        "TLS certificates"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: detection rules do not apply here. The response is a cryptographic inventory and migration planning.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "government",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Build an inventory of cryptographic algorithms in use and speed up post-quantum migration planning. Exact affected algorithms are not yet confirmed in this source.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+          "source": "The Hacker News",
+          "published": "2026-12-05T18:12:30+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "Weaknesses in foundational cryptography have prompted a government warning, but no exploitation has been reported.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 74.75,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 14.25,
+        "industry": 6.5,
+        "practice": 9.0,
+        "weighted_total": 74.75,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "37bed940fc17ab6b08170f01",
+      "headline": "MSRC publishes information on CVE-2023-50387 DNSSEC KeyTrap resolver CPU exhaustion flaw",
+      "summary": "Microsoft's update guide has published information on CVE-2023-50387. In this flaw, the complexity of DNSSEC validation can be abused to exhaust CPU and stall DNS resolvers. The entry gives no new details about exploitation.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "EPSS meets configured threshold; probability alone does not establish exploitation.",
+      "location_relevance": {
+        "US": 75,
+        "Europe": 75,
+        "MEA": 75,
+        "Other": 75
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 65,
+        "private_banking": 40,
+        "investment_management": 40,
+        "government": 45,
+        "retail_banking": 40,
+        "global_it_services": 55,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 20,
+        "vuln_exposure_mgmt": 70,
+        "devsecops": 5,
+        "siem_detection": 25,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 5,
+        "grc_audit": 10,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "DNSSEC",
+        "DNS resolvers",
+        "Windows Server"
+      ],
+      "cves": [
+        "CVE-2023-50387"
+      ],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [
+        "T1499"
+      ],
+      "detection_refs": [],
+      "detection_coverage_note": "Our assessment is to monitor DNS resolver CPU use and query latency for anomalies.",
+      "related_case_studies": [
+        "security-at-telecom-scale"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "telecommunications",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Check that patches are applied to validating DNS resolvers, including Windows DNS Server.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+          "source": "MSRC Update Guide",
+          "published": "2026-12-06T09:07:57+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [
+        "EPSS meets configured threshold; probability alone does not establish exploitation"
+      ],
+      "model_importance": "medium",
+      "model_importance_rationale": "An older, known denial-of-service flaw in a widely used protocol. No exploitation is reported in this entry.",
+      "watch_tech": [
+        {
+          "name": "Windows Server",
+          "aliases": [
+            "Microsoft Windows Server"
+          ],
+          "cross_industry": true,
+          "vendor": "microsoft"
+        }
+      ],
+      "cve_details": {
+        "CVE-2023-50387": {
+          "kev": null,
+          "epss": 0.9999,
+          "cvss": null
+        }
+      },
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 73.25,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 11.25,
+        "industry": 6.5,
+        "practice": 10.5,
+        "weighted_total": 73.25,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "d82a403de19bd83fdeea214a",
+      "headline": "Mixpanel discloses new breach after attackers exploit a flaw in third-party software",
+      "summary": "Analytics provider Mixpanel says threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems, and that customers are affected. The source does not say how much or what type of data was exposed.",
+      "category": "data_breach",
+      "importance": "high",
+      "importance_rationale": "A breach at a widely used SaaS analytics provider that affects customers carries downstream supply-chain data risk.",
+      "location_relevance": {
+        "US": 70,
+        "Europe": 55,
+        "MEA": 40,
+        "Other": 40
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 20,
+        "telecommunications": 30,
+        "private_banking": 30,
+        "investment_management": 35,
+        "government": 20,
+        "retail_banking": 35,
+        "global_it_services": 55,
+        "logistics": 25,
+        "industrial_manufacturing": 20,
+        "automotive": 25
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 40,
+        "vuln_exposure_mgmt": 40,
+        "devsecops": 20,
+        "siem_detection": 30,
+        "iam_pam": 35,
+        "email_phishing": 30,
+        "data_protection_dlp": 70,
+        "ot_ics": 0,
+        "grc_audit": 50,
+        "security_automation": 10,
+        "ai_governance": 5
+      },
+      "affected_technologies": [
+        "Mixpanel"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Our assessment: watch for phishing that uses exposed analytics data, and review Mixpanel API key activity.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "global_it_services",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "If you use Mixpanel, review its customer notice, rotate API secrets, check what data you send to the platform, and warn users about possible phishing.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+          "source": "BleepingComputer",
+          "published": "2026-12-05T20:33:30+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "A breach at a widely used SaaS analytics provider that affects customers carries downstream supply-chain data risk.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 71.5,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 10.5,
+        "industry": 5.5,
+        "practice": 10.5,
+        "weighted_total": 71.5,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "0e9c0e545de9543d6c0861d6",
+      "headline": "Chromium V8 race condition CVE-2026-1220 listed in Microsoft update guide",
+      "summary": "Microsoft listed CVE-2026-1220, a race condition in Chromium's V8 engine that affects Chromium-based browsers such as Edge. The source does not state severity or whether it is being exploited.",
+      "category": "vulnerability",
+      "importance": "medium",
+      "importance_rationale": "Browser engine flaw in ubiquitous software; no exploitation or severity reported.",
+      "location_relevance": {
+        "US": 95,
+        "Europe": 95,
+        "MEA": 95,
+        "Other": 95
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 60,
+        "telecommunications": 60,
+        "private_banking": 60,
+        "investment_management": 60,
+        "government": 60,
+        "retail_banking": 60,
+        "global_it_services": 60,
+        "logistics": 60,
+        "industrial_manufacturing": 60,
+        "automotive": 60
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 75,
+        "devsecops": 5,
+        "siem_detection": 15,
+        "iam_pam": 0,
+        "email_phishing": 10,
+        "data_protection_dlp": 5,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 15,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Chromium V8",
+        "Google Chrome",
+        "Microsoft Edge"
+      ],
+      "cves": [
+        "CVE-2026-1220"
+      ],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Patch compliance monitoring of browser versions is likely the most practical control.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Make sure Chrome and Edge auto-update to current builds across the fleet.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-1220",
+          "source": "MSRC Update Guide",
+          "published": "2026-12-06T09:11:29+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "Browser engine flaw in ubiquitous software; no exploitation or severity reported.",
+      "watch_tech": [],
+      "cve_details": {
+        "CVE-2026-1220": {
+          "kev": null,
+          "epss": 0.00297,
+          "cvss": null
+        }
+      },
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 58.5,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 14.25,
+        "industry": 6.0,
+        "practice": 11.25,
+        "weighted_total": 58.5,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "a79cbb2d21c2906c25985837",
+      "headline": "Chromium ANGLE type confusion CVE-2024-4058 entry published by Microsoft",
+      "summary": "Microsoft's update guide published an entry for CVE-2024-4058, a type confusion flaw in Chromium's ANGLE graphics layer that affects Chromium-based browsers. The source gives no exploitation details. This is an older 2024 browser issue.",
+      "category": "vulnerability",
+      "importance": "medium",
+      "importance_rationale": "Older browser flaw, likely already patched; no exploitation stated.",
+      "location_relevance": {
+        "US": 95,
+        "Europe": 95,
+        "MEA": 95,
+        "Other": 95
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 60,
+        "telecommunications": 60,
+        "private_banking": 60,
+        "investment_management": 60,
+        "government": 60,
+        "retail_banking": 60,
+        "global_it_services": 60,
+        "logistics": 60,
+        "industrial_manufacturing": 60,
+        "automotive": 60
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 70,
+        "devsecops": 5,
+        "siem_detection": 10,
+        "iam_pam": 0,
+        "email_phishing": 10,
+        "data_protection_dlp": 5,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Chromium ANGLE",
+        "Google Chrome",
+        "Microsoft Edge"
+      ],
+      "cves": [
+        "CVE-2024-4058"
+      ],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Version inventory is likely enough to confirm remediation.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Confirm no outdated Chromium-based browsers remain in the environment.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4058",
+          "source": "MSRC Update Guide",
+          "published": "2026-12-06T09:14:37+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "Older browser flaw, likely already patched; no exploitation stated.",
+      "watch_tech": [],
+      "cve_details": {
+        "CVE-2024-4058": {
+          "kev": null,
+          "epss": 0.08829,
+          "cvss": null
+        }
+      },
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 57.75,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 14.25,
+        "industry": 6.0,
+        "practice": 10.5,
+        "weighted_total": 57.75,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "308b96cf20a831258a046d83",
+      "headline": "Chromium ANGLE use-after-free CVE-2024-4558 entry published by Microsoft",
+      "summary": "Microsoft listed CVE-2024-4558, a use-after-free in Chromium's ANGLE component that affects Chromium-based browsers. The source gives no details on exploitation. This is an older 2024 issue.",
+      "category": "vulnerability",
+      "importance": "medium",
+      "importance_rationale": "Older browser flaw; no exploitation stated in source.",
+      "location_relevance": {
+        "US": 95,
+        "Europe": 95,
+        "MEA": 95,
+        "Other": 95
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 60,
+        "telecommunications": 60,
+        "private_banking": 60,
+        "investment_management": 60,
+        "government": 60,
+        "retail_banking": 60,
+        "global_it_services": 60,
+        "logistics": 60,
+        "industrial_manufacturing": 60,
+        "automotive": 60
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 70,
+        "devsecops": 5,
+        "siem_detection": 10,
+        "iam_pam": 0,
+        "email_phishing": 10,
+        "data_protection_dlp": 5,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Chromium ANGLE",
+        "Google Chrome",
+        "Microsoft Edge"
+      ],
+      "cves": [
+        "CVE-2024-4558"
+      ],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Version inventory is likely enough to confirm remediation.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Confirm that browsers are on current builds and remove outdated Chromium-based installs.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4558",
+          "source": "MSRC Update Guide",
+          "published": "2026-12-06T09:14:56+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "Older browser flaw; no exploitation stated in source.",
+      "watch_tech": [],
+      "cve_details": {
+        "CVE-2024-4558": {
+          "kev": null,
+          "epss": 0.01533,
+          "cvss": null
+        }
+      },
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 57.75,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 14.25,
+        "industry": 6.0,
+        "practice": 10.5,
+        "weighted_total": 57.75,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "eabf53011189aa8c5560a6e1",
+      "headline": "OpenAI-Anthropic joint statement: cryptographic weaknesses do not affect NIST post-quantum standards",
+      "summary": "In a joint statement, OpenAI and Anthropic say the cryptographic weaknesses they found are mathematical, have always existed and pose no immediate threat to the public. They add that NIST's post-quantum standards are unaffected and back the government's call to speed up post-quantum migration.",
+      "category": "research",
+      "importance": "medium",
+      "importance_rationale": "A statement clarifying research findings. The companies say there is no immediate threat, but it reinforces migration guidance.",
+      "location_relevance": {
+        "US": 90,
+        "Europe": 75,
+        "MEA": 75,
+        "Other": 75
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 45,
+        "telecommunications": 55,
+        "private_banking": 55,
+        "investment_management": 50,
+        "government": 60,
+        "retail_banking": 55,
+        "global_it_services": 55,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 45,
+        "vuln_exposure_mgmt": 40,
+        "devsecops": 35,
+        "siem_detection": 5,
+        "iam_pam": 35,
+        "email_phishing": 5,
+        "data_protection_dlp": 55,
+        "ot_ics": 15,
+        "grc_audit": 60,
+        "security_automation": 5,
+        "ai_governance": 45
+      },
+      "affected_technologies": [
+        "Public-key cryptography"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: no detection content applies.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "government",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Review the CISA joint statement and add post-quantum readiness to your cryptographic governance roadmap.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+          "source": "Simon Willison (prompt injection)",
+          "published": "2026-12-05T18:13:53+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "A statement clarifying research findings. The companies say there is no immediate threat, but it reinforces migration guidance.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 55.5,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 13.5,
+        "industry": 6.0,
+        "practice": 9.0,
+        "weighted_total": 55.5,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "bf98e77f365ff7becb835bf1",
+      "headline": "MSRC publishes information on CVE-2024-21626 runc container breakout vulnerability",
+      "summary": "Microsoft's update guide has published information on CVE-2024-21626, a runc flaw that allows container breakout through working-directory handling and leaked file descriptors. The entry gives no new exploitation details.",
+      "category": "vulnerability",
+      "importance": "medium",
+      "importance_rationale": "A known container escape flaw that has been fixed. This entry does not report new exploitation.",
+      "location_relevance": {
+        "US": 75,
+        "Europe": 75,
+        "MEA": 75,
+        "Other": 75
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 45,
+        "private_banking": 40,
+        "investment_management": 40,
+        "government": 40,
+        "retail_banking": 40,
+        "global_it_services": 65,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 60,
+        "vuln_exposure_mgmt": 70,
+        "devsecops": 55,
+        "siem_detection": 25,
+        "iam_pam": 5,
+        "email_phishing": 0,
+        "data_protection_dlp": 5,
+        "ot_ics": 0,
+        "grc_audit": 10,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "runc",
+        "Docker",
+        "Kubernetes",
+        "Azure"
+      ],
+      "cves": [
+        "CVE-2024-21626"
+      ],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [
+        "T1611"
+      ],
+      "detection_refs": [],
+      "detection_coverage_note": "Our assessment is that runtime container monitoring can flag unexpected access to the host filesystem.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Check that runc is at version 1.1.12 or later across container hosts and managed node images.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626",
+          "source": "MSRC Update Guide",
+          "published": "2026-12-06T09:10:05+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "A known container escape flaw that has been fixed. This entry does not report new exploitation.",
+      "watch_tech": [
+        {
+          "name": "Azure",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "microsoft"
+        },
+        {
+          "name": "Kubernetes",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "infrastructure"
+        },
+        {
+          "name": "Docker",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "infrastructure"
+        }
+      ],
+      "cve_details": {
+        "CVE-2024-21626": {
+          "kev": null,
+          "epss": 0.19076,
+          "cvss": null
+        }
+      },
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 55.25,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 11.25,
+        "industry": 6.5,
+        "practice": 10.5,
+        "weighted_total": 55.25,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "dbd256ee0b4d3d5253287139",
+      "headline": "Microsoft republishes .NET Core remote code execution flaw CVE-2021-24112",
+      "summary": "Microsoft's update guide published or updated information on CVE-2021-24112, a remote code execution vulnerability in .NET Core. This is an older 2021 issue, and the source does not report exploitation.",
+      "category": "vulnerability",
+      "importance": "medium",
+      "importance_rationale": "Old RCE flaw republished; no reported exploitation.",
+      "location_relevance": {
+        "US": 75,
+        "Europe": 75,
+        "MEA": 75,
+        "Other": 75
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 40,
+        "private_banking": 40,
+        "investment_management": 40,
+        "government": 40,
+        "retail_banking": 40,
+        "global_it_services": 50,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 70,
+        "devsecops": 60,
+        "siem_detection": 10,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 5,
+        "ot_ics": 0,
+        "grc_audit": 10,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        ".NET Core"
+      ],
+      "cves": [
+        "CVE-2021-24112"
+      ],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Runtime inventory and SCA are likely the main controls.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Find any remaining out-of-support .NET Core runtimes and upgrade them.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
+          "source": "MSRC Update Guide",
+          "published": "2026-12-06T09:18:01+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "Old RCE flaw republished; no reported exploitation.",
+      "watch_tech": [],
+      "cve_details": {
+        "CVE-2021-24112": {
+          "kev": null,
+          "epss": 0.0376,
+          "cvss": null
+        }
+      },
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [
+          "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112"
+        ],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 53.75,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 11.25,
+        "industry": 5.0,
+        "practice": 10.5,
+        "weighted_total": 53.75,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "6826ff28b18aafdd7598bae7",
+      "headline": "MSRC publishes entry for Newtonsoft.Json exception-handling flaw CVE-2024-21907",
+      "summary": "Microsoft's update guide published or updated an entry for CVE-2024-21907, an improper handling of exceptional conditions issue in the Newtonsoft.Json library, credited to VulnCheck. The source gives no details on severity or exploitation. Newtonsoft.Json is widely embedded in .NET applications.",
+      "category": "vulnerability",
+      "importance": "medium",
+      "importance_rationale": "Older library vulnerability republished; no reported exploitation in source.",
+      "location_relevance": {
+        "US": 70,
+        "Europe": 70,
+        "MEA": 70,
+        "Other": 70
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 40,
+        "private_banking": 40,
+        "investment_management": 40,
+        "government": 40,
+        "retail_banking": 40,
+        "global_it_services": 50,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 70,
+        "devsecops": 65,
+        "siem_detection": 10,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 5,
+        "ot_ics": 0,
+        "grc_audit": 10,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Newtonsoft.Json",
+        ".NET"
+      ],
+      "cves": [
+        "CVE-2024-21907"
+      ],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Detection is likely best handled through SCA and dependency inventory rather than runtime rules.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Use SCA to find Newtonsoft.Json dependencies and upgrade to a fixed version where vendor guidance applies.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907",
+          "source": "MSRC Update Guide",
+          "published": "2026-12-06T09:10:11+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "Older library vulnerability republished; no reported exploitation in source.",
+      "watch_tech": [],
+      "cve_details": {
+        "CVE-2024-21907": {
+          "kev": null,
+          "epss": 0.32908,
+          "cvss": null
+        }
+      },
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 53.0,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 10.5,
+        "industry": 5.0,
+        "practice": 10.5,
+        "weighted_total": 53.0,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "8440bd13050d62b8e63e6172",
+      "headline": "Dutch universities affected by data breach at plagiarism software provider Turnitin",
+      "summary": "Dutch universities and universities of applied sciences were affected by a data breach at Turnitin, a provider of plagiarism-detection software. Attackers reportedly got access to data. The source gives no details on scope or data types.",
+      "category": "data_breach",
+      "importance": "medium",
+      "importance_rationale": "Third-party SaaS breach hitting the education sector, which is outside the target industries. The scope has not been confirmed.",
+      "location_relevance": {
+        "US": 15,
+        "Europe": 80,
+        "MEA": 5,
+        "Other": 10
+      },
+      "countries_mentioned": [
+        "NL"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 5,
+        "investment_management": 5,
+        "government": 30,
+        "retail_banking": 5,
+        "global_it_services": 25,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 20,
+        "vuln_exposure_mgmt": 10,
+        "devsecops": 5,
+        "siem_detection": 10,
+        "iam_pam": 15,
+        "email_phishing": 20,
+        "data_protection_dlp": 65,
+        "ot_ics": 0,
+        "grc_audit": 50,
+        "security_automation": 5,
+        "ai_governance": 5
+      },
+      "affected_technologies": [
+        "Turnitin"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [
+        {
+          "key": "gdpr",
+          "nature": "enforcement",
+          "effective_or_deadline_date": null
+        }
+      ],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "No technical indicators were published. Our assessment is to watch for phishing that uses the leaked data.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "government",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Turnitin users should check vendor notifications and decide whether GDPR notification applies. Warn users about follow-on phishing.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/964640/Nederlandse+universiteiten+getroffen+door+datalek+bij+plagiaatsoftware+Turnitin?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-06T08:39:48+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "Third-party SaaS breach hitting the education sector, which is outside the target industries. The scope has not been confirmed.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 51.75,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 12.0,
+        "industry": 3.0,
+        "practice": 9.75,
+        "weighted_total": 51.75,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "f053ca63fde05c45a25cd43a",
+      "headline": "Hacked gift card platform Intersolve notifies people whose personal data leaked",
+      "summary": "Intersolve, a gift card platform that was recently hacked, has notified individuals whose personal data was exposed. The source does not give the scope or the data types.",
+      "category": "data_breach",
+      "importance": "medium",
+      "importance_rationale": "Breach at a mid-size payments-adjacent platform. The scope is not disclosed.",
+      "location_relevance": {
+        "US": 5,
+        "Europe": 70,
+        "MEA": 0,
+        "Other": 5
+      },
+      "countries_mentioned": [
+        "NL"
+      ],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 0,
+        "private_banking": 5,
+        "investment_management": 0,
+        "government": 0,
+        "retail_banking": 35,
+        "global_it_services": 10,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 10,
+        "devsecops": 5,
+        "siem_detection": 10,
+        "iam_pam": 10,
+        "email_phishing": 30,
+        "data_protection_dlp": 60,
+        "ot_ics": 0,
+        "grc_audit": 40,
+        "security_automation": 5,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [
+        {
+          "key": "gdpr",
+          "nature": "enforcement",
+          "effective_or_deadline_date": null
+        }
+      ],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "No indicators were published. Our assessment is to expect phishing that reuses the leaked data.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "retail_banking",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Partners of Intersolve should review data-sharing exposure and watch for phishing that impersonates gift card services.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/964643/Gehackt+cadeaukaartplatform+waarschuwt+klanten+van+wie+gegevens+zijn+gelekt?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-06T08:51:18+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "Breach at a mid-size payments-adjacent platform. The scope is not disclosed.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 50.0,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 10.5,
+        "industry": 3.5,
+        "practice": 9.0,
+        "weighted_total": 50.0,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "58f33c5158d0277e41c866ba",
+      "headline": "Anthropic and OpenAI disclose independently found weaknesses in internet cryptography",
+      "summary": "Researchers at Anthropic and OpenAI say they each found weaknesses in cryptography currently used to secure the internet. The source does not say which algorithms or implementations are affected, how severe the flaws are, or whether anyone has exploited them.",
+      "category": "research",
+      "importance": "medium",
+      "importance_rationale": "This is a research disclosure that could have wide reach, but there are no technical details, no CVEs and no reported exploitation.",
+      "location_relevance": {
+        "US": 60,
+        "Europe": 60,
+        "MEA": 60,
+        "Other": 60
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 50,
+        "private_banking": 45,
+        "investment_management": 45,
+        "government": 50,
+        "retail_banking": 50,
+        "global_it_services": 50,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 40,
+        "vuln_exposure_mgmt": 45,
+        "devsecops": 35,
+        "siem_detection": 10,
+        "iam_pam": 30,
+        "email_phishing": 5,
+        "data_protection_dlp": 40,
+        "ot_ics": 15,
+        "grc_audit": 35,
+        "security_automation": 5,
+        "ai_governance": 40
+      },
+      "affected_technologies": [
+        "TLS certificates",
+        "PKI"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Detection is not applicable yet because the source gives no details about the flaws.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Watch for technical details or vendor advisories. Keep your inventory of cryptographic dependencies up to date so you can assess impact once details are published.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+          "source": "BleepingComputer",
+          "published": "2026-12-05T19:29:11+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is a research disclosure that could have wide reach, but there are no technical details, no CVEs and no reported exploitation.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 47.75,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 9.0,
+        "industry": 5.0,
+        "practice": 6.75,
+        "weighted_total": 47.75,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "2f1e07f4ee29d656fb087727",
+      "headline": "GL.iNet confirms it opened reverse shells to customer routers while responding to November breach",
+      "summary": "GL.iNet says it started reverse-shell connections to customer routers while responding to a security breach in November. The connections came from an IP address that researchers had earlier flagged as suspicious. The case raises questions about vendor remote access to deployed network devices.",
+      "category": "vendor_product",
+      "importance": "medium",
+      "importance_rationale": "A notable vendor practice and breach-response issue affecting consumer and SMB routers. No widespread enterprise exploitation was reported.",
+      "location_relevance": {
+        "US": 55,
+        "Europe": 55,
+        "MEA": 45,
+        "Other": 55
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 20,
+        "telecommunications": 45,
+        "private_banking": 15,
+        "investment_management": 15,
+        "government": 25,
+        "retail_banking": 15,
+        "global_it_services": 35,
+        "logistics": 20,
+        "industrial_manufacturing": 20,
+        "automotive": 15
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 30,
+        "vuln_exposure_mgmt": 50,
+        "devsecops": 20,
+        "siem_detection": 45,
+        "iam_pam": 25,
+        "email_phishing": 0,
+        "data_protection_dlp": 15,
+        "ot_ics": 10,
+        "grc_audit": 40,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "GL.iNet routers"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: watch network flow logs for outbound reverse-shell sessions from GL.iNet devices, especially to the IP address researchers flagged.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "telecommunications",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Find any GL.iNet devices on corporate or remote-worker networks. Review their outbound connections and turn off vendor remote-access features where you can.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+          "source": "BleepingComputer",
+          "published": "2026-12-05T15:05:15+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "A notable vendor practice and breach-response issue affecting consumer and SMB routers. No widespread enterprise exploitation was reported.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 47.25,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 8.25,
+        "industry": 4.5,
+        "practice": 7.5,
+        "weighted_total": 47.25,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "03ae628da73e460ab1bc84ab",
+      "headline": "GL.iNet reportedly opened reverse shells on customer routers while responding to an attack",
+      "summary": "Router maker GL.iNet reportedly opened a reverse shell on customers' routers as part of its response to an attack, apparently without customers knowing. The source gives few details about the attack, which devices were affected or how many. The report raises concerns about vendors having remote access to devices that customers believe they control.",
+      "category": "vendor_product",
+      "importance": "medium",
+      "importance_rationale": "This is a notable vendor action that affects device trust and supply-chain risk. GL.iNet routers are mostly consumer and SMB devices, and the source confirms no enterprise compromise.",
+      "location_relevance": {
+        "US": 55,
+        "Europe": 55,
+        "MEA": 45,
+        "Other": 50
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 20,
+        "telecommunications": 45,
+        "private_banking": 15,
+        "investment_management": 15,
+        "government": 25,
+        "retail_banking": 15,
+        "global_it_services": 35,
+        "logistics": 20,
+        "industrial_manufacturing": 20,
+        "automotive": 10
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 40,
+        "vuln_exposure_mgmt": 50,
+        "devsecops": 20,
+        "siem_detection": 35,
+        "iam_pam": 25,
+        "email_phishing": 0,
+        "data_protection_dlp": 15,
+        "ot_ics": 5,
+        "grc_audit": 40,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "GL.iNet routers"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The source links to no detection rules. Our assessment is that watching for unexpected outbound sessions from GL.iNet devices to vendor infrastructure could reveal similar access.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "telecommunications",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Find any GL.iNet routers on corporate or remote-work networks. Check them for unexpected remote-access sessions and review the vendor's statements. Details are still limited, so treat the scope as unconfirmed.",
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/964650/GL_iNet+opende+reverse+shell+op+routers+van+klanten+in+reactie+op+aanval?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-06T10:48:00+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is a notable vendor action that affects device trust and supply-chain risk. GL.iNet routers are mostly consumer and SMB devices, and the source confirms no enterprise compromise.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 47.25,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 8.25,
+        "industry": 4.5,
+        "practice": 7.5,
+        "weighted_total": 47.25,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "92f8230035698e06afd8097c",
+      "headline": "Anthropic and OpenAI say the cryptographic weaknesses they found pose no immediate danger",
+      "summary": "In a joint statement, Anthropic and OpenAI said the vulnerabilities they found in some cryptography do not pose an immediate danger. The source does not name the affected algorithms or give technical details.",
+      "category": "research",
+      "importance": "medium",
+      "importance_rationale": "This is a research disclosure that the companies themselves describe as no immediate danger, and no exploitation has been reported.",
+      "location_relevance": {
+        "US": 55,
+        "Europe": 55,
+        "MEA": 55,
+        "Other": 55
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 45,
+        "private_banking": 45,
+        "investment_management": 45,
+        "government": 45,
+        "retail_banking": 45,
+        "global_it_services": 45,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 35,
+        "vuln_exposure_mgmt": 40,
+        "devsecops": 30,
+        "siem_detection": 5,
+        "iam_pam": 25,
+        "email_phishing": 5,
+        "data_protection_dlp": 35,
+        "ot_ics": 10,
+        "grc_audit": 30,
+        "security_automation": 5,
+        "ai_governance": 40
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Detection is not applicable because no technical details have been published.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Track follow-up disclosures. Treat this as an input to crypto-agility planning, not an emergency.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/964636/AI-bedrijven%3A+gevonden+crypto-kwetsbaarheden+geen+direct+gevaar?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-06T08:14:41+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is a research disclosure that the companies themselves describe as no immediate danger, and no exploitation has been reported.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 45.75,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 8.25,
+        "industry": 4.5,
+        "practice": 6.0,
+        "weighted_total": 45.75,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "66de6da216aa995214f0835d",
+      "headline": "UK intelligence chief warns of catastrophic AI risks and coming cyber disruption",
+      "summary": "A senior British intelligence official warned of catastrophic risks from AI and of cyber disruption ahead. She urged developers to open their labs to testing and to keep humans involved in key decisions.",
+      "category": "regulation_policy",
+      "importance": "low",
+      "importance_rationale": "A policy speech with no concrete new threat, regulation or vulnerability.",
+      "location_relevance": {
+        "US": 25,
+        "Europe": 60,
+        "MEA": 20,
+        "Other": 20
+      },
+      "countries_mentioned": [
+        "GB"
+      ],
+      "industry_relevance": {
+        "energy_services": 20,
+        "telecommunications": 20,
+        "private_banking": 15,
+        "investment_management": 15,
+        "government": 45,
+        "retail_banking": 15,
+        "global_it_services": 25,
+        "logistics": 15,
+        "industrial_manufacturing": 15,
+        "automotive": 15
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 5,
+        "devsecops": 5,
+        "siem_detection": 5,
+        "iam_pam": 5,
+        "email_phishing": 5,
+        "data_protection_dlp": 10,
+        "ot_ics": 5,
+        "grc_audit": 30,
+        "security_automation": 5,
+        "ai_governance": 70
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "government",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Use this as context for AI governance policy, including human oversight of key decisions.",
+      "confidence": 0.65,
+      "sources": [
+        {
+          "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+          "source": "SecurityWeek",
+          "published": "2026-12-05T18:48:22+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "A policy speech with no concrete new threat, regulation or vulnerability.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 33.0,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 9.0,
+        "industry": 4.5,
+        "practice": 10.5,
+        "weighted_total": 33.0,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "52dcc781bf03c1b42f869fcc",
+      "headline": "Weekly recap: SAP GitHub environment breach, Patch Tuesday forecast, Zurich CISO interview",
+      "summary": "A weekly news recap covers a reported breach of SAP's GitHub environment, where SAP has shared few details, and a Patch Tuesday forecast. It also includes an interview with the City of Zurich's CISO on risk-based budgeting and on testing alternatives to Microsoft 365.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "This is a recap article. The SAP item has few details in this source.",
+      "location_relevance": {
+        "US": 30,
+        "Europe": 35,
+        "MEA": 20,
+        "Other": 20
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 15,
+        "telecommunications": 15,
+        "private_banking": 15,
+        "investment_management": 15,
+        "government": 20,
+        "retail_banking": 15,
+        "global_it_services": 25,
+        "logistics": 15,
+        "industrial_manufacturing": 15,
+        "automotive": 15
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 15,
+        "vuln_exposure_mgmt": 25,
+        "devsecops": 35,
+        "siem_detection": 10,
+        "iam_pam": 15,
+        "email_phishing": 5,
+        "data_protection_dlp": 15,
+        "ot_ics": 0,
+        "grc_audit": 15,
+        "security_automation": 5,
+        "ai_governance": 10
+      },
+      "affected_technologies": [
+        "SAP",
+        "GitHub",
+        "Microsoft 365"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "No detection content was included in the recap.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Follow primary reporting on the SAP GitHub breach to see whether it has any supply-chain impact.",
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/",
+          "source": "Help Net Security",
+          "published": "2026-12-06T09:00:13+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a recap article. The SAP item has few details in this source.",
+      "watch_tech": [
+        {
+          "name": "Microsoft 365",
+          "aliases": [
+            "Office 365",
+            "M365"
+          ],
+          "cross_industry": true,
+          "vendor": "microsoft"
+        },
+        {
+          "name": "GitHub",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "devops_appsec"
+        },
+        {
+          "name": "SAP",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "enterprise_apps"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 22.0,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 5.25,
+        "industry": 2.5,
+        "practice": 5.25,
+        "weighted_total": 22.0,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "457c231f24523e069138d131",
+      "headline": "Datasette Agent demo shows an AI assistant for analyzing data in SQLite",
+      "summary": "A video introduces Datasette Agent, an AI assistant for exploring data in SQLite, including how it works with Datasette Charts. A preview instance is available to try.",
+      "category": "vendor_product",
+      "importance": "low",
+      "importance_rationale": "This is a product demo with no security event.",
+      "location_relevance": {
+        "US": 5,
+        "Europe": 5,
+        "MEA": 5,
+        "Other": 5
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 0,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 0,
+        "retail_banking": 0,
+        "global_it_services": 5,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 5,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 0,
+        "ai_governance": 15
+      },
+      "affected_technologies": [
+        "Datasette Agent",
+        "SQLite"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action needed.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "source": "Simon Willison (prompt injection)",
+          "published": "2026-12-05T23:57:34+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a product demo with no security event.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 12.5,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 0.75,
+        "industry": 0.5,
+        "practice": 2.25,
+        "weighted_total": 12.5,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "28dabc43588392fb680bfd7b",
+      "headline": "datasette-llm 0.2a0 adds a CLI subcommand for managing LLM settings and API keys",
+      "summary": "The datasette-llm 0.2a0 alpha adds a \"datasette llm\" subcommand that exposes the standard LLM commands, including API key setup. This is a convenience feature for installs where the LLM tool is not on the PATH.",
+      "category": "vendor_product",
+      "importance": "low",
+      "importance_rationale": "This is a minor open-source tool release with no security implications.",
+      "location_relevance": {
+        "US": 5,
+        "Europe": 5,
+        "MEA": 5,
+        "Other": 5
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 0,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 0,
+        "retail_banking": 0,
+        "global_it_services": 5,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 5,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 0,
+        "ai_governance": 10
+      },
+      "affected_technologies": [
+        "datasette-llm"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action needed.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+          "source": "Simon Willison (prompt injection)",
+          "published": "2026-12-05T23:12:52+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a minor open-source tool release with no security implications.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 11.75,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 0.75,
+        "industry": 0.5,
+        "practice": 1.5,
+        "weighted_total": 11.75,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    }
+  ],
+  "counts": {
+    "critical": 0,
+    "high": 4,
+    "medium": 13,
+    "low": 4
+  },
+  "unclassified": 0,
+  "duplicates_removed": 0,
+  "new_kev": [],
+  "watch_hits": 4,
+  "watch": {
+    "ai": [
+      {
+        "technology": "AI agent frameworks",
+        "headline": "FBI warns attackers are using autonomous AI frameworks against government and critical infrastructure",
+        "cluster_id": "3ccc371bffd4038af5fafcd0"
+      }
+    ],
+    "microsoft": [
+      {
+        "technology": "Windows Server",
+        "headline": "MSRC publishes information on CVE-2023-50387 DNSSEC KeyTrap resolver CPU exhaustion flaw",
+        "cluster_id": "37bed940fc17ab6b08170f01"
+      },
+      {
+        "technology": "Azure",
+        "headline": "MSRC publishes information on CVE-2024-21626 runc container breakout vulnerability",
+        "cluster_id": "bf98e77f365ff7becb835bf1"
+      },
+      {
+        "technology": "Microsoft 365",
+        "headline": "Weekly recap: SAP GitHub environment breach, Patch Tuesday forecast, Zurich CISO interview",
+        "cluster_id": "52dcc781bf03c1b42f869fcc"
+      }
+    ],
+    "infrastructure": [
+      {
+        "technology": "Kubernetes",
+        "headline": "MSRC publishes information on CVE-2024-21626 runc container breakout vulnerability",
+        "cluster_id": "bf98e77f365ff7becb835bf1"
+      },
+      {
+        "technology": "Docker",
+        "headline": "MSRC publishes information on CVE-2024-21626 runc container breakout vulnerability",
+        "cluster_id": "bf98e77f365ff7becb835bf1"
+      }
+    ],
+    "devops_appsec": [
+      {
+        "technology": "GitHub",
+        "headline": "Weekly recap: SAP GitHub environment breach, Patch Tuesday forecast, Zurich CISO interview",
+        "cluster_id": "52dcc781bf03c1b42f869fcc"
+      }
+    ],
+    "enterprise_apps": [
+      {
+        "technology": "SAP",
+        "headline": "Weekly recap: SAP GitHub environment breach, Patch Tuesday forecast, Zurich CISO interview",
+        "cluster_id": "52dcc781bf03c1b42f869fcc"
+      }
+    ]
+  },
+  "regulations": {
+    "Europe": [
+      {
+        "key": "gdpr",
+        "nature": "enforcement",
+        "effective_or_deadline_date": null,
+        "name": "GDPR",
+        "headline": "Dutch universities affected by data breach at plagiarism software provider Turnitin",
+        "sources": [
+          {
+            "url": "https://www.security.nl/posting/964640/Nederlandse+universiteiten+getroffen+door+datalek+bij+plagiaatsoftware+Turnitin?channel=rss",
+            "source": "Security.NL",
+            "published": "2026-12-06T08:39:48+00:00",
+            "date_inferred": false
+          }
+        ]
+      },
+      {
+        "key": "gdpr",
+        "nature": "enforcement",
+        "effective_or_deadline_date": null,
+        "name": "GDPR",
+        "headline": "Hacked gift card platform Intersolve notifies people whose personal data leaked",
+        "sources": [
+          {
+            "url": "https://www.security.nl/posting/964643/Gehackt+cadeaukaartplatform+waarschuwt+klanten+van+wie+gegevens+zijn+gelekt?channel=rss",
+            "source": "Security.NL",
+            "published": "2026-12-06T08:51:18+00:00",
+            "date_inferred": false
+          }
+        ]
+      }
+    ]
+  },
+  "other_count": 3,
+  "source_health": {
+    "at": "2026-12-06T14:11:26.980017+00:00",
+    "enabled": 41,
+    "failures": 4,
+    "new": 23,
+    "updated": 0,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "ok": true,
+        "new": 2
+      },
+      {
+        "name": "BleepingComputer",
+        "ok": true,
+        "new": 3
+      },
+      {
+        "name": "Ars Technica Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Help Net Security",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "SecurityWeek",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "Dark Reading",
+        "ok": true,
+        "new": 2
+      },
+      {
+        "name": "Infosecurity Magazine",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Cybersecurity Dive",
+        "ok": false,
+        "new": 0,
+        "error": "ReadTimeout"
+      },
+      {
+        "name": "KrebsOnSecurity",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "The Record",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CyberScoop",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Schneier on Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Microsoft Security Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Unit 42",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Cisco Talos",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CISA OT Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 217,
+        "failed": 0
+      },
+      {
+        "name": "Claroty Team82",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "OWASP GenAI Security Project",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Simon Willison (prompt injection)",
+        "ok": true,
+        "new": 3
+      },
+      {
+        "name": "Socket.dev Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "SANS ISC",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CISA IT Advisories",
+        "ok": false,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 35,
+        "failed": 1,
+        "failed_advisories": [
+          {
+            "status": "failed",
+            "advisory_id": "VA-26-274-03",
+            "error": "HTTPStatusError",
+            "http_status": 404
+          }
+        ],
+        "error": "Invalid or unavailable ROLIE/CSAF data; failed documents will be retried"
+      },
+      {
+        "name": "CISA Vulnerability Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 6,
+        "failed": 0
+      },
+      {
+        "name": "MSRC Update Guide",
+        "ok": true,
+        "new": 7
+      },
+      {
+        "name": "CERT-EU Security Advisories",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CERT-EU Threat Intelligence",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Security.NL",
+        "ok": true,
+        "new": 4
+      },
+      {
+        "name": "Contagio",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GitHub Security Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Google Project Zero",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GreyNoise Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GreyNoise Labs",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Metasploit Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Qualys Vulnerabilities and Threat Research",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "ReversingLabs Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Qualys ThreatPROTECT",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Seebug Vulnerabilities",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "Censys Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Shodan Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Amazon Linux Security Center",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "Anthropic Research",
+        "ok": true,
+        "new": 0,
+        "entries": 24,
+        "invalid": 0,
+        "future": 0,
+        "ignored": 0
+      }
+    ]
+  },
+  "enrichment_warnings": [],
+  "kev_provenance": {
+    "released": "2026-12-04T18:49:17.545900+00:00",
+    "version": "2026.12.04",
+    "count": 1814,
+    "source": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "checked": "2026-12-06T14:11:26.980017+00:00"
+  },
+  "coverage_notes": [
+    "CISA coverage includes KEV and structured IT, OT and vulnerability advisories. GovDelivery email announcements are not collected; broader CISA announcements may be absent.",
+    "Threat-intelligence additions use public publisher feeds and EPSS. Vendor research feeds do not provide full commercial database coverage. Contagio and GreyNoise Labs had no entries inside retention, and Seebug RSS was empty at verification on 2026-10-18."
+  ],
+  "cases": {
+    "zero-trust-at-enterprise-scale": [
+      "3ccc371bffd4038af5fafcd0"
+    ],
+    "security-at-telecom-scale": [
+      "37bed940fc17ab6b08170f01"
+    ]
+  }
+}
