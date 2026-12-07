@@ -1,8 +1,8 @@
 {
   "kind": "daily",
   "period": "2026-12-07",
-  "start": "2026-12-06T16:40:02.625546+00:00",
-  "end": "2026-12-07T16:40:02.625546+00:00",
+  "start": "2026-12-06T17:46:53.573985+00:00",
+  "end": "2026-12-07T17:46:53.573985+00:00",
   "timezone": "Europe/Amsterdam",
   "synthetic": false,
   "items": [
@@ -2099,6 +2099,105 @@
       "included": true
     },
     {
+      "cluster_id": "99e84d090ff873987fc40a04",
+      "headline": "Roche investigates suspected cyberattack claimed by group linked to ShinyHunters",
+      "summary": "Roche is investigating a suspected cyberattack. An emerging group linked to ShinyHunters has claimed responsibility. The attackers say they stole about 3 million patient records, or 169 GB of data. These claims have not been independently verified.",
+      "category": "data_breach",
+      "importance": "high",
+      "importance_rationale": "The claimed breach is large, with millions of patient records, at a major regulated pharmaceutical company. Pharma is not one of the target industries, and the data theft is not confirmed.",
+      "location_relevance": {
+        "US": 40,
+        "Europe": 80,
+        "MEA": 20,
+        "Other": 20
+      },
+      "countries_mentioned": [
+        "CH"
+      ],
+      "industry_relevance": {
+        "energy_services": 10,
+        "telecommunications": 10,
+        "private_banking": 10,
+        "investment_management": 10,
+        "government": 10,
+        "retail_banking": 10,
+        "global_it_services": 20,
+        "logistics": 10,
+        "industrial_manufacturing": 30,
+        "automotive": 10
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 30,
+        "vuln_exposure_mgmt": 20,
+        "devsecops": 10,
+        "siem_detection": 40,
+        "iam_pam": 45,
+        "email_phishing": 35,
+        "data_protection_dlp": 80,
+        "ot_ics": 5,
+        "grc_audit": 50,
+        "security_automation": 15,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [
+        "ShinyHunters"
+      ],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The source gives no technical indicators. As an assessment, monitoring for large data transfers out of the network and unusual SaaS access may help.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "industrial_manufacturing",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Track the investigation until the claims are confirmed. Meanwhile, review access controls and data-loss monitoring for stores holding patient or customer data.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.cybersecuritydive.com/news/roche-investigates-cyberattack-group-link-ShinyHunters/876535/",
+          "source": "Cybersecurity Dive",
+          "published": "2026-12-07T14:24:44+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "The claimed breach is large, with millions of patient records, at a major regulated pharmaceutical company. Pharma is not one of the target industries, and the data theft is not confirmed.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 72.0,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 12.0,
+        "industry": 3.0,
+        "practice": 12.0,
+        "weighted_total": 72.0,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
       "cluster_id": "ba472f60314b6bc5cecf7179",
       "headline": "274 million email addresses allegedly from DoorDash breach added to Have I Been Pwned",
       "summary": "Have I Been Pwned received 274 million unique email addresses that are reportedly linked to the DoorDash hack disclosed last week. The source describes the link to DoorDash as alleged, and the full extent of the exposed data is not stated.",
@@ -2787,107 +2886,6 @@
       "included": true
     },
     {
-      "cluster_id": "94f3bf2a7f05b04edc73bcb4",
-      "headline": "FBI warns attackers use AI to automate intrusions, urges automated incident response",
-      "summary": "The FBI says threat actors are using AI to automate attacks on government and private-sector organizations worldwide. It advises defenders to automate incident response so they can keep up with the faster pace of these attacks. The source summary names no specific techniques or victims.",
-      "category": "regulation_policy",
-      "importance": "medium",
-      "importance_rationale": "This is government guidance on a broad trend. No specific exploited vulnerability or named incident is reported.",
-      "location_relevance": {
-        "US": 85,
-        "Europe": 60,
-        "MEA": 60,
-        "Other": 60
-      },
-      "countries_mentioned": [
-        "US"
-      ],
-      "industry_relevance": {
-        "energy_services": 40,
-        "telecommunications": 40,
-        "private_banking": 40,
-        "investment_management": 40,
-        "government": 65,
-        "retail_banking": 40,
-        "global_it_services": 50,
-        "logistics": 40,
-        "industrial_manufacturing": 40,
-        "automotive": 40
-      },
-      "practice_area_relevance": {
-        "zero_trust_cloud": 20,
-        "vuln_exposure_mgmt": 30,
-        "devsecops": 10,
-        "siem_detection": 65,
-        "iam_pam": 20,
-        "email_phishing": 20,
-        "data_protection_dlp": 15,
-        "ot_ics": 10,
-        "grc_audit": 30,
-        "security_automation": 85,
-        "ai_governance": 60
-      },
-      "affected_technologies": [],
-      "cves": [],
-      "threat_actors": [],
-      "regulations": [],
-      "attack_techniques": [],
-      "detection_refs": [],
-      "detection_coverage_note": "The source gives no specific TTPs. As an assessment, the main points to check are how quickly the SOC can triage and contain incidents, and how much of that work is automated.",
-      "related_case_studies": [
-        "security-at-telecom-scale"
-      ],
-      "business_signal": {
-        "present": false,
-        "type": "technology_shift",
-        "sector": "government",
-        "region": "US",
-        "rationale": ""
-      },
-      "recommended_action": "Check how fast incidents are detected and contained today. Identify response playbooks that could be automated.",
-      "confidence": 0.7,
-      "sources": [
-        {
-          "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-          "source": "BleepingComputer",
-          "published": "2026-12-06T17:23:14+00:00",
-          "date_inferred": false
-        }
-      ],
-      "overrides": [],
-      "model_importance": "medium",
-      "model_importance_rationale": "This is government guidance on a broad trend. No specific exploited vulnerability or named incident is reported.",
-      "watch_tech": [],
-      "cve_details": {},
-      "risk_evidence": {
-        "exploitation_reported": [],
-        "rce": [],
-        "critical_flaw": [],
-        "emergency_patch": [],
-        "public_poc": [],
-        "supply_chain_compromise": [],
-        "certificate_compromise": [],
-        "worldwide": [
-          "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
-        ]
-      },
-      "exposure_scope": "Source-specific or unestablished",
-      "independent_sources_24h": 1,
-      "priority": 59.0,
-      "priority_breakdown": {
-        "importance": 27.0,
-        "location": 12.75,
-        "industry": 6.5,
-        "practice": 12.75,
-        "weighted_total": 59.0,
-        "severity_band": [
-          35,
-          64.99
-        ]
-      },
-      "included": true
-    },
-    {
       "cluster_id": "3b2f098769486fa452fcaa5f",
       "headline": "Patchwork espionage campaigns use BADNEWS backdoor against 123 organizations in South Asia and China",
       "summary": "Researchers attribute several spear-phishing espionage campaigns to Patchwork, an India-nexus actor. The campaigns used the BADNEWS backdoor against 123 organizations, mainly government and telecom bodies in Pakistan, China and Sri Lanka.",
@@ -3392,6 +3390,103 @@
       "included": true
     },
     {
+      "cluster_id": "d3ea74302ec2d99f36224056",
+      "headline": "Government and industry clash over proposed restrictions on AI encryption research",
+      "summary": "A proposal to restrict AI-related encryption research has drawn opposition. Industry leaders and independent experts argue such controls would hurt national security. The proposal is still under debate.",
+      "category": "regulation_policy",
+      "importance": "medium",
+      "importance_rationale": "This is a proposed policy that is still being debated, with no binding effect yet.",
+      "location_relevance": {
+        "US": 70,
+        "Europe": 15,
+        "MEA": 5,
+        "Other": 5
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 15,
+        "private_banking": 10,
+        "investment_management": 10,
+        "government": 50,
+        "retail_banking": 10,
+        "global_it_services": 30,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 5,
+        "devsecops": 10,
+        "siem_detection": 0,
+        "iam_pam": 5,
+        "email_phishing": 0,
+        "data_protection_dlp": 25,
+        "ot_ics": 0,
+        "grc_audit": 35,
+        "security_automation": 0,
+        "ai_governance": 60
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable to detection.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "government",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Monitor the policy debate for any research or export controls that could affect AI security work.",
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.cybersecuritydive.com/news/ai-encryption-nsa-security-research-restrictions-proposal/876560/",
+          "source": "Cybersecurity Dive",
+          "published": "2026-12-07T15:53:24+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is a proposed policy that is still being debated, with no binding effect yet.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 51.5,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 10.5,
+        "industry": 5.0,
+        "practice": 9.0,
+        "weighted_total": 51.5,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
       "cluster_id": "2055a0fac7c49c3679c5870b",
       "headline": "Anthropic evaluates honeytokens as tripwires against AI agent sandbox escapes",
       "summary": "Anthropic replayed recorded AI agent sandbox escapes from tests run in deliberately weakened environments. It reports that decoy credentials, or honeytokens, would have stopped 93% of them by blocking prompts that contained the decoys. This is research only. It does not describe a new vulnerability or an attack seen in the wild.",
@@ -3701,6 +3796,105 @@
         "location": 9.0,
         "industry": 4.5,
         "practice": 9.75,
+        "weighted_total": 50.25,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "faa43c6924ae45b3600f8997",
+      "headline": "NuGet introduces staged publishing with new release security controls",
+      "summary": "NuGet has added staged publishing, which introduces security controls for package releases and CI/CD workflows. It follows years of release delays around Patch Tuesday.",
+      "category": "vendor_product",
+      "importance": "medium",
+      "importance_rationale": "This is a notable change to a major package ecosystem that strengthens supply-chain controls.",
+      "location_relevance": {
+        "US": 50,
+        "Europe": 50,
+        "MEA": 50,
+        "Other": 50
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 20,
+        "telecommunications": 20,
+        "private_banking": 20,
+        "investment_management": 20,
+        "government": 20,
+        "retail_banking": 20,
+        "global_it_services": 45,
+        "logistics": 20,
+        "industrial_manufacturing": 20,
+        "automotive": 20
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 15,
+        "devsecops": 75,
+        "siem_detection": 5,
+        "iam_pam": 10,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 0,
+        "grc_audit": 10,
+        "security_automation": 15,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "NuGet"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable to detection.",
+      "related_case_studies": [
+        "vendor-release-automation"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Teams that publish .NET packages should evaluate staged publishing for their CI/CD release pipelines.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://socket.dev/blog/nuget-staged-publishing",
+          "source": "Socket.dev Blog",
+          "published": "2026-12-07T16:17:48+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is a notable change to a major package ecosystem that strengthens supply-chain controls.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 50.25,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 7.5,
+        "industry": 4.5,
+        "practice": 11.25,
         "weighted_total": 50.25,
         "severity_band": [
           35,
@@ -5399,6 +5593,124 @@
       "included": false
     },
     {
+      "cluster_id": "940dbabdc7e32f79e8401170",
+      "headline": "Weekly recap: Exchange zero-day, iPhone exploit kits, AI-powered attacks and fake MCP servers",
+      "summary": "This weekly roundup covers an Exchange zero-day, iPhone exploit kits, AI-assisted attacks and fake MCP servers. The supplied excerpt gives no details on any of these items.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "This is a recap article, and the excerpt gives no specifics. The Exchange zero-day item should be checked against primary sources.",
+      "location_relevance": {
+        "US": 40,
+        "Europe": 40,
+        "MEA": 40,
+        "Other": 40
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 40,
+        "private_banking": 40,
+        "investment_management": 40,
+        "government": 40,
+        "retail_banking": 40,
+        "global_it_services": 40,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 15,
+        "vuln_exposure_mgmt": 45,
+        "devsecops": 20,
+        "siem_detection": 30,
+        "iam_pam": 15,
+        "email_phishing": 20,
+        "data_protection_dlp": 10,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 5,
+        "ai_governance": 30
+      },
+      "affected_technologies": [
+        "Exchange",
+        "Model Context Protocol (MCP)",
+        "iPhone"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The excerpt gives no detection details. As an assessment, primary advisories should be checked for detection guidance.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Confirm the Exchange zero-day details with Microsoft's advisories and prioritize patching if it applies to your environment.",
+      "confidence": 0.4,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+          "source": "The Hacker News",
+          "published": "2026-12-07T16:12:42+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a recap article, and the excerpt gives no specifics. The Exchange zero-day item should be checked against primary sources.",
+      "watch_tech": [
+        {
+          "name": "Exchange",
+          "aliases": [
+            "Microsoft Exchange",
+            "Exchange Server"
+          ],
+          "cross_industry": true,
+          "vendor": "microsoft"
+        },
+        {
+          "name": "Model Context Protocol (MCP)",
+          "aliases": [
+            "Model Context Protocol",
+            "MCP"
+          ],
+          "cross_industry": false,
+          "vendor": "ai"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 25.75,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 6.0,
+        "industry": 4.0,
+        "practice": 6.75,
+        "weighted_total": 25.75,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
       "cluster_id": "841a01a91b10abc37ff17366",
       "headline": "Saviynt releases Agent Identity Authority, an identity provider for AI agents",
       "summary": "Saviynt has made Agent Identity Authority generally available within Saviynt Zuma. It is an identity provider for AI agents and other non-human identities. It links each agent's actions to the human or system that authorized them and keeps that delegated authority as tasks pass between agents and systems.",
@@ -6303,6 +6615,110 @@
       "included": false
     },
     {
+      "cluster_id": "a0bc238f53fc8d13a658c08f",
+      "headline": "GitHub launches Copilot Fusion, a coding agent that selects models per task",
+      "summary": "GitHub introduced Copilot Fusion, which picks the models, workflow and reasoning effort for each step of an agentic coding task. GitHub says it ranks first on a coding-agent benchmark at lower cost.",
+      "category": "vendor_product",
+      "importance": "low",
+      "importance_rationale": "This is a product announcement with no security impact.",
+      "location_relevance": {
+        "US": 20,
+        "Europe": 20,
+        "MEA": 20,
+        "Other": 20
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 5,
+        "investment_management": 5,
+        "government": 5,
+        "retail_banking": 5,
+        "global_it_services": 20,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 25,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 5,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 5,
+        "ai_governance": 35
+      },
+      "affected_technologies": [
+        "GitHub"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable to detection.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Review the new tool under your AI coding-assistant governance policy before adopting it.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "source": "GitHub Security Blog",
+          "published": "2026-12-07T16:54:29+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a product announcement with no security impact.",
+      "watch_tech": [
+        {
+          "name": "GitHub",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "devops_appsec"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 19.25,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 3.0,
+        "industry": 2.0,
+        "practice": 5.25,
+        "weighted_total": 19.25,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
       "cluster_id": "1bab589296c523ad5dcb09ee",
       "headline": "Method Security raises $140M Series B at $1.4B valuation",
       "summary": "Method Security closed a $140 million Series B round that values the company at $1.4 billion. It plans to grow its engineering and deployment teams so it can reach more finance and national security organizations in the US.",
@@ -7006,14 +7422,14 @@
   ],
   "counts": {
     "critical": 5,
-    "high": 19,
-    "medium": 22,
-    "low": 21
+    "high": 20,
+    "medium": 23,
+    "low": 23
   },
   "unclassified": 0,
   "duplicates_removed": 4,
   "new_kev": [],
-  "watch_hits": 14,
+  "watch_hits": 16,
   "watch": {
     "infrastructure": [
       {
@@ -7057,6 +7473,11 @@
         "technology": "Exchange",
         "headline": "Microsoft warns attackers are exploiting a critical Exchange Server vulnerability",
         "cluster_id": "020fa4ec1c3f919a0ffde438"
+      },
+      {
+        "technology": "Exchange",
+        "headline": "Weekly recap: Exchange zero-day, iPhone exploit kits, AI-powered attacks and fake MCP servers",
+        "cluster_id": "940dbabdc7e32f79e8401170"
       }
     ],
     "ai": [
@@ -7081,6 +7502,11 @@
         "cluster_id": "609a2b43e0f4fde6fee4d15d"
       },
       {
+        "technology": "Model Context Protocol (MCP)",
+        "headline": "Weekly recap: Exchange zero-day, iPhone exploit kits, AI-powered attacks and fake MCP servers",
+        "cluster_id": "940dbabdc7e32f79e8401170"
+      },
+      {
         "technology": "AI agent frameworks",
         "headline": "Saviynt releases Agent Identity Authority, an identity provider for AI agents",
         "cluster_id": "841a01a91b10abc37ff17366"
@@ -7094,6 +7520,13 @@
         "technology": "AI agent frameworks",
         "headline": "Sponsored piece argues identity architecture must change to handle AI agents",
         "cluster_id": "c3aa6fb4aeba1071b6ad3e34"
+      }
+    ],
+    "devops_appsec": [
+      {
+        "technology": "GitHub",
+        "headline": "GitHub launches Copilot Fusion, a coding agent that selects models per task",
+        "cluster_id": "a0bc238f53fc8d13a658c08f"
       }
     ]
   },
@@ -7146,23 +7579,23 @@
       }
     ]
   },
-  "other_count": 17,
+  "other_count": 19,
   "source_health": {
-    "at": "2026-12-07T16:40:02.625546+00:00",
+    "at": "2026-12-07T17:46:53.573985+00:00",
     "enabled": 41,
     "failures": 3,
-    "new": 74,
+    "new": 5,
     "updated": 0,
     "sources": [
       {
         "name": "The Hacker News",
         "ok": true,
-        "new": 6
+        "new": 1
       },
       {
         "name": "BleepingComputer",
         "ok": true,
-        "new": 11
+        "new": 0
       },
       {
         "name": "Ars Technica Security",
@@ -7172,22 +7605,22 @@
       {
         "name": "Help Net Security",
         "ok": true,
-        "new": 10
+        "new": 0
       },
       {
         "name": "SecurityWeek",
         "ok": true,
-        "new": 8
+        "new": 0
       },
       {
         "name": "Dark Reading",
         "ok": true,
-        "new": 1
+        "new": 0
       },
       {
         "name": "Infosecurity Magazine",
         "ok": true,
-        "new": 5
+        "new": 0
       },
       {
         "name": "Cybersecurity Dive",
@@ -7202,17 +7635,17 @@
       {
         "name": "The Record",
         "ok": true,
-        "new": 4
+        "new": 0
       },
       {
         "name": "CyberScoop",
         "ok": true,
-        "new": 3
+        "new": 0
       },
       {
         "name": "Schneier on Security",
         "ok": true,
-        "new": 1
+        "new": 0
       },
       {
         "name": "Microsoft Security Blog",
@@ -7250,17 +7683,17 @@
       {
         "name": "Simon Willison (prompt injection)",
         "ok": true,
-        "new": 2
+        "new": 0
       },
       {
         "name": "Socket.dev Blog",
         "ok": true,
-        "new": 0
+        "new": 1
       },
       {
         "name": "SANS ISC",
         "ok": true,
-        "new": 2
+        "new": 0
       },
       {
         "name": "CISA IT Advisories",
@@ -7290,12 +7723,12 @@
       {
         "name": "MSRC Update Guide",
         "ok": true,
-        "new": 4
+        "new": 0
       },
       {
         "name": "CERT-EU Security Advisories",
         "ok": true,
-        "new": 1
+        "new": 0
       },
       {
         "name": "CERT-EU Threat Intelligence",
@@ -7305,7 +7738,7 @@
       {
         "name": "Security.NL",
         "ok": true,
-        "new": 12
+        "new": 0
       },
       {
         "name": "Contagio",
@@ -7315,7 +7748,7 @@
       {
         "name": "GitHub Security Blog",
         "ok": true,
-        "new": 0
+        "new": 1
       },
       {
         "name": "Google Project Zero",
@@ -7350,7 +7783,7 @@
       {
         "name": "Qualys ThreatPROTECT",
         "ok": true,
-        "new": 1
+        "new": 0
       },
       {
         "name": "Seebug Vulnerabilities",
@@ -7361,7 +7794,7 @@
       {
         "name": "Censys Blog",
         "ok": true,
-        "new": 1
+        "new": 0
       },
       {
         "name": "Shodan Blog",
@@ -7430,12 +7863,10 @@
     "audit-ready-by-design": [
       "c7fadf700ef704a2d712ec5f"
     ],
-    "security-at-telecom-scale": [
-      "94f3bf2a7f05b04edc73bcb4"
-    ],
     "vendor-release-automation": [
       "80d8159e34835f446f25d6b6",
-      "f921b90af5f915232125f8f5"
+      "f921b90af5f915232125f8f5",
+      "faa43c6924ae45b3600f8997"
     ]
   }
 }
