@@ -1,0 +1,891 @@
+{
+  "kind": "daily",
+  "period": "2026-12-13",
+  "start": "2026-12-12T19:44:06.700427+00:00",
+  "end": "2026-12-13T19:44:06.700427+00:00",
+  "timezone": "Europe/Amsterdam",
+  "synthetic": false,
+  "items": [
+    {
+      "cluster_id": "69e168621df9b11b8fb1f7cf",
+      "headline": "China-linked StormBamboo uses Nepal-Tibet flood lures to deliver Sliver to Tibetan groups",
+      "summary": "Volexity attributes a spear-phishing campaign against Tibetan organizations to StormBamboo, a China-nexus espionage group that overlaps with Bronze Highland. The lures reference the August 2026 Nepal-Tibet floods and deliver the Sliver implant. The headline cites more than 200 targets.",
+      "category": "apt_nation_state",
+      "importance": "medium",
+      "importance_rationale": "Threat research on a targeted espionage campaign against civil-society groups outside the target industries and regions.",
+      "location_relevance": {
+        "US": 20,
+        "Europe": 20,
+        "MEA": 10,
+        "Other": 55
+      },
+      "countries_mentioned": [
+        "CN",
+        "NP"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 3,
+        "investment_management": 3,
+        "government": 25,
+        "retail_banking": 3,
+        "global_it_services": 5,
+        "logistics": 3,
+        "industrial_manufacturing": 3,
+        "automotive": 3
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 5,
+        "devsecops": 0,
+        "siem_detection": 50,
+        "iam_pam": 5,
+        "email_phishing": 60,
+        "data_protection_dlp": 15,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Sliver"
+      ],
+      "cves": [],
+      "threat_actors": [
+        "StormBamboo",
+        "StormCloud",
+        "Bronze Highland"
+      ],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: existing Sliver C2 detections and phishing-attachment controls likely cover much of this activity. No rules were linked in the source.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "sector_campaign",
+        "sector": "government",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Check that Sliver implant detections and disaster-themed phishing lures are covered in email and EDR tooling.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+          "source": "The Hacker News",
+          "published": "2026-12-13T06:14:43+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "Threat research on a targeted espionage campaign against civil-society groups outside the target industries and regions.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 46.75,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 8.25,
+        "industry": 2.5,
+        "practice": 9.0,
+        "weighted_total": 46.75,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "e09c4e9a2870d8e080b7313f",
+      "headline": "Cloudflare to withdraw 1.1.1.1 public DNS resolver in Belgium after court blocking order",
+      "summary": "Cloudflare says it will stop offering its 1.1.1.1 public DNS resolver in Belgium on January 2, 2027. The move follows a court order requiring it to block access to copyright-infringing websites. Organizations in Belgium that use 1.1.1.1 as a resolver will need another DNS service.",
+      "category": "regulation_policy",
+      "importance": "medium",
+      "importance_rationale": "This is a service withdrawal driven by a court decision, limited to one country. There is no vulnerability or attack involved, but it may disrupt operations for Belgian users who rely on 1.1.1.1.",
+      "location_relevance": {
+        "US": 5,
+        "Europe": 60,
+        "MEA": 2,
+        "Other": 2
+      },
+      "countries_mentioned": [
+        "BE"
+      ],
+      "industry_relevance": {
+        "energy_services": 15,
+        "telecommunications": 45,
+        "private_banking": 15,
+        "investment_management": 15,
+        "government": 20,
+        "retail_banking": 15,
+        "global_it_services": 40,
+        "logistics": 15,
+        "industrial_manufacturing": 15,
+        "automotive": 10
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 40,
+        "vuln_exposure_mgmt": 5,
+        "devsecops": 5,
+        "siem_detection": 10,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 5,
+        "ot_ics": 5,
+        "grc_audit": 30,
+        "security_automation": 5,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Cloudflare",
+        "Cloudflare 1.1.1.1 DNS resolver"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "This is not a threat, so detection rules do not apply. Our assessment is that DNS query logs can help find Belgian endpoints, network devices or SASE/ZTNA configurations that still point to 1.1.1.1.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "telecommunications",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Before January 2, 2027, list every system in Belgium that is set to use 1.1.1.1 or 1.0.0.1, including hardcoded settings and DNS-over-HTTPS settings. Move them to an approved DNS resolver and check that name resolution still works.",
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+          "source": "BleepingComputer",
+          "published": "2026-12-13T15:26:13+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is a service withdrawal driven by a court decision, limited to one country. There is no vulnerability or attack involved, but it may disrupt operations for Belgian users who rely on 1.1.1.1.",
+      "watch_tech": [
+        {
+          "name": "Cloudflare",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "endpoint_network"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 46.5,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 9.0,
+        "industry": 4.5,
+        "practice": 6.0,
+        "weighted_total": 46.5,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "748a32a65f82eb73cc719c8e",
+      "headline": "SANS ISC diary covers ArtexPot deception against AI-orchestrated intrusion activity",
+      "summary": "A SANS ISC diary uses ARTEX to illustrate AI-orchestrated intrusions, in which reconnaissance, exploitation and follow-on steps run with little human input. It looks at how defensive deception could expose and disrupt these sequences before they reach production systems.",
+      "category": "research",
+      "importance": "medium",
+      "importance_rationale": "Threat research on emerging AI-driven intrusion TTPs and deception defenses, with no specific exploitation reported.",
+      "location_relevance": {
+        "US": 40,
+        "Europe": 40,
+        "MEA": 40,
+        "Other": 40
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 30,
+        "telecommunications": 30,
+        "private_banking": 30,
+        "investment_management": 30,
+        "government": 30,
+        "retail_banking": 30,
+        "global_it_services": 35,
+        "logistics": 30,
+        "industrial_manufacturing": 30,
+        "automotive": 30
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 15,
+        "devsecops": 0,
+        "siem_detection": 60,
+        "iam_pam": 5,
+        "email_phishing": 0,
+        "data_protection_dlp": 5,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 30,
+        "ai_governance": 40
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: honeypots and deception assets could flag fast automated intrusion chains that signature detections may miss.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Consider using deception assets and alerting on rapid automated recon-to-exploit sequences.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://isc.sans.edu/diary/rss/33618",
+          "source": "SANS ISC",
+          "published": "2026-12-13T15:02:32+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "Threat research on emerging AI-driven intrusion TTPs and deception defenses, with no specific exploitation reported.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 45.5,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 6.0,
+        "industry": 3.5,
+        "practice": 9.0,
+        "weighted_total": 45.5,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "44eda98b29344ebf50295687",
+      "headline": "Weekly recap: actively attacked IIS flaw gets rushed fix; HCP Terraform breach reported",
+      "summary": "Help Net Security's weekly roundup reports that Microsoft rushed a fix for a new IIS flaw under attack and that HCP Terraform was breached. It also covers research on risky AI agent behavior. The recap provides no CVE or technical details.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "Recap article; the underlying events should be classified from primary reporting.",
+      "location_relevance": {
+        "US": 40,
+        "Europe": 40,
+        "MEA": 40,
+        "Other": 40
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 40,
+        "private_banking": 40,
+        "investment_management": 40,
+        "government": 40,
+        "retail_banking": 40,
+        "global_it_services": 45,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 30,
+        "vuln_exposure_mgmt": 45,
+        "devsecops": 35,
+        "siem_detection": 25,
+        "iam_pam": 15,
+        "email_phishing": 0,
+        "data_protection_dlp": 10,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 5,
+        "ai_governance": 25
+      },
+      "affected_technologies": [
+        "Microsoft IIS",
+        "HCP Terraform",
+        "Terraform"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The recap does not include enough detail to assess detection coverage.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Follow primary advisories on the IIS flaw and the HCP Terraform breach. Prioritize IIS patching once details are confirmed.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
+          "source": "Help Net Security",
+          "published": "2026-12-13T09:00:12+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "Recap article; the underlying events should be classified from primary reporting.",
+      "watch_tech": [
+        {
+          "name": "Terraform",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "infrastructure"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 26.25,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 6.0,
+        "industry": 4.5,
+        "practice": 6.75,
+        "weighted_total": 26.25,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "4c67cf659ca71700c4f20f4b",
+      "headline": "Datasette releases plugin enabling sign-in with Bluesky and AT Protocol identities",
+      "summary": "The new datasette-auth-atproto 0.1 plugin lets users authenticate to Datasette instances with Bluesky or other AT Protocol identifiers. Unlike traditional OAuth providers, no third-party app registration is required.",
+      "category": "vendor_product",
+      "importance": "low",
+      "importance_rationale": "Open-source plugin release with no security incident or vulnerability.",
+      "location_relevance": {
+        "US": 10,
+        "Europe": 10,
+        "MEA": 10,
+        "Other": 10
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 2,
+        "telecommunications": 2,
+        "private_banking": 2,
+        "investment_management": 2,
+        "government": 2,
+        "retail_banking": 2,
+        "global_it_services": 5,
+        "logistics": 2,
+        "industrial_manufacturing": 2,
+        "automotive": 2
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 5,
+        "siem_detection": 0,
+        "iam_pam": 20,
+        "email_phishing": 0,
+        "data_protection_dlp": 3,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Datasette",
+        "AT Protocol",
+        "Bluesky"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable; no threat activity described.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action needed; teams using Datasette should assess decentralized identity sign-in against access policies before adoption.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+          "source": "Simon Willison (prompt injection)",
+          "published": "2026-12-12T23:35:39+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "Open-source plugin release with no security incident or vulnerability.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 14.0,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 1.5,
+        "industry": 0.5,
+        "practice": 3.0,
+        "weighted_total": 14.0,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "809d5ea15c65ed5e7d259cb5",
+      "headline": "Video walkthrough covers Bluesky sign-in for Datasette and its permissions model",
+      "summary": "This tutorial video shows the datasette-auth-atproto plugin, which adds AT Protocol identity sign-in. It also gives an overview of how Datasette handles authentication and permissions.",
+      "category": "vendor_product",
+      "importance": "low",
+      "importance_rationale": "Tutorial content about an open-source tool, with no security risk.",
+      "location_relevance": {
+        "US": 10,
+        "Europe": 10,
+        "MEA": 10,
+        "Other": 10
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 2,
+        "telecommunications": 2,
+        "private_banking": 2,
+        "investment_management": 2,
+        "government": 2,
+        "retail_banking": 2,
+        "global_it_services": 5,
+        "logistics": 2,
+        "industrial_manufacturing": 2,
+        "automotive": 2
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 5,
+        "siem_detection": 0,
+        "iam_pam": 20,
+        "email_phishing": 0,
+        "data_protection_dlp": 3,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Datasette",
+        "AT Protocol",
+        "Bluesky"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action required.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+          "source": "Simon Willison (prompt injection)",
+          "published": "2026-12-12T23:54:53+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "Tutorial content about an open-source tool, with no security risk.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 14.0,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 1.5,
+        "industry": 0.5,
+        "practice": 3.0,
+        "weighted_total": 14.0,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    }
+  ],
+  "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 3,
+    "low": 3
+  },
+  "unclassified": 0,
+  "duplicates_removed": 0,
+  "new_kev": [],
+  "watch_hits": 2,
+  "watch": {
+    "endpoint_network": [
+      {
+        "technology": "Cloudflare",
+        "headline": "Cloudflare to withdraw 1.1.1.1 public DNS resolver in Belgium after court blocking order",
+        "cluster_id": "e09c4e9a2870d8e080b7313f"
+      }
+    ],
+    "infrastructure": [
+      {
+        "technology": "Terraform",
+        "headline": "Weekly recap: actively attacked IIS flaw gets rushed fix; HCP Terraform breach reported",
+        "cluster_id": "44eda98b29344ebf50295687"
+      }
+    ]
+  },
+  "regulations": {},
+  "other_count": 3,
+  "source_health": {
+    "at": "2026-12-13T19:44:06.700427+00:00",
+    "enabled": 41,
+    "failures": 3,
+    "new": 6,
+    "updated": 0,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "BleepingComputer",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "Ars Technica Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Help Net Security",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "SecurityWeek",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Dark Reading",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Infosecurity Magazine",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Cybersecurity Dive",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "KrebsOnSecurity",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "The Record",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CyberScoop",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Schneier on Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Microsoft Security Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Unit 42",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Cisco Talos",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CISA OT Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 217,
+        "failed": 0
+      },
+      {
+        "name": "Claroty Team82",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "OWASP GenAI Security Project",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Simon Willison (prompt injection)",
+        "ok": true,
+        "new": 2
+      },
+      {
+        "name": "Socket.dev Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "SANS ISC",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "CISA IT Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 59,
+        "failed": 0
+      },
+      {
+        "name": "CISA Vulnerability Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 6,
+        "failed": 0
+      },
+      {
+        "name": "MSRC Update Guide",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CERT-EU Security Advisories",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CERT-EU Threat Intelligence",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Security.NL",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Contagio",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GitHub Security Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Google Project Zero",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GreyNoise Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GreyNoise Labs",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Metasploit Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Qualys Vulnerabilities and Threat Research",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "ReversingLabs Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Qualys ThreatPROTECT",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Seebug Vulnerabilities",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "Censys Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Shodan Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Amazon Linux Security Center",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "Anthropic Research",
+        "ok": false,
+        "new": 0,
+        "entries": 24,
+        "invalid": 1,
+        "future": 0,
+        "ignored": 0,
+        "error": "Invalid publisher index entries; valid entries retained"
+      }
+    ]
+  },
+  "enrichment_warnings": [],
+  "kev_provenance": {
+    "released": "2026-12-11T20:18:40.565400+00:00",
+    "version": "2026.12.11",
+    "count": 1826,
+    "source": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "checked": "2026-12-13T19:44:06.700427+00:00"
+  },
+  "coverage_notes": [
+    "CISA coverage includes KEV and structured IT, OT and vulnerability advisories. GovDelivery email announcements are not collected; broader CISA announcements may be absent.",
+    "Threat-intelligence additions use public publisher feeds and EPSS. Vendor research feeds do not provide full commercial database coverage. Contagio and GreyNoise Labs had no entries inside retention, and Seebug RSS was empty at verification on 2026-10-18."
+  ],
+  "cases": {}
+}
