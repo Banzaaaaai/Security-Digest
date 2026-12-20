@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>SecDigest daily 2026-12-20</title>
+<style>body{color-scheme:light dark}a{overflow-wrap:anywhere}table{font-variant-numeric:tabular-nums}@media(prefers-color-scheme:dark){body,.paper{background:#111827!important;color:#e5e7eb!important}td,th{border-color:#475569!important}a{color:#93c5fd!important}h2{color:#e5e7eb!important}}</style>
+</head>
+
+<body style="margin:0;padding:0;background:#edf1f6;color:#172033;font-family:Segoe UI,Arial,sans-serif;font-size:14px;line-height:1.6">
+<table role="presentation" style="width:100%;border-collapse:collapse"><tr><td align="center" style="padding:16px 8px">
+<table role="presentation" class="paper" style="width:100%;max-width:1200px;border-collapse:collapse;background:#ffffff"><tr><td style="padding:26px 20px;background:#16263e;color:#ffffff">
+<p style="margin:0;font-size:12px;letter-spacing:2px;color:#b9cee7">SECURITY INTELLIGENCE</p>
+<h1 style="margin:6px 0;font-size:27px;line-height:1.25">SecDigest · Daily</h1><p style="margin:0;color:#d8e4f4">2026-12-20 · Enterprise security architecture</p></td></tr>
+<tr><td style="padding:16px 20px;overflow-wrap:anywhere">
+
+
+<p style="margin:10px 0">Window: 2026-12-19T06:03:34.336634+00:00 to 2026-12-20T06:03:34.336634+00:00 (end exclusive). Display timezone: Europe/Amsterdam.</p>
+
+
+<p style="margin:10px 0">Relevance percentages measure applicability, not attack probability or victim share. Global software issues apply in every region where affected versions are used. Priority /100 uses severity bands: critical 85-100, high 65-84.99, medium 35-64.99, low 0-34.99.</p>
+
+
+<p style="margin:10px 0">CRITICAL 0 · HIGH 4 · MEDIUM 3 · LOW 2 · New KEV entries 0 · Watch technology hits 1</p>
+
+
+<p style="margin:10px 0">Source health: 41 enabled feeds; 3 failures; 9 new articles at last ingestion.</p>
+
+
+<p style="margin:10px 0">Coverage note: CISA coverage includes KEV and structured IT, OT and vulnerability advisories. GovDelivery email announcements are not collected; broader CISA announcements may be absent.</p>
+
+
+<p style="margin:10px 0">Coverage note: Threat-intelligence additions use public publisher feeds and EPSS. Vendor research feeds do not provide full commercial database coverage. Contagio and GreyNoise Labs had no entries inside retention, and Seebug RSS was empty at verification on 2026-10-18.</p>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Critical / High: act now</h2>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #92400e">
+<span style="padding:3px 7px;background:#92400e;color:#ffffff;font-size:11px;font-weight:bold">HIGH</span><span style="font-size:12px"> · Priority 79.5</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">Project Zero triggers critical Linux kernel TCP flaw without Multipath TCP enabled</h3><p style="font-size:12px;margin:8px 0">US 90% · Europe 90% · MEA 90% · Other 90% · Global IT services 75% · Telecommunications 70% · Vulnerability and exposure management 90% · Zero Trust and cloud security 40%</p><p>Google Project Zero researcher Jann Horn triggered a critical Linux kernel TCP flaw over a single ordinary TCP connection. This shows that turning off Multipath TCP does not remove exposure. The lab test used a modified kernel, and a fix has been available since October.</p>
+<p><strong>Why it matters:</strong> The flaw is critical, sits in widely deployed kernel code and now has a demonstrated trigger path. No exploitation in the wild has been reported.</p><p><strong>Action:</strong> Confirm that Linux systems run kernels that include the October fix. Disabling MPTCP alone should not be treated as a mitigation.</p>
+
+<p><strong>Detection assessment:</strong> The source does not link any detection rules. Our assessment is that network detection would be difficult, so patching is the main control.</p>
+<p><strong>Sources:</strong> <a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</p>
+</td></tr></table>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #92400e">
+<span style="padding:3px 7px;background:#92400e;color:#ffffff;font-size:11px;font-weight:bold">HIGH</span><span style="font-size:12px"> · Priority 78.5</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">Acronis says two cPanel backup plugin privilege escalation flaws were exploited in targeted attacks</h3><p style="font-size:12px;margin:8px 0">US 80% · Europe 75% · MEA 70% · Other 70% · Global IT services 80% · Telecommunications 50% · Vulnerability and exposure management 90% · SIEM, monitoring and detection engineering 55%</p><p>Acronis says two high-severity local privilege escalation flaws in its cPanel backup plugin have been exploited. The vendor describes the attacks as limited and targeted. No CVE identifiers appear in the source.</p>
+<p><strong>Why it matters:</strong> No source-reported exploitation or recent KEV evidence; vulnerability capped at high.</p><p><strong>Action:</strong> Apply the Acronis plugin updates now and review cPanel servers for suspicious activity by local users.</p>
+
+<p><strong>Detection assessment:</strong> The source does not link any detection rules. Our assessment is that hunting for local privilege escalation on hosting servers is advisable.</p>
+<p><strong>Sources:</strong> <a href="https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">SecurityWeek</a>
+
+</p>
+<p style="font-size:11px">Scoring overrides: No source-reported exploitation or recent KEV evidence; vulnerability capped at high</p></td></tr></table>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #92400e">
+<span style="padding:3px 7px;background:#92400e;color:#ffffff;font-size:11px;font-weight:bold">HIGH</span><span style="font-size:12px"> · Priority 78.5</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">CISA adds two exploited Acronis Backup plugin flaws for cPanel/WHM to KEV catalog</h3><p style="font-size:12px;margin:8px 0">US 80% · Europe 75% · MEA 70% · Other 70% · Global IT services 80% · Telecommunications 50% · Vulnerability and exposure management 90% · SIEM, monitoring and detection engineering 55%</p><p>CISA has added two high-severity vulnerabilities in the Acronis Backup plugin for cPanel and WHM on Linux to its Known Exploited Vulnerabilities catalog, citing reports of active exploitation. The flaws affect Linux hosting servers that use the plugin. The source does not list CVE identifiers.</p>
+<p><strong>Why it matters:</strong> No source-reported exploitation or recent KEV evidence; vulnerability capped at high.</p><p><strong>Action:</strong> Find every cPanel/WHM server running the Acronis Backup plugin, apply Acronis fixes and check those hosts for signs of privilege escalation.</p>
+
+<p><strong>Detection assessment:</strong> The sources do not link any detection rules. Our assessment is that monitoring for unexpected root-level processes on cPanel hosts would help detect this activity.</p>
+<p><strong>Sources:</strong> <a href="https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</p>
+<p style="font-size:11px">Scoring overrides: No source-reported exploitation or recent KEV evidence; vulnerability capped at high</p></td></tr></table>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #92400e">
+<span style="padding:3px 7px;background:#92400e;color:#ffffff;font-size:11px;font-weight:bold">HIGH</span><span style="font-size:12px"> · Priority 76.0</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">Fake fix comments on GitHub issues for Codex, Claude Code and other projects push malware via PowerShell</h3><p style="font-size:12px;margin:8px 0">US 80% · Europe 80% · MEA 75% · Other 75% · Global IT services 70% · Energy services 40% · Secure software delivery and DevSecOps 80% · SIEM, monitoring and detection engineering 65%</p><p>Attackers are replying to GitHub bug reports with fake fixes written to match each issue. The fixes trick users into running a PowerShell command that installs malware. The comments have appeared on OpenAI Codex and Anthropic Claude Code issues and on dozens of other projects.</p>
+<p><strong>Why it matters:</strong> This is a new social-engineering campaign aimed at developers on widely used platforms. There is no evidence that any package or repository was compromised.</p><p><strong>Action:</strong> Warn developers not to run commands posted in issue comments. Check developer endpoints for unusual PowerShell activity.</p>
+
+<p><strong>Detection assessment:</strong> As an assessment, EDR rules for suspicious PowerShell download-and-run activity on developer machines should catch this behaviour.</p>
+<p><strong>Sources:</strong> <a href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">BleepingComputer</a>
+
+</p>
+</td></tr></table>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Priority table</h2>
+
+
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:12px;"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Importance</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Headline</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Priority</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">US%</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Europe%</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">MEA%</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Other%</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Top 2 industries</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Top 2 practice areas</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">CVEs</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">KEV</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Case study</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Sources</th></tr></thead><tbody><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">HIGH</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Project Zero triggers critical Linux kernel TCP flaw without Multipath TCP enabled</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">79.5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">90</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">90</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">90</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">90</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Global IT services 75%; Telecommunications 70%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Vulnerability and exposure management 90%; Zero Trust and cloud security 40%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/continuous-vulnerability-management/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Continuous vulnerability management</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">HIGH</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Acronis says two cPanel backup plugin privilege escalation flaws were exploited in targeted attacks</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">78.5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">80</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">75</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Global IT services 80%; Telecommunications 50%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Vulnerability and exposure management 90%; SIEM, monitoring and detection engineering 55%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/continuous-vulnerability-management/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Continuous vulnerability management</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">SecurityWeek</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">HIGH</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">CISA adds two exploited Acronis Backup plugin flaws for cPanel/WHM to KEV catalog</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">78.5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">80</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">75</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Global IT services 80%; Telecommunications 50%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Vulnerability and exposure management 90%; SIEM, monitoring and detection engineering 55%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/continuous-vulnerability-management/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Continuous vulnerability management</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">HIGH</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Fake fix comments on GitHub issues for Codex, Claude Code and other projects push malware via PowerShell</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">76.0</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">80</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">80</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">75</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">75</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Global IT services 70%; Energy services 40%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Secure software delivery and DevSecOps 80%; SIEM, monitoring and detection engineering 65%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/security-in-the-delivery-path/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Security in the delivery path</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">BleepingComputer</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">MEDIUM</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Russian national sentenced in US for role in Sector16 ICS hacking operations</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">58.0</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">80</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">20</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">15</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">15</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Energy services 70%; Industrial manufacturing 60%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">OT and industrial control systems 80%; SIEM, monitoring and detection engineering 30%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/securing-offshore-operations/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Securing offshore operations</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">SecurityWeek</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">MEDIUM</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Konami discloses breach of Konami Style store affecting up to 2.24 million accounts</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">46.5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">10</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">10</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">60</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Retail banking 15%; Global IT services 10%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Data protection and DLP 60%; Audit readiness, governance and risk 30%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">BleepingComputer</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">MEDIUM</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Fake Meta Muse apps on Apple&#39;s App Store reportedly hijack Facebook accounts despite 2FA</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">43.25</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">50</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">50</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">45</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">45</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Retail banking 20%; Private banking 15%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Identity and privileged access 45%; Email protection and phishing response 40%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr></tbody></table></div>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Vulnerability watch</h2>
+
+
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:12px;"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">New KEV</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Vendor / product</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Added</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Due</th></tr></thead><tbody><tr><td colspan="4" style="padding:8px">None recorded.</td></tr></tbody></table></div>
+
+
+<p style="margin:10px 0">devops_appsec</p>
+
+
+<ul style="padding-left:20px;margin:10px 0"><li style="margin:6px 0">GitHub<br><a href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Fake fix comments on GitHub issues for Codex, Claude Code and other projects push malware via PowerShell</a>
+
+</li></ul>
+
+
+<p style="margin:10px 0">ai</p>
+
+
+<ul style="padding-left:20px;margin:10px 0"><li style="margin:6px 0">Claude Code<br><a href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Fake fix comments on GitHub issues for Codex, Claude Code and other projects push malware via PowerShell</a>
+
+</li></ul>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Regulation and policy</h2>
+
+
+<p style="margin:10px 0">No regulation or policy items in this window.</p>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Other</h2>
+
+
+<ul style="padding-left:20px;margin:10px 0"><li style="margin:6px 0"><a href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Commentary: Maciej Cegłowski on how coders and non-coders view AI differently</a>
+</li><li style="margin:6px 0"><a href="https://simonwillison.net/2026/Dec/19/datasette-io/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Behind the scenes: how datasette.io and its Advent calendar are built on Datasette</a>
+</li></ul>
+
+
+</td></tr><tr><td style="padding:18px 20px;border-top:1px solid #cbd5e1;font-size:11px">SecDigest · Original-source links accompany each story. Relevance scores are analytical assessments. Case studies are anonymized; no client involvement is implied.</td></tr></table>
+</td></tr></table></body></html>

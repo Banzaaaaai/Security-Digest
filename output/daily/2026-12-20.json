@@ -1,0 +1,1207 @@
+{
+  "kind": "daily",
+  "period": "2026-12-20",
+  "start": "2026-12-19T06:03:34.336634+00:00",
+  "end": "2026-12-20T06:03:34.336634+00:00",
+  "timezone": "Europe/Amsterdam",
+  "synthetic": false,
+  "items": [
+    {
+      "cluster_id": "237f9ceaedca1265a4ba4012",
+      "headline": "Project Zero triggers critical Linux kernel TCP flaw without Multipath TCP enabled",
+      "summary": "Google Project Zero researcher Jann Horn triggered a critical Linux kernel TCP flaw over a single ordinary TCP connection. This shows that turning off Multipath TCP does not remove exposure. The lab test used a modified kernel, and a fix has been available since October.",
+      "category": "research",
+      "importance": "high",
+      "importance_rationale": "The flaw is critical, sits in widely deployed kernel code and now has a demonstrated trigger path. No exploitation in the wild has been reported.",
+      "location_relevance": {
+        "US": 90,
+        "Europe": 90,
+        "MEA": 90,
+        "Other": 90
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 55,
+        "telecommunications": 70,
+        "private_banking": 55,
+        "investment_management": 55,
+        "government": 60,
+        "retail_banking": 55,
+        "global_it_services": 75,
+        "logistics": 55,
+        "industrial_manufacturing": 55,
+        "automotive": 55
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 40,
+        "vuln_exposure_mgmt": 90,
+        "devsecops": 15,
+        "siem_detection": 30,
+        "iam_pam": 5,
+        "email_phishing": 0,
+        "data_protection_dlp": 5,
+        "ot_ics": 20,
+        "grc_audit": 10,
+        "security_automation": 15,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Linux kernel",
+        "TCP"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The source does not link any detection rules. Our assessment is that network detection would be difficult, so patching is the main control.",
+      "related_case_studies": [
+        "continuous-vulnerability-management"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Confirm that Linux systems run kernels that include the October fix. Disabling MPTCP alone should not be treated as a mitigation.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+          "source": "The Hacker News",
+          "published": "2026-12-19T07:23:54+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "The flaw is critical, sits in widely deployed kernel code and now has a demonstrated trigger path. No exploitation in the wild has been reported.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [
+          "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+        ],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 79.5,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 13.5,
+        "industry": 7.5,
+        "practice": 13.5,
+        "weighted_total": 79.5,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "55f28be5cb2ba65389355da6",
+      "headline": "Acronis says two cPanel backup plugin privilege escalation flaws were exploited in targeted attacks",
+      "summary": "Acronis says two high-severity local privilege escalation flaws in its cPanel backup plugin have been exploited. The vendor describes the attacks as limited and targeted. No CVE identifiers appear in the source.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "No source-reported exploitation or recent KEV evidence; vulnerability capped at high.",
+      "location_relevance": {
+        "US": 80,
+        "Europe": 75,
+        "MEA": 70,
+        "Other": 70
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 50,
+        "private_banking": 40,
+        "investment_management": 40,
+        "government": 45,
+        "retail_banking": 40,
+        "global_it_services": 80,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 30,
+        "vuln_exposure_mgmt": 90,
+        "devsecops": 10,
+        "siem_detection": 55,
+        "iam_pam": 35,
+        "email_phishing": 0,
+        "data_protection_dlp": 35,
+        "ot_ics": 0,
+        "grc_audit": 20,
+        "security_automation": 20,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Acronis Backup plugin for cPanel/WHM",
+        "cPanel",
+        "Linux"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The source does not link any detection rules. Our assessment is that hunting for local privilege escalation on hosting servers is advisable.",
+      "related_case_studies": [
+        "continuous-vulnerability-management"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "global_it_services",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Apply the Acronis plugin updates now and review cPanel servers for suspicious activity by local users.",
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+          "source": "SecurityWeek",
+          "published": "2026-12-19T12:58:06+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [
+        "No source-reported exploitation or recent KEV evidence; vulnerability capped at high"
+      ],
+      "model_importance": "critical",
+      "model_importance_rationale": "Exploitation is confirmed for backup software used on hosting servers, and CISA has separately added the flaws to KEV. The attacks are reported as limited in scope.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 78.5,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 12.0,
+        "industry": 8.0,
+        "practice": 13.5,
+        "weighted_total": 78.5,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "712f9ddd456c9f3fb9197e3a",
+      "headline": "CISA adds two exploited Acronis Backup plugin flaws for cPanel/WHM to KEV catalog",
+      "summary": "CISA has added two high-severity vulnerabilities in the Acronis Backup plugin for cPanel and WHM on Linux to its Known Exploited Vulnerabilities catalog, citing reports of active exploitation. The flaws affect Linux hosting servers that use the plugin. The source does not list CVE identifiers.",
+      "category": "exploitation_in_the_wild",
+      "importance": "high",
+      "importance_rationale": "No source-reported exploitation or recent KEV evidence; vulnerability capped at high.",
+      "location_relevance": {
+        "US": 80,
+        "Europe": 75,
+        "MEA": 70,
+        "Other": 70
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 50,
+        "private_banking": 40,
+        "investment_management": 40,
+        "government": 45,
+        "retail_banking": 40,
+        "global_it_services": 80,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 30,
+        "vuln_exposure_mgmt": 90,
+        "devsecops": 10,
+        "siem_detection": 55,
+        "iam_pam": 35,
+        "email_phishing": 0,
+        "data_protection_dlp": 35,
+        "ot_ics": 0,
+        "grc_audit": 20,
+        "security_automation": 20,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Acronis Backup plugin for cPanel/WHM",
+        "cPanel",
+        "WebHost Manager",
+        "Linux"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The sources do not link any detection rules. Our assessment is that monitoring for unexpected root-level processes on cPanel hosts would help detect this activity.",
+      "related_case_studies": [
+        "continuous-vulnerability-management"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "global_it_services",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Find every cPanel/WHM server running the Acronis Backup plugin, apply Acronis fixes and check those hosts for signs of privilege escalation.",
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+          "source": "The Hacker News",
+          "published": "2026-12-19T06:49:06+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [
+        "No source-reported exploitation or recent KEV evidence; vulnerability capped at high"
+      ],
+      "model_importance": "critical",
+      "model_importance_rationale": "This is a new CISA KEV entry with reported active exploitation of backup software used on hosting infrastructure. Other reporting describes the attacks as limited and targeted.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 78.5,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 12.0,
+        "industry": 8.0,
+        "practice": 13.5,
+        "weighted_total": 78.5,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "69409391dcca332bda7678e8",
+      "headline": "Fake fix comments on GitHub issues for Codex, Claude Code and other projects push malware via PowerShell",
+      "summary": "Attackers are replying to GitHub bug reports with fake fixes written to match each issue. The fixes trick users into running a PowerShell command that installs malware. The comments have appeared on OpenAI Codex and Anthropic Claude Code issues and on dozens of other projects.",
+      "category": "fraud_phishing",
+      "importance": "high",
+      "importance_rationale": "This is a new social-engineering campaign aimed at developers on widely used platforms. There is no evidence that any package or repository was compromised.",
+      "location_relevance": {
+        "US": 80,
+        "Europe": 80,
+        "MEA": 75,
+        "Other": 75
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 40,
+        "private_banking": 40,
+        "investment_management": 40,
+        "government": 40,
+        "retail_banking": 40,
+        "global_it_services": 70,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 20,
+        "vuln_exposure_mgmt": 15,
+        "devsecops": 80,
+        "siem_detection": 65,
+        "iam_pam": 25,
+        "email_phishing": 50,
+        "data_protection_dlp": 25,
+        "ot_ics": 0,
+        "grc_audit": 15,
+        "security_automation": 20,
+        "ai_governance": 55
+      },
+      "affected_technologies": [
+        "GitHub",
+        "Claude Code",
+        "OpenAI Codex",
+        "PowerShell"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "As an assessment, EDR rules for suspicious PowerShell download-and-run activity on developer machines should catch this behaviour.",
+      "related_case_studies": [
+        "security-in-the-delivery-path"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "sector_campaign",
+        "sector": "global_it_services",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Warn developers not to run commands posted in issue comments. Check developer endpoints for unusual PowerShell activity.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+          "source": "BleepingComputer",
+          "published": "2026-12-19T15:26:32+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "This is a new social-engineering campaign aimed at developers on widely used platforms. There is no evidence that any package or repository was compromised.",
+      "watch_tech": [
+        {
+          "name": "GitHub",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "devops_appsec"
+        },
+        {
+          "name": "Claude Code",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "ai"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 76.0,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 12.0,
+        "industry": 7.0,
+        "practice": 12.0,
+        "weighted_total": 76.0,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "b804abe81ce78d938e63b9ab",
+      "headline": "Russian national sentenced in US for role in Sector16 ICS hacking operations",
+      "summary": "A US court has jailed Artem Revenskii for working with Sector16, which the source describes as a Russian government-sponsored group. The group ran hacking operations against ICS and SCADA systems.",
+      "category": "law_enforcement",
+      "importance": "medium",
+      "importance_rationale": "This is an individual sentencing tied to ICS-focused activity. It is not a major takedown.",
+      "location_relevance": {
+        "US": 80,
+        "Europe": 20,
+        "MEA": 15,
+        "Other": 15
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 70,
+        "telecommunications": 10,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 40,
+        "retail_banking": 0,
+        "global_it_services": 10,
+        "logistics": 20,
+        "industrial_manufacturing": 60,
+        "automotive": 10
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 20,
+        "devsecops": 0,
+        "siem_detection": 30,
+        "iam_pam": 15,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 80,
+        "grc_audit": 10,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "ICS",
+        "SCADA"
+      ],
+      "cves": [],
+      "threat_actors": [
+        "Sector16"
+      ],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The source does not link any detection rules. Our assessment is that monitoring for remote access to internet-exposed HMI and SCADA systems is advisable.",
+      "related_case_studies": [
+        "securing-offshore-operations"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "sector_campaign",
+        "sector": "energy_services",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Check for ICS/SCADA interfaces exposed to the internet and enforce authentication on remote access to them.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+          "source": "SecurityWeek",
+          "published": "2026-12-19T12:24:27+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is an individual sentencing tied to ICS-focused activity. It is not a major takedown.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 58.0,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 12.0,
+        "industry": 7.0,
+        "practice": 12.0,
+        "weighted_total": 58.0,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "6ef2aa8a40362a04aa78e2d5",
+      "headline": "Konami discloses breach of Konami Style store affecting up to 2.24 million accounts",
+      "summary": "Konami, the Japanese gaming company, says attackers got into systems that hold account data for its Konami Style online store. The exposed records date back to 2003, and up to 2.24 million accounts may be affected. The source does not give further detail on the attack method or the exact data types.",
+      "category": "data_breach",
+      "importance": "medium",
+      "importance_rationale": "The breach is large, but Konami is a gaming and retail company in Japan, which is outside the target industries and regions.",
+      "location_relevance": {
+        "US": 10,
+        "Europe": 10,
+        "MEA": 5,
+        "Other": 60
+      },
+      "countries_mentioned": [
+        "JP"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 5,
+        "investment_management": 5,
+        "government": 5,
+        "retail_banking": 15,
+        "global_it_services": 10,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 15,
+        "devsecops": 10,
+        "siem_detection": 20,
+        "iam_pam": 25,
+        "email_phishing": 25,
+        "data_protection_dlp": 60,
+        "ot_ics": 0,
+        "grc_audit": 30,
+        "security_automation": 5,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The source gives no technical details, so no specific detections can be suggested. As an assessment, monitoring for credential-stuffing attempts that reuse the exposed accounts may help.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "retail_banking",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Watch for phishing that uses Konami branding, and for credential reuse against corporate accounts. It is not yet clear which data types were exposed.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+          "source": "BleepingComputer",
+          "published": "2026-12-19T15:17:34+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "The breach is large, but Konami is a gaming and retail company in Japan, which is outside the target industries and regions.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 46.5,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 9.0,
+        "industry": 1.5,
+        "practice": 9.0,
+        "weighted_total": 46.5,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "492f9b46b46e28d3ce7da650",
+      "headline": "Fake Meta Muse apps on Apple's App Store reportedly hijack Facebook accounts despite 2FA",
+      "summary": "The headline reports that five fake Meta Muse apps on Apple's App Store hijacked Facebook accounts even when two-factor authentication was enabled. The available excerpt instead describes Meta's new optional Interests feature for Muse, so the details of the fake apps cannot be confirmed from this source.",
+      "category": "fraud_phishing",
+      "importance": "medium",
+      "importance_rationale": "The source describes a consumer account-takeover campaign with few verifiable details and no clear enterprise target.",
+      "location_relevance": {
+        "US": 50,
+        "Europe": 50,
+        "MEA": 45,
+        "Other": 45
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 10,
+        "telecommunications": 10,
+        "private_banking": 15,
+        "investment_management": 10,
+        "government": 15,
+        "retail_banking": 20,
+        "global_it_services": 10,
+        "logistics": 10,
+        "industrial_manufacturing": 10,
+        "automotive": 10
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 5,
+        "devsecops": 0,
+        "siem_detection": 15,
+        "iam_pam": 45,
+        "email_phishing": 40,
+        "data_protection_dlp": 15,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 0,
+        "ai_governance": 30
+      },
+      "affected_technologies": [
+        "Apple App Store",
+        "Facebook",
+        "Meta Muse"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The source does not link any detection rules. Our assessment is that controls on which mobile apps users can install would reduce exposure.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "sector_campaign",
+        "sector": "retail_banking",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Remind staff who manage corporate social media accounts to install only official apps, and review active sessions on those accounts.",
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+          "source": "The Hacker News",
+          "published": "2026-12-19T06:57:04+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "The source describes a consumer account-takeover campaign with few verifiable details and no clear enterprise target.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 43.25,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 7.5,
+        "industry": 2.0,
+        "practice": 6.75,
+        "weighted_total": 43.25,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "c67c8d9b0a496c7d00c29cc2",
+      "headline": "Commentary: Maciej Cegłowski on how coders and non-coders view AI differently",
+      "summary": "This is a quoted opinion piece from notes on an AI summit. It describes a divide between people who use AI coding tools, who tend to see AI as transformative, and those who don't, who are more sceptical. It contains no security content.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "An opinion quote with no security event.",
+      "location_relevance": {
+        "US": 5,
+        "Europe": 5,
+        "MEA": 5,
+        "Other": 5
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 0,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 0,
+        "retail_banking": 0,
+        "global_it_services": 5,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 0,
+        "ai_governance": 10
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action needed.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+          "source": "Simon Willison (prompt injection)",
+          "published": "2026-12-19T21:53:24+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "An opinion quote with no security event.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 11.75,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 0.75,
+        "industry": 0.5,
+        "practice": 1.5,
+        "weighted_total": 11.75,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "09f4f39bbaa4d32cc99b1aef",
+      "headline": "Behind the scenes: how datasette.io and its Advent calendar are built on Datasette",
+      "summary": "A developer post explains how the datasette.io website runs on Datasette using the baked-data pattern. It also covers how the video transcript pages are built with MacWhisper and Claude Code. It contains no security content.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "A developer blog post with no security relevance.",
+      "location_relevance": {
+        "US": 2,
+        "Europe": 2,
+        "MEA": 2,
+        "Other": 2
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 0,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 0,
+        "retail_banking": 0,
+        "global_it_services": 3,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 3,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 0,
+        "ai_governance": 3
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action needed.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+          "source": "Simon Willison (prompt injection)",
+          "published": "2026-12-19T23:56:01+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "A developer blog post with no security relevance.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 10.05,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 0.3,
+        "industry": 0.3,
+        "practice": 0.45,
+        "weighted_total": 10.05,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    }
+  ],
+  "counts": {
+    "critical": 0,
+    "high": 4,
+    "medium": 3,
+    "low": 2
+  },
+  "unclassified": 0,
+  "duplicates_removed": 0,
+  "new_kev": [],
+  "watch_hits": 1,
+  "watch": {
+    "devops_appsec": [
+      {
+        "technology": "GitHub",
+        "headline": "Fake fix comments on GitHub issues for Codex, Claude Code and other projects push malware via PowerShell",
+        "cluster_id": "69409391dcca332bda7678e8"
+      }
+    ],
+    "ai": [
+      {
+        "technology": "Claude Code",
+        "headline": "Fake fix comments on GitHub issues for Codex, Claude Code and other projects push malware via PowerShell",
+        "cluster_id": "69409391dcca332bda7678e8"
+      }
+    ]
+  },
+  "regulations": {},
+  "other_count": 2,
+  "source_health": {
+    "at": "2026-12-20T06:03:34.336634+00:00",
+    "enabled": 41,
+    "failures": 3,
+    "new": 9,
+    "updated": 0,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "ok": true,
+        "new": 3
+      },
+      {
+        "name": "BleepingComputer",
+        "ok": true,
+        "new": 2
+      },
+      {
+        "name": "Ars Technica Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Help Net Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "SecurityWeek",
+        "ok": true,
+        "new": 2
+      },
+      {
+        "name": "Dark Reading",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Infosecurity Magazine",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Cybersecurity Dive",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "KrebsOnSecurity",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "The Record",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CyberScoop",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Schneier on Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Microsoft Security Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Unit 42",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Cisco Talos",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CISA OT Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 250,
+        "failed": 0
+      },
+      {
+        "name": "Claroty Team82",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "OWASP GenAI Security Project",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Simon Willison (prompt injection)",
+        "ok": true,
+        "new": 2
+      },
+      {
+        "name": "Socket.dev Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "SANS ISC",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CISA IT Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 57,
+        "failed": 0
+      },
+      {
+        "name": "CISA Vulnerability Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 6,
+        "failed": 0
+      },
+      {
+        "name": "MSRC Update Guide",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CERT-EU Security Advisories",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CERT-EU Threat Intelligence",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Security.NL",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Contagio",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GitHub Security Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Google Project Zero",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GreyNoise Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GreyNoise Labs",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Metasploit Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Qualys Vulnerabilities and Threat Research",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "ReversingLabs Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Qualys ThreatPROTECT",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Seebug Vulnerabilities",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "Censys Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Shodan Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Amazon Linux Security Center",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "Anthropic Research",
+        "ok": false,
+        "new": 0,
+        "entries": 24,
+        "invalid": 2,
+        "future": 0,
+        "ignored": 0,
+        "error": "Invalid publisher index entries; valid entries retained"
+      }
+    ]
+  },
+  "enrichment_warnings": [],
+  "kev_provenance": {
+    "released": "2026-12-18T19:46:51.561700+00:00",
+    "version": "2026.12.18",
+    "count": 1861,
+    "source": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "checked": "2026-12-20T06:03:34.336634+00:00"
+  },
+  "coverage_notes": [
+    "CISA coverage includes KEV and structured IT, OT and vulnerability advisories. GovDelivery email announcements are not collected; broader CISA announcements may be absent.",
+    "Threat-intelligence additions use public publisher feeds and EPSS. Vendor research feeds do not provide full commercial database coverage. Contagio and GreyNoise Labs had no entries inside retention, and Seebug RSS was empty at verification on 2026-10-18."
+  ],
+  "cases": {
+    "continuous-vulnerability-management": [
+      "237f9ceaedca1265a4ba4012",
+      "55f28be5cb2ba65389355da6",
+      "712f9ddd456c9f3fb9197e3a"
+    ],
+    "security-in-the-delivery-path": [
+      "69409391dcca332bda7678e8"
+    ],
+    "securing-offshore-operations": [
+      "b804abe81ce78d938e63b9ab"
+    ]
+  }
+}
