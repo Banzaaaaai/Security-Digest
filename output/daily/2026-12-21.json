@@ -1,0 +1,1688 @@
+{
+  "kind": "daily",
+  "period": "2026-12-21",
+  "start": "2026-12-20T06:03:43.931229+00:00",
+  "end": "2026-12-21T06:03:43.931229+00:00",
+  "timezone": "Europe/Amsterdam",
+  "synthetic": false,
+  "items": [
+    {
+      "cluster_id": "385c9023f23c67bb74a1ef1a",
+      "headline": "CISA adds eight exploited Mitel MiCollab flaws to KEV; Mitel publishes details",
+      "summary": "Mitel has published details on eight MiCollab vulnerabilities that are being exploited. CISA added all eight to its Known Exploited Vulnerabilities catalog and gave federal civilian agencies three days to patch.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "No source-reported exploitation or recent KEV evidence; vulnerability capped at high.",
+      "location_relevance": {
+        "US": 90,
+        "Europe": 80,
+        "MEA": 75,
+        "Other": 75
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 45,
+        "telecommunications": 65,
+        "private_banking": 45,
+        "investment_management": 45,
+        "government": 75,
+        "retail_banking": 45,
+        "global_it_services": 60,
+        "logistics": 45,
+        "industrial_manufacturing": 45,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 30,
+        "vuln_exposure_mgmt": 95,
+        "devsecops": 5,
+        "siem_detection": 60,
+        "iam_pam": 25,
+        "email_phishing": 0,
+        "data_protection_dlp": 25,
+        "ot_ics": 0,
+        "grc_audit": 20,
+        "security_automation": 20,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Mitel MiCollab"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The source does not include any detection rules. Our assessment is that web and access logs on MiCollab servers should be checked for signs of exploitation.",
+      "related_case_studies": [
+        "continuous-vulnerability-management"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "government",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Find all MiCollab instances, apply Mitel's fixes right away, limit internet exposure, and look for signs of compromise.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+          "source": "SecurityWeek",
+          "published": "2026-12-20T11:00:00+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [
+        "No source-reported exploitation or recent KEV evidence; vulnerability capped at high"
+      ],
+      "model_importance": "critical",
+      "model_importance_rationale": "CISA added these flaws to KEV, and MiCollab is a widely deployed enterprise collaboration platform under active exploitation.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 80.25,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 13.5,
+        "industry": 7.5,
+        "practice": 14.25,
+        "weighted_total": 80.25,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "3caf7667a0108ef4f53401e7",
+      "headline": "Critical Keycloak authentication bypass reportedly exploited to take over accounts",
+      "summary": "A critical authentication bypass in Keycloak is reportedly being exploited. It lets attackers take over user and administrator accounts without passwords and without completing MFA. The source does not give the CVE identifier, the affected versions or a confirmed scope of the attacks.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "No source-reported exploitation or recent KEV evidence; vulnerability capped at high.",
+      "location_relevance": {
+        "US": 85,
+        "Europe": 85,
+        "MEA": 85,
+        "Other": 85
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 50,
+        "telecommunications": 55,
+        "private_banking": 55,
+        "investment_management": 55,
+        "government": 60,
+        "retail_banking": 55,
+        "global_it_services": 70,
+        "logistics": 50,
+        "industrial_manufacturing": 50,
+        "automotive": 50
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 60,
+        "vuln_exposure_mgmt": 85,
+        "devsecops": 20,
+        "siem_detection": 65,
+        "iam_pam": 95,
+        "email_phishing": 0,
+        "data_protection_dlp": 20,
+        "ot_ics": 0,
+        "grc_audit": 20,
+        "security_automation": 20,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Keycloak"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "No public rules are linked in the source. Assessment: watch Keycloak logs for admin logins that skip expected MFA events and for unusual session creation.",
+      "related_case_studies": [
+        "zero-trust-at-enterprise-scale"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Find all Keycloak instances and apply vendor fixes as soon as they are available. Limit internet exposure of admin consoles and review admin account activity. Note that exploitation is reported but not yet confirmed.",
+      "confidence": 0.65,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+          "source": "BleepingComputer",
+          "published": "2026-12-21T03:53:54+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [
+        "No source-reported exploitation or recent KEV evidence; vulnerability capped at high"
+      ],
+      "model_importance": "critical",
+      "model_importance_rationale": "Exploitation of a widely deployed enterprise identity platform is reported, though not yet independently confirmed.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [
+          "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+        ],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 79.0,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 12.75,
+        "industry": 7.0,
+        "practice": 14.25,
+        "weighted_total": 79.0,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "64c9a29ff2bc00dc7a362027",
+      "headline": "Hacker gets 100 months for working with Russian state group against US oil and gas facilities",
+      "summary": "A hacker has been sentenced to 100 months in prison. The hacker worked with a Russian state-sponsored group to breach and disrupt systems at US oil and gas infrastructure facilities.",
+      "category": "law_enforcement",
+      "importance": "medium",
+      "importance_rationale": "This is a court sentencing tied to earlier attacks on energy infrastructure. It is not a new active campaign.",
+      "location_relevance": {
+        "US": 95,
+        "Europe": 25,
+        "MEA": 25,
+        "Other": 15
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 90,
+        "telecommunications": 5,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 30,
+        "retail_banking": 0,
+        "global_it_services": 5,
+        "logistics": 5,
+        "industrial_manufacturing": 30,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 20,
+        "devsecops": 0,
+        "siem_detection": 30,
+        "iam_pam": 20,
+        "email_phishing": 5,
+        "data_protection_dlp": 5,
+        "ot_ics": 75,
+        "grc_audit": 15,
+        "security_automation": 5,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The source gives no technical details. Our assessment is that OT remote-access monitoring is the relevant control area.",
+      "related_case_studies": [
+        "securing-offshore-operations"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "energy_services",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Review OT remote access and network segmentation in oil and gas environments.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+          "source": "BleepingComputer",
+          "published": "2026-12-20T15:26:44+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is a court sentencing tied to earlier attacks on energy infrastructure. It is not a new active campaign.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 61.5,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 14.25,
+        "industry": 9.0,
+        "practice": 11.25,
+        "weighted_total": 61.5,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "b1642d8005ade049d937a528",
+      "headline": "US financial institutions rank account takeover and authorized push payment scams as top fraud types",
+      "summary": "Alloy ran a Harris Poll survey of 508 fraud decision-makers at US banks, credit unions and fintechs. They most often named account takeover and scams that persuade customers to send money themselves. Synthetic identity fraud, last year's leader, fell to fifth place.",
+      "category": "fraud_phishing",
+      "importance": "medium",
+      "importance_rationale": "Survey-based trend research on fraud. No new campaign or incident is reported.",
+      "location_relevance": {
+        "US": 85,
+        "Europe": 35,
+        "MEA": 25,
+        "Other": 25
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 15,
+        "private_banking": 55,
+        "investment_management": 35,
+        "government": 5,
+        "retail_banking": 85,
+        "global_it_services": 10,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 25,
+        "iam_pam": 55,
+        "email_phishing": 40,
+        "data_protection_dlp": 10,
+        "ot_ics": 0,
+        "grc_audit": 20,
+        "security_automation": 15,
+        "ai_governance": 5
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "This is our assessment: behavioral and session-anomaly analytics would be needed to catch takeovers of real customer accounts.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "sector_campaign",
+        "sector": "retail_banking",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Strengthen customer authentication and session-anomaly detection, and add scam-intervention controls to payment flows.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/",
+          "source": "Help Net Security",
+          "published": "2026-12-21T05:30:52+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "Survey-based trend research on fraud. No new campaign or incident is reported.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 56.5,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 12.75,
+        "industry": 8.5,
+        "practice": 8.25,
+        "weighted_total": 56.5,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "bc50eceb343eb6cd0b55f38b",
+      "headline": "Study finds sensitive data and personal accounts common in workplace AI usage",
+      "summary": "NROC Security looked at about 280,000 AI interactions at selected customer organizations. It found that a quarter of workplace AI file uploads went through free or personal accounts. The report says more employees are using AI at work and that sensitive data keeps showing up in prompts.",
+      "category": "research",
+      "importance": "medium",
+      "importance_rationale": "Vendor research on shadow AI and data exposure. No specific incident or vulnerability is reported.",
+      "location_relevance": {
+        "US": 50,
+        "Europe": 50,
+        "MEA": 45,
+        "Other": 45
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 35,
+        "telecommunications": 35,
+        "private_banking": 45,
+        "investment_management": 45,
+        "government": 40,
+        "retail_banking": 40,
+        "global_it_services": 45,
+        "logistics": 30,
+        "industrial_manufacturing": 30,
+        "automotive": 30
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 30,
+        "vuln_exposure_mgmt": 5,
+        "devsecops": 5,
+        "siem_detection": 15,
+        "iam_pam": 20,
+        "email_phishing": 0,
+        "data_protection_dlp": 80,
+        "ot_ics": 0,
+        "grc_audit": 45,
+        "security_automation": 10,
+        "ai_governance": 85
+      },
+      "affected_technologies": [
+        "Generative AI tools"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "This is our assessment, not a reported finding: DLP and CASB monitoring of uploads to AI services, especially through personal accounts, could reveal similar exposure.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Review the AI acceptable-use policy, require enterprise AI accounts, and extend DLP controls to AI prompts and file uploads.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/",
+          "source": "Help Net Security",
+          "published": "2026-12-21T05:00:17+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "Vendor research on shadow AI and data exposure. No specific incident or vulnerability is reported.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 51.75,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 7.5,
+        "industry": 4.5,
+        "practice": 12.75,
+        "weighted_total": 51.75,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "793a008f0b4d6367509fafb0",
+      "headline": "GitHub AI Scan now flags weak and classical cryptography by default",
+      "summary": "GitHub has added weak and classical cryptography alerts to AI Scan, part of GitHub code scanning. The alerts are on by default for repositories that already use AI Scan. Each alert names the code or configuration involved, explains why it was flagged and suggests next steps.",
+      "category": "vendor_product",
+      "importance": "medium",
+      "importance_rationale": "This is a notable change to a widely used DevSecOps product.",
+      "location_relevance": {
+        "US": 50,
+        "Europe": 50,
+        "MEA": 50,
+        "Other": 50
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 30,
+        "telecommunications": 35,
+        "private_banking": 35,
+        "investment_management": 35,
+        "government": 35,
+        "retail_banking": 35,
+        "global_it_services": 50,
+        "logistics": 30,
+        "industrial_manufacturing": 30,
+        "automotive": 30
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 30,
+        "devsecops": 80,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 15,
+        "ot_ics": 0,
+        "grc_audit": 20,
+        "security_automation": 20,
+        "ai_governance": 20
+      },
+      "affected_technologies": [
+        "GitHub"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable. This is a code-scanning feature, not a threat detection.",
+      "related_case_studies": [
+        "vendor-release-automation"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Expect more alerts in repositories that use AI Scan. Triage the cryptography findings and fold them into your post-quantum and crypto inventory plans.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
+          "source": "Help Net Security",
+          "published": "2026-12-21T03:34:26+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is a notable change to a widely used DevSecOps product.",
+      "watch_tech": [
+        {
+          "name": "GitHub",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "devops_appsec"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 51.5,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 7.5,
+        "industry": 5.0,
+        "practice": 12.0,
+        "weighted_total": 51.5,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "9193ca2e1f6046be4103bc45",
+      "headline": "US Senate votes to reauthorize FISA Section 702, sending it to the President",
+      "summary": "The Senate voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act. The bill now goes to the President for signature.",
+      "category": "regulation_policy",
+      "importance": "medium",
+      "importance_rationale": "This is a surveillance policy change that affects data-transfer and privacy considerations, but it has limited direct operational security impact.",
+      "location_relevance": {
+        "US": 70,
+        "Europe": 30,
+        "MEA": 5,
+        "Other": 5
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 40,
+        "private_banking": 10,
+        "investment_management": 10,
+        "government": 50,
+        "retail_banking": 10,
+        "global_it_services": 35,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 15,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 35,
+        "ot_ics": 0,
+        "grc_audit": 40,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "This item does not apply to detection.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "regulatory_deadline",
+        "sector": "government",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Privacy teams should consider what the reauthorization means for EU-US data-transfer assessments.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+          "source": "The Record",
+          "published": "2026-12-20T16:43:00+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is a surveillance policy change that affects data-transfer and privacy considerations, but it has limited direct operational security impact.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 48.5,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 10.5,
+        "industry": 5.0,
+        "practice": 6.0,
+        "weighted_total": 48.5,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "eaad53637bd594e68a52cf24",
+      "headline": "GPUScope research shows a cross-tab GPU side channel in major browsers",
+      "summary": "Researchers at Ruhr University Bochum and the Max Planck Institute for Security and Privacy built GPUScope. It is a JavaScript side channel that lets one web page infer which site or video is open in another tab, and it works in Chrome, Safari and Firefox. Google, Mozilla and Apple acknowledged the risk but are prioritizing other issues. The source does not report any exploitation.",
+      "category": "research",
+      "importance": "medium",
+      "importance_rationale": "Academic side-channel research with limited impact: it leaks privacy information only, no CVE is listed, and no exploitation is reported.",
+      "location_relevance": {
+        "US": 60,
+        "Europe": 60,
+        "MEA": 60,
+        "Other": 60
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 20,
+        "telecommunications": 20,
+        "private_banking": 25,
+        "investment_management": 20,
+        "government": 25,
+        "retail_banking": 20,
+        "global_it_services": 25,
+        "logistics": 15,
+        "industrial_manufacturing": 15,
+        "automotive": 15
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 35,
+        "devsecops": 5,
+        "siem_detection": 5,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 25,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Google Chrome",
+        "Safari",
+        "Firefox"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "This is our assessment: detection is impractical because the attack runs as ordinary JavaScript, so mitigation depends on browser vendors.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Monitor browser vendors for mitigations, keep browsers updated, and consider isolating browsing for sensitive roles.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/",
+          "source": "Help Net Security",
+          "published": "2026-12-21T06:00:02+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "Academic side-channel research with limited impact: it leaks privacy information only, no CVE is listed, and no exploitation is reported.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 43.75,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 9.0,
+        "industry": 2.5,
+        "practice": 5.25,
+        "weighted_total": 43.75,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "3886ac6ee9803454204d46fb",
+      "headline": "US National Cyber Director nominee's confirmation stalls as Congress adjourns for the year",
+      "summary": "Congress adjourned for the year without acting on Kirsten Davies's nomination as National Cyber Director. It is unclear whether lawmakers will take it up before Democrats retake the majority in January.",
+      "category": "regulation_policy",
+      "importance": "low",
+      "importance_rationale": "This is a political staffing story with no direct operational impact.",
+      "location_relevance": {
+        "US": 60,
+        "Europe": 0,
+        "MEA": 0,
+        "Other": 0
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 50,
+        "retail_banking": 0,
+        "global_it_services": 5,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 0,
+        "grc_audit": 15,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "This item does not apply to detection.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "regulatory_deadline",
+        "sector": "government",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "No action needed; keep an eye on US cyber policy leadership.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+          "source": "The Record",
+          "published": "2026-12-20T16:22:00+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a political staffing story with no direct operational impact.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 25.25,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 9.0,
+        "industry": 5.0,
+        "practice": 2.25,
+        "weighted_total": 25.25,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "1de8245d52658916a2943ae6",
+      "headline": "US Senate ends confirmation push for Kirsten Davies as national cyber director",
+      "summary": "The Senate withdrew cloture on Kirsten Davies' nomination as US national cyber director. The move effectively ends her chances of confirmation this year. Incoming majority Democrats have signalled that they oppose the nomination.",
+      "category": "regulation_policy",
+      "importance": "low",
+      "importance_rationale": "This is a political personnel development with no direct operational security impact.",
+      "location_relevance": {
+        "US": 50,
+        "Europe": 2,
+        "MEA": 1,
+        "Other": 1
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 2,
+        "investment_management": 2,
+        "government": 40,
+        "retail_banking": 2,
+        "global_it_services": 5,
+        "logistics": 2,
+        "industrial_manufacturing": 2,
+        "automotive": 2
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 0,
+        "grc_audit": 20,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "regulatory_deadline",
+        "sector": "government",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "No action is needed. Keep an eye on future US national cyber policy leadership.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://cyberscoop.com/senate-adjourns-without-vote-kirsten-davies-national-cyber-director/",
+          "source": "CyberScoop",
+          "published": "2026-12-20T20:52:37+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a political personnel development with no direct operational security impact.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 23.5,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 7.5,
+        "industry": 4.0,
+        "practice": 3.0,
+        "weighted_total": 23.5,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "a07bf15c88e19b52077d5acd",
+      "headline": "Weekly recap: Deloitte staff data breach, NemesIIS attacks shift to ransomware, EU wallet bribery research",
+      "summary": "This weekly roundup covers a reported Deloitte breach that exposed staff data and NemesIIS attacks that have escalated to ransomware. It also covers research showing that signed EU Digital Identity Wallet credentials could be abused as proof for automated bribery. The recap gives few details on any of these items.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "This is a recap article, and the source gives few details on the individual stories.",
+      "location_relevance": {
+        "US": 30,
+        "Europe": 35,
+        "MEA": 20,
+        "Other": 20
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 10,
+        "telecommunications": 10,
+        "private_banking": 10,
+        "investment_management": 10,
+        "government": 20,
+        "retail_banking": 10,
+        "global_it_services": 40,
+        "logistics": 10,
+        "industrial_manufacturing": 10,
+        "automotive": 10
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 20,
+        "devsecops": 5,
+        "siem_detection": 25,
+        "iam_pam": 25,
+        "email_phishing": 5,
+        "data_protection_dlp": 30,
+        "ot_ics": 0,
+        "grc_audit": 15,
+        "security_automation": 5,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Microsoft IIS",
+        "EU Digital Identity Wallet"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The recap gives no technical indicators. It may still be worth reviewing how IIS server activity is monitored.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Follow the individual stories in their primary reports before taking any action.",
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
+          "source": "Help Net Security",
+          "published": "2026-12-20T09:00:32+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a recap article, and the source gives few details on the individual stories.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 22.75,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 5.25,
+        "industry": 4.0,
+        "practice": 4.5,
+        "weighted_total": 22.75,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "9f5db44ae96c17f140a27147",
+      "headline": "Anthropic releases Rattle, a Rust-like research language for verified compiled code",
+      "summary": "Anthropic has released Rattle as a research preview on GitHub. It is a Rust-like language designed so a program's correctness can be proved down to its compiled x86 bytes, and it ships with a proof assistant and a formal model of x86 processors. Anthropic warns that Rattle should not be used for deployment or to verify untrusted code.",
+      "category": "research",
+      "importance": "low",
+      "importance_rationale": "This is a research preview with no operational risk.",
+      "location_relevance": {
+        "US": 10,
+        "Europe": 10,
+        "MEA": 10,
+        "Other": 10
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 2,
+        "telecommunications": 2,
+        "private_banking": 2,
+        "investment_management": 2,
+        "government": 2,
+        "retail_banking": 2,
+        "global_it_services": 10,
+        "logistics": 2,
+        "industrial_manufacturing": 2,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 25,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 0,
+        "ai_governance": 25
+      },
+      "affected_technologies": [
+        "Rattle"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action is needed. Do not use Rattle in production, in line with the vendor's warning.",
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
+          "source": "Help Net Security",
+          "published": "2026-12-20T23:12:25+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a research preview with no operational risk.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 15.25,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 1.5,
+        "industry": 1.0,
+        "practice": 3.75,
+        "weighted_total": 15.25,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "44321a77ad9c516cee03577f",
+      "headline": "SANS ISC Stormcast podcast episodes for December 16–17, 2026",
+      "summary": "These are SANS ISC's daily Stormcast podcast episodes for December 16 and 17, 2026. The source items give no details of what the episodes cover.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "Recap podcast episodes with no detail provided.",
+      "location_relevance": {
+        "US": 10,
+        "Europe": 10,
+        "MEA": 10,
+        "Other": 10
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 5,
+        "investment_management": 5,
+        "government": 5,
+        "retail_banking": 5,
+        "global_it_services": 5,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 10,
+        "devsecops": 5,
+        "siem_detection": 10,
+        "iam_pam": 5,
+        "email_phishing": 5,
+        "data_protection_dlp": 5,
+        "ot_ics": 5,
+        "grc_audit": 5,
+        "security_automation": 5,
+        "ai_governance": 5
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action needed.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://isc.sans.edu/diary/rss/33630",
+          "source": "SANS ISC",
+          "published": "2026-12-16T04:25:11+00:00",
+          "date_inferred": false
+        },
+        {
+          "url": "https://isc.sans.edu/diary/rss/33634",
+          "source": "SANS ISC",
+          "published": "2026-12-17T02:55:12+00:00",
+          "date_inferred": false
+        },
+        {
+          "url": "https://isc.sans.edu/diary/rss/33640",
+          "source": "SANS ISC",
+          "published": "2026-12-18T03:05:10+00:00",
+          "date_inferred": false
+        },
+        {
+          "url": "https://isc.sans.edu/diary/rss/33642",
+          "source": "SANS ISC",
+          "published": "2026-12-21T02:05:17+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "Recap podcast episodes with no detail provided.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 12.5,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 1.5,
+        "industry": 0.5,
+        "practice": 1.5,
+        "weighted_total": 12.5,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "e006ff0f05c8082c611505f4",
+      "headline": "Datasette Lite released as an npm Web Component for self-hosting",
+      "summary": "Datasette Lite, which runs in the browser using Pyodide and WebAssembly, is now published as an npm package that works as a reusable Web Component. A configuration tool generates HTML that loads it from UNPKG. This is a developer tooling release with no security content.",
+      "category": "vendor_product",
+      "importance": "low",
+      "importance_rationale": "This is a product release with no security impact.",
+      "location_relevance": {
+        "US": 5,
+        "Europe": 5,
+        "MEA": 5,
+        "Other": 5
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 1,
+        "telecommunications": 1,
+        "private_banking": 1,
+        "investment_management": 1,
+        "government": 1,
+        "retail_banking": 1,
+        "global_it_services": 5,
+        "logistics": 1,
+        "industrial_manufacturing": 1,
+        "automotive": 1
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 5,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Datasette Lite",
+        "npm"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action is needed.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+          "source": "Simon Willison (prompt injection)",
+          "published": "2026-12-20T22:50:17+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a product release with no security impact.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 11.0,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 0.75,
+        "industry": 0.5,
+        "practice": 0.75,
+        "weighted_total": 11.0,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    }
+  ],
+  "counts": {
+    "critical": 0,
+    "high": 2,
+    "medium": 6,
+    "low": 6
+  },
+  "unclassified": 0,
+  "duplicates_removed": 0,
+  "new_kev": [],
+  "watch_hits": 1,
+  "watch": {
+    "devops_appsec": [
+      {
+        "technology": "GitHub",
+        "headline": "GitHub AI Scan now flags weak and classical cryptography by default",
+        "cluster_id": "793a008f0b4d6367509fafb0"
+      }
+    ]
+  },
+  "regulations": {},
+  "other_count": 5,
+  "source_health": {
+    "at": "2026-12-21T06:03:43.931229+00:00",
+    "enabled": 41,
+    "failures": 5,
+    "new": 15,
+    "updated": 0,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "BleepingComputer",
+        "ok": true,
+        "new": 2
+      },
+      {
+        "name": "Ars Technica Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Help Net Security",
+        "ok": true,
+        "new": 6
+      },
+      {
+        "name": "SecurityWeek",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "Dark Reading",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "Infosecurity Magazine",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Cybersecurity Dive",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "KrebsOnSecurity",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "The Record",
+        "ok": true,
+        "new": 2
+      },
+      {
+        "name": "CyberScoop",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "Schneier on Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Microsoft Security Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Unit 42",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Cisco Talos",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CISA OT Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 250,
+        "failed": 0
+      },
+      {
+        "name": "Claroty Team82",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "OWASP GenAI Security Project",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Simon Willison (prompt injection)",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "Socket.dev Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "SANS ISC",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "CISA IT Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 57,
+        "failed": 0
+      },
+      {
+        "name": "CISA Vulnerability Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 6,
+        "failed": 0
+      },
+      {
+        "name": "MSRC Update Guide",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CERT-EU Security Advisories",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "CERT-EU Threat Intelligence",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "Security.NL",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Contagio",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GitHub Security Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Google Project Zero",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GreyNoise Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GreyNoise Labs",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Metasploit Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Qualys Vulnerabilities and Threat Research",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "ReversingLabs Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Qualys ThreatPROTECT",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Seebug Vulnerabilities",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "Censys Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Shodan Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Amazon Linux Security Center",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "Anthropic Research",
+        "ok": false,
+        "new": 0,
+        "entries": 24,
+        "invalid": 2,
+        "future": 0,
+        "ignored": 0,
+        "error": "Invalid publisher index entries; valid entries retained"
+      }
+    ]
+  },
+  "enrichment_warnings": [],
+  "kev_provenance": {
+    "released": "2026-12-18T19:46:51.561700+00:00",
+    "version": "2026.12.18",
+    "count": 1861,
+    "source": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "checked": "2026-12-21T06:03:43.931229+00:00"
+  },
+  "coverage_notes": [
+    "CISA coverage includes KEV and structured IT, OT and vulnerability advisories. GovDelivery email announcements are not collected; broader CISA announcements may be absent.",
+    "Threat-intelligence additions use public publisher feeds and EPSS. Vendor research feeds do not provide full commercial database coverage. Contagio and GreyNoise Labs had no entries inside retention, and Seebug RSS was empty at verification on 2026-10-18."
+  ],
+  "cases": {
+    "continuous-vulnerability-management": [
+      "385c9023f23c67bb74a1ef1a"
+    ],
+    "zero-trust-at-enterprise-scale": [
+      "3caf7667a0108ef4f53401e7"
+    ],
+    "securing-offshore-operations": [
+      "64c9a29ff2bc00dc7a362027"
+    ],
+    "vendor-release-automation": [
+      "793a008f0b4d6367509fafb0"
+    ]
+  }
+}
