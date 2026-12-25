@@ -1,0 +1,4175 @@
+{
+  "kind": "daily",
+  "period": "2026-12-25",
+  "start": "2026-12-24T06:03:34.492662+00:00",
+  "end": "2026-12-25T06:03:34.492662+00:00",
+  "timezone": "Europe/Amsterdam",
+  "synthetic": false,
+  "items": [
+    {
+      "cluster_id": "d99f24c7d7d13030b48c9139",
+      "headline": "PaperCut warns of active exploitation of unpatched zero-days in internet-facing NG/MF servers",
+      "summary": "PaperCut says threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing NG/MF print management servers. The vendor describes the attacks as AI-generated and multi-step, based on confidential briefings that included Anthropic's security research lab. The source names no CVEs and reports no patch.",
+      "category": "exploitation_in_the_wild",
+      "importance": "critical",
+      "importance_rationale": "The vendor confirms active in-the-wild exploitation of unpatched flaws in widely deployed enterprise print management software.",
+      "location_relevance": {
+        "US": 85,
+        "Europe": 85,
+        "MEA": 80,
+        "Other": 80
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 55,
+        "telecommunications": 55,
+        "private_banking": 55,
+        "investment_management": 55,
+        "government": 70,
+        "retail_banking": 55,
+        "global_it_services": 65,
+        "logistics": 55,
+        "industrial_manufacturing": 55,
+        "automotive": 55
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 40,
+        "vuln_exposure_mgmt": 90,
+        "devsecops": 5,
+        "siem_detection": 75,
+        "iam_pam": 20,
+        "email_phishing": 0,
+        "data_protection_dlp": 30,
+        "ot_ics": 5,
+        "grc_audit": 15,
+        "security_automation": 30,
+        "ai_governance": 35
+      },
+      "affected_technologies": [
+        "PaperCut NG",
+        "PaperCut MF"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: the source gives no indicators. Watch for anomalous child processes, script execution and unexpected outbound connections from PaperCut application servers.",
+      "related_case_studies": [
+        "continuous-vulnerability-management"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Take PaperCut NG/MF servers off the internet or restrict access to them now, and follow vendor guidance until patches are released. Hunt for signs of compromise. CVE and patch details are not yet confirmed.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+          "source": "The Hacker News",
+          "published": "2026-12-24T16:02:30+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "critical",
+      "model_importance_rationale": "The vendor confirms active in-the-wild exploitation of unpatched flaws in widely deployed enterprise print management software.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [
+          "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+        ],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 93.25,
+      "priority_breakdown": {
+        "importance": 60.0,
+        "location": 12.75,
+        "industry": 7.0,
+        "practice": 13.5,
+        "weighted_total": 93.25,
+        "severity_band": [
+          85,
+          100
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "a646cab8280606c258527192",
+      "headline": "Exposed servers show AI-agent-assisted campaigns targeting US government bodies and defense suppliers",
+      "summary": "Researchers found exposed servers that recorded five hacking campaigns. In these campaigns, humans chose the targets and AI agents did much of the operational work. The campaigns targeted 51 US government organizations and reportedly breached defense suppliers. Attribution and technical details are not given in the source summary.",
+      "category": "apt_nation_state",
+      "importance": "high",
+      "importance_rationale": "An AI-assisted intrusion campaign against US government bodies, with reported compromises at defense suppliers. Attribution and exploited technologies are not stated.",
+      "location_relevance": {
+        "US": 100,
+        "Europe": 35,
+        "MEA": 30,
+        "Other": 30
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 30,
+        "telecommunications": 30,
+        "private_banking": 20,
+        "investment_management": 20,
+        "government": 95,
+        "retail_banking": 20,
+        "global_it_services": 40,
+        "logistics": 25,
+        "industrial_manufacturing": 55,
+        "automotive": 20
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 35,
+        "vuln_exposure_mgmt": 50,
+        "devsecops": 15,
+        "siem_detection": 70,
+        "iam_pam": 45,
+        "email_phishing": 30,
+        "data_protection_dlp": 40,
+        "ot_ics": 10,
+        "grc_audit": 35,
+        "security_automation": 40,
+        "ai_governance": 70
+      },
+      "affected_technologies": [
+        "AI agent frameworks"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The source provides no detection rules. Fast, automated reconnaissance and exploitation patterns may be detectable through anomaly-based monitoring.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "sector_campaign",
+        "sector": "government",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Government and defense-supplier defenders should review the researchers' indicators once published. They should also hunt for high-tempo automated intrusion activity against external-facing systems.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+          "source": "CyberScoop",
+          "published": "2026-12-24T18:55:23+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "An AI-assisted intrusion campaign against US government bodies, with reported compromises at defense suppliers. Attribution and exploited technologies are not stated.",
+      "watch_tech": [
+        {
+          "name": "AI agent frameworks",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "ai"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 80.0,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 15.0,
+        "industry": 9.5,
+        "practice": 10.5,
+        "weighted_total": 80.0,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "149133e2d413c7a46f70c0a3",
+      "headline": "Microsoft issues mitigations for unpatched Windows SMB flaw allowing unauthenticated file access",
+      "summary": "Microsoft has warned of an unpatched flaw in the Windows SMB file-sharing protocol. The flaw could let attackers read, modify or delete shared files without valid credentials. Microsoft has published mitigations, and the source does not report any exploitation.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "This is an unpatched, widespread Windows flaw with a vendor advisory but no reported exploitation.",
+      "location_relevance": {
+        "US": 95,
+        "Europe": 95,
+        "MEA": 95,
+        "Other": 95
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 60,
+        "telecommunications": 60,
+        "private_banking": 60,
+        "investment_management": 60,
+        "government": 65,
+        "retail_banking": 60,
+        "global_it_services": 65,
+        "logistics": 60,
+        "industrial_manufacturing": 60,
+        "automotive": 60
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 30,
+        "vuln_exposure_mgmt": 90,
+        "devsecops": 5,
+        "siem_detection": 55,
+        "iam_pam": 30,
+        "email_phishing": 0,
+        "data_protection_dlp": 45,
+        "ot_ics": 25,
+        "grc_audit": 15,
+        "security_automation": 20,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Windows",
+        "Windows Server",
+        "SMB"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "No rules were provided. In our assessment, monitoring for anomalous SMB access to shares is advisable.",
+      "related_case_studies": [
+        "continuous-vulnerability-management"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Apply Microsoft's mitigations now, limit SMB exposure, and track the release of a patch.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+          "source": "BleepingComputer",
+          "published": "2026-12-24T10:50:25+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [
+        "Global deployment applicability: every region 95%; cross-industry relevance at least 60%"
+      ],
+      "model_importance": "high",
+      "model_importance_rationale": "This is an unpatched, widespread Windows flaw with a vendor advisory but no reported exploitation.",
+      "watch_tech": [
+        {
+          "name": "Windows Server",
+          "aliases": [
+            "Microsoft Windows Server"
+          ],
+          "cross_industry": true,
+          "vendor": "microsoft"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Common web and operating-system infrastructure",
+      "independent_sources_24h": 1,
+      "priority": 79.25,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 14.25,
+        "industry": 6.5,
+        "practice": 13.5,
+        "weighted_total": 79.25,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "96311dfd9b772dcb09e244dd",
+      "headline": "Microsoft warns of Windows SMB vulnerability, security update in development",
+      "summary": "Microsoft has issued a warning about a vulnerability in the Windows SMB implementation and says a security update is being prepared. The source excerpt does not provide a CVE, severity score or evidence of active exploitation.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "Unpatched flaw in widely deployed Windows SMB with vendor advisory; no exploitation reported.",
+      "location_relevance": {
+        "US": 95,
+        "Europe": 95,
+        "MEA": 95,
+        "Other": 95
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 60,
+        "telecommunications": 60,
+        "private_banking": 60,
+        "investment_management": 60,
+        "government": 65,
+        "retail_banking": 60,
+        "global_it_services": 65,
+        "logistics": 60,
+        "industrial_manufacturing": 60,
+        "automotive": 60
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 30,
+        "vuln_exposure_mgmt": 90,
+        "devsecops": 5,
+        "siem_detection": 55,
+        "iam_pam": 20,
+        "email_phishing": 0,
+        "data_protection_dlp": 15,
+        "ot_ics": 25,
+        "grc_audit": 15,
+        "security_automation": 20,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Windows",
+        "Windows Server",
+        "SMB"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: monitor for anomalous SMB traffic and restrict SMB exposure at the perimeter until a patch ships.",
+      "related_case_studies": [
+        "continuous-vulnerability-management"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Review Microsoft's advisory for any mitigations. Block SMB at the internet edge and plan to deploy the update as soon as it is released.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/967360/Microsoft+waarschuwt+voor+Windows+SMB-lek%2C+werkt+aan+beveiligingsupdate?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-24T11:28:03+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [
+        "Global deployment applicability: every region 95%; cross-industry relevance at least 60%"
+      ],
+      "model_importance": "high",
+      "model_importance_rationale": "Unpatched flaw in widely deployed Windows SMB with vendor advisory; no exploitation reported.",
+      "watch_tech": [
+        {
+          "name": "Windows Server",
+          "aliases": [
+            "Microsoft Windows Server"
+          ],
+          "cross_industry": true,
+          "vendor": "microsoft"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Common web and operating-system infrastructure",
+      "independent_sources_24h": 1,
+      "priority": 79.25,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 14.25,
+        "industry": 6.5,
+        "practice": 13.5,
+        "weighted_total": 79.25,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "ce0a01345b9eb5a20a05eb29",
+      "headline": "European agencies warn of active exploitation of three critical Trellix HX flaws",
+      "summary": "European cybersecurity agencies warn that three critical flaws in Trellix HX endpoint appliances are being actively exploited. One is CVE-2026-107101 (CVSS 9.2), an authentication bypass through host header injection. Another is a CVSS 10.0 command execution flaw. The source excerpt does not list the other two CVE IDs or say which victims were affected.",
+      "category": "exploitation_in_the_wild",
+      "importance": "high",
+      "importance_rationale": "No source-reported exploitation or recent KEV evidence; vulnerability capped at high.",
+      "location_relevance": {
+        "US": 80,
+        "Europe": 90,
+        "MEA": 80,
+        "Other": 75
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 55,
+        "telecommunications": 55,
+        "private_banking": 55,
+        "investment_management": 55,
+        "government": 65,
+        "retail_banking": 55,
+        "global_it_services": 60,
+        "logistics": 50,
+        "industrial_manufacturing": 50,
+        "automotive": 50
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 20,
+        "vuln_exposure_mgmt": 90,
+        "devsecops": 5,
+        "siem_detection": 70,
+        "iam_pam": 30,
+        "email_phishing": 0,
+        "data_protection_dlp": 25,
+        "ot_ics": 10,
+        "grc_audit": 20,
+        "security_automation": 20,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Trellix HX"
+      ],
+      "cves": [
+        "CVE-2026-107101"
+      ],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: check HX appliance web logs for unusual Host headers and look for unexpected commands run on the appliance. No detection rules were provided.",
+      "related_case_studies": [
+        "continuous-vulnerability-management"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "global_it_services",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Apply Trellix fixes right away and limit access to HX management interfaces. Look for signs of compromise, because the agencies report active exploitation.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+          "source": "The Hacker News",
+          "published": "2026-12-24T09:24:16+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [
+        "No source-reported exploitation or recent KEV evidence; vulnerability capped at high"
+      ],
+      "model_importance": "critical",
+      "model_importance_rationale": "Agencies report active exploitation of critical flaws in widely deployed enterprise endpoint security appliances.",
+      "watch_tech": [],
+      "cve_details": {
+        "CVE-2026-107101": {
+          "kev": null,
+          "epss": 0.00699,
+          "cvss": null
+        }
+      },
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [
+          "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+        ],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 78.5,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 13.5,
+        "industry": 6.5,
+        "practice": 13.5,
+        "weighted_total": 78.5,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "1d81e82624abee63893b676d",
+      "headline": "Microsoft warns of unpatched SMB signing bypass in Windows 11 and Windows Server",
+      "summary": "Microsoft disclosed an unpatched flaw in SMB signing on Windows 11 and Windows Server. An attacker who can intercept a session signed with AES-GMAC could forge traffic and read, change or delete any file the signed-in user can access. The attacker would not need an account on the server.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "Windows Server is widely deployed and Microsoft has not released a patch. The source does not report exploitation, and the attacker needs to be in a position to intercept traffic.",
+      "location_relevance": {
+        "US": 95,
+        "Europe": 95,
+        "MEA": 95,
+        "Other": 95
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 60,
+        "telecommunications": 60,
+        "private_banking": 60,
+        "investment_management": 60,
+        "government": 65,
+        "retail_banking": 60,
+        "global_it_services": 65,
+        "logistics": 60,
+        "industrial_manufacturing": 60,
+        "automotive": 60
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 40,
+        "vuln_exposure_mgmt": 85,
+        "devsecops": 5,
+        "siem_detection": 50,
+        "iam_pam": 30,
+        "email_phishing": 0,
+        "data_protection_dlp": 45,
+        "ot_ics": 15,
+        "grc_audit": 15,
+        "security_automation": 15,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Windows Server",
+        "Windows 11",
+        "SMB"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: forged traffic inside a session may be hard to detect. Look for network signs of interception, such as ARP or DNS spoofing, and for unusual SMB file changes.",
+      "related_case_studies": [
+        "continuous-vulnerability-management"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Review Microsoft's guidance for any mitigations, such as other signing algorithms or SMB encryption. Limit SMB exposure, watch for interception attempts, and apply the patch once it is released.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+          "source": "The Hacker News",
+          "published": "2026-12-24T06:32:03+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [
+        "Global deployment applicability: every region 95%; cross-industry relevance at least 60%"
+      ],
+      "model_importance": "high",
+      "model_importance_rationale": "Windows Server is widely deployed and Microsoft has not released a patch. The source does not report exploitation, and the attacker needs to be in a position to intercept traffic.",
+      "watch_tech": [
+        {
+          "name": "Windows Server",
+          "aliases": [
+            "Microsoft Windows Server"
+          ],
+          "cross_industry": true,
+          "vendor": "microsoft"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Common web and operating-system infrastructure",
+      "independent_sources_24h": 1,
+      "priority": 78.5,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 14.25,
+        "industry": 6.5,
+        "practice": 12.75,
+        "weighted_total": 78.5,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "af18d1c017e4f059956ca365",
+      "headline": "PaperCut warns of AI-assisted zero-day exploit chains against internet-facing NG and MF servers",
+      "summary": "PaperCut has warned that attackers are exploiting chains of previously unknown vulnerabilities in internet-facing PaperCut NG and MF print management servers. The vendor says the attackers used AI tools to build the exploit chains. The source does not name CVE identifiers or affected organisations.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "No source-reported exploitation or recent KEV evidence; vulnerability capped at high.",
+      "location_relevance": {
+        "US": 85,
+        "Europe": 85,
+        "MEA": 80,
+        "Other": 80
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 50,
+        "telecommunications": 50,
+        "private_banking": 50,
+        "investment_management": 50,
+        "government": 65,
+        "retail_banking": 50,
+        "global_it_services": 60,
+        "logistics": 50,
+        "industrial_manufacturing": 50,
+        "automotive": 50
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 30,
+        "vuln_exposure_mgmt": 95,
+        "devsecops": 10,
+        "siem_detection": 70,
+        "iam_pam": 20,
+        "email_phishing": 0,
+        "data_protection_dlp": 30,
+        "ot_ics": 0,
+        "grc_audit": 20,
+        "security_automation": 25,
+        "ai_governance": 40
+      },
+      "affected_technologies": [
+        "PaperCut NG",
+        "PaperCut MF"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The source links no detection rules. Our assessment is that teams should look for unusual child processes started by PaperCut application server processes and for unexpected administrative changes.",
+      "related_case_studies": [
+        "continuous-vulnerability-management"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "government",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Find all PaperCut NG and MF servers and remove internet exposure. Apply vendor fixes as soon as they are released. Check servers for signs of compromise, since full technical details have not yet been confirmed.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+          "source": "BleepingComputer",
+          "published": "2026-12-24T13:02:50+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [
+        "No source-reported exploitation or recent KEV evidence; vulnerability capped at high"
+      ],
+      "model_importance": "critical",
+      "model_importance_rationale": "The vendor reports active zero-day exploitation of print management software that is widely deployed in enterprises, government and education.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 78.5,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 12.75,
+        "industry": 6.5,
+        "practice": 14.25,
+        "weighted_total": 78.5,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "1b7ae7f779631e123a84f23d",
+      "headline": "MongoDB warns of critical Ops Manager flaw allowing Global Owner password reset",
+      "summary": "MongoDB disclosed a critical vulnerability in Ops Manager that could let attackers reset the Global Owner account password and take full admin control. The source does not report exploitation in the wild, and no CVE was given in the excerpt.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "A critical flaw in widely used enterprise database management software that leads to admin takeover. No exploitation has been reported.",
+      "location_relevance": {
+        "US": 75,
+        "Europe": 75,
+        "MEA": 70,
+        "Other": 70
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 45,
+        "private_banking": 45,
+        "investment_management": 45,
+        "government": 40,
+        "retail_banking": 45,
+        "global_it_services": 60,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 30,
+        "vuln_exposure_mgmt": 85,
+        "devsecops": 20,
+        "siem_detection": 35,
+        "iam_pam": 65,
+        "email_phishing": 0,
+        "data_protection_dlp": 40,
+        "ot_ics": 0,
+        "grc_audit": 15,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "MongoDB Ops Manager"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Our assessment: Ops Manager audit logs that show password resets on the Global Owner account would be the most useful signal to monitor.",
+      "related_case_studies": [
+        "continuous-vulnerability-management"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Apply MongoDB's Ops Manager fix, limit network access to the Ops Manager interface, and review Global Owner account activity.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+          "source": "BleepingComputer",
+          "published": "2026-12-24T09:49:51+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "A critical flaw in widely used enterprise database management software that leads to admin takeover. No exploitation has been reported.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [
+          "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+        ],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 75.0,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 11.25,
+        "industry": 6.0,
+        "practice": 12.75,
+        "weighted_total": 75.0,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "70d82ac390ad2a0b218aa6da",
+      "headline": "Personal data of 4.6 million Stanley Black & Decker customers reportedly leaked online",
+      "summary": "Criminals reportedly leaked personal data belonging to 4.6 million customers of the tool maker Stanley Black & Decker. The source excerpt does not say how the data was obtained or exactly what it contains.",
+      "category": "data_breach",
+      "importance": "high",
+      "importance_rationale": "A breach affecting millions of records at a manufacturer, which is a target industry.",
+      "location_relevance": {
+        "US": 60,
+        "Europe": 20,
+        "MEA": 5,
+        "Other": 10
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 5,
+        "investment_management": 5,
+        "government": 5,
+        "retail_banking": 10,
+        "global_it_services": 10,
+        "logistics": 10,
+        "industrial_manufacturing": 90,
+        "automotive": 10
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 15,
+        "vuln_exposure_mgmt": 15,
+        "devsecops": 5,
+        "siem_detection": 25,
+        "iam_pam": 15,
+        "email_phishing": 30,
+        "data_protection_dlp": 80,
+        "ot_ics": 5,
+        "grc_audit": 35,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "How the data was taken is unknown, so we cannot assess which detections would apply.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "industrial_manufacturing",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Watch for phishing that uses the leaked customer data, and review controls on access to customer data. Details of the leak are still unconfirmed.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/967343/Data+4%2C6+miljoen+klanten+Stanley+Black+%26+Decker+gelekt+op+internet?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-24T09:35:26+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "A breach affecting millions of records at a manufacturer, which is a target industry.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 75.0,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 9.0,
+        "industry": 9.0,
+        "practice": 12.0,
+        "weighted_total": 75.0,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "9e617e06c644f87c25256af2",
+      "headline": "ScyllaDB Cloud breach via zero-day exposes customer data and source code",
+      "summary": "An attacker used a zero-day vulnerability to reach ScyllaDB's development, CI/CD and production environments. Customer data and source code were exposed. The source does not name the vulnerability or the threat actor.",
+      "category": "supply_chain",
+      "importance": "high",
+      "importance_rationale": "Breach of a cloud database provider, including its CI/CD and production environments, with customer data exposed. Downstream compromise is unconfirmed.",
+      "location_relevance": {
+        "US": 70,
+        "Europe": 65,
+        "MEA": 55,
+        "Other": 55
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 30,
+        "telecommunications": 40,
+        "private_banking": 35,
+        "investment_management": 40,
+        "government": 30,
+        "retail_banking": 35,
+        "global_it_services": 70,
+        "logistics": 30,
+        "industrial_manufacturing": 30,
+        "automotive": 30
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 70,
+        "vuln_exposure_mgmt": 45,
+        "devsecops": 75,
+        "siem_detection": 45,
+        "iam_pam": 55,
+        "email_phishing": 0,
+        "data_protection_dlp": 65,
+        "ot_ics": 0,
+        "grc_audit": 45,
+        "security_automation": 15,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "ScyllaDB Cloud"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: review ScyllaDB Cloud access logs and look for anomalous use of credentials connected to the service.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "If you use ScyllaDB Cloud, rotate the credentials and connection secrets for the service. Review the vendor's notices and audit data access.",
+      "confidence": 0.65,
+      "sources": [
+        {
+          "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+          "source": "SecurityWeek",
+          "published": "2026-12-24T12:19:04+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "Breach of a cloud database provider, including its CI/CD and production environments, with customer data exposed. Downstream compromise is unconfirmed.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 73.75,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 10.5,
+        "industry": 7.0,
+        "practice": 11.25,
+        "weighted_total": 73.75,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "355e25057fd518ae5f96e14c",
+      "headline": "Card-skimming operation hits more than 300 payment pages in eight countries, including public-service portals",
+      "summary": "Guardio Labs links a card stealer previously found on US newspaper checkout pages to a wider operation affecting over 300 payment pages in eight countries. Targets include portals for parking fines, utilities, tax and social security payments.",
+      "category": "fraud_phishing",
+      "importance": "high",
+      "importance_rationale": "This is an active, multi-country skimming campaign hitting government and utility payment portals.",
+      "location_relevance": {
+        "US": 85,
+        "Europe": 50,
+        "MEA": 40,
+        "Other": 45
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 55,
+        "telecommunications": 20,
+        "private_banking": 25,
+        "investment_management": 15,
+        "government": 75,
+        "retail_banking": 60,
+        "global_it_services": 35,
+        "logistics": 15,
+        "industrial_manufacturing": 10,
+        "automotive": 10
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 15,
+        "vuln_exposure_mgmt": 45,
+        "devsecops": 50,
+        "siem_detection": 45,
+        "iam_pam": 10,
+        "email_phishing": 5,
+        "data_protection_dlp": 50,
+        "ot_ics": 0,
+        "grc_audit": 45,
+        "security_automation": 20,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "web payment pages",
+        "JavaScript"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [
+        {
+          "key": "pci_dss",
+          "nature": "guidance",
+          "effective_or_deadline_date": null
+        }
+      ],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The source links no rules. Our assessment is that monitoring payment-page scripts and enforcing a Content Security Policy should catch loader injection.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "sector_campaign",
+        "sector": "government",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Keep an inventory of the scripts running on payment pages and monitor them for unauthorised changes. Enforce a Content Security Policy and Subresource Integrity on those pages. Review third-party script providers.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+          "source": "The Hacker News",
+          "published": "2026-12-24T14:09:37+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "This is an active, multi-country skimming campaign hitting government and utility payment portals.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 72.75,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 12.75,
+        "industry": 7.5,
+        "practice": 7.5,
+        "weighted_total": 72.75,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "a71864a518900ff6a13f8611",
+      "headline": "KFC Japan reports breach at third-party analytics provider affecting up to 17.45 million app users",
+      "summary": "KFC Japan says attackers breached a third-party cloud data analytics service the company uses. Personal information of KFC app users was exposed, with up to 17.45 million customers potentially affected.",
+      "category": "data_breach",
+      "importance": "high",
+      "importance_rationale": "This is a breach involving millions of records via a third party, but it is outside the target industries and regions.",
+      "location_relevance": {
+        "US": 10,
+        "Europe": 10,
+        "MEA": 5,
+        "Other": 80
+      },
+      "countries_mentioned": [
+        "JP"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 5,
+        "investment_management": 5,
+        "government": 5,
+        "retail_banking": 10,
+        "global_it_services": 30,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 40,
+        "vuln_exposure_mgmt": 10,
+        "devsecops": 5,
+        "siem_detection": 15,
+        "iam_pam": 25,
+        "email_phishing": 15,
+        "data_protection_dlp": 75,
+        "ot_ics": 0,
+        "grc_audit": 45,
+        "security_automation": 5,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "third-party cloud data analytics service"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The source gives no technical indicators.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Review what customer data is shared with analytics vendors and the access controls on it. Expect phishing aimed at the affected customers.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+          "source": "BleepingComputer",
+          "published": "2026-12-24T14:00:43+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "This is a breach involving millions of records via a third party, but it is outside the target industries and regions.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 71.25,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 12.0,
+        "industry": 3.0,
+        "practice": 11.25,
+        "weighted_total": 71.25,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "58f4d3493225aaf308f4c881",
+      "headline": "Singapore's NHG Health discloses data breach affecting about 1.1 million people",
+      "summary": "Singapore healthcare group NHG Health disclosed a breach affecting about 1.1 million people. The health minister said the attackers may have used AI tools, but this has not been confirmed.",
+      "category": "data_breach",
+      "importance": "high",
+      "importance_rationale": "The breach involves more than a million records at a healthcare provider. However, the provider is outside the target industries and regions.",
+      "location_relevance": {
+        "US": 10,
+        "Europe": 10,
+        "MEA": 10,
+        "Other": 85
+      },
+      "countries_mentioned": [
+        "SG"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 5,
+        "investment_management": 5,
+        "government": 25,
+        "retail_banking": 5,
+        "global_it_services": 10,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 20,
+        "vuln_exposure_mgmt": 20,
+        "devsecops": 5,
+        "siem_detection": 30,
+        "iam_pam": 20,
+        "email_phishing": 10,
+        "data_protection_dlp": 70,
+        "ot_ics": 0,
+        "grc_audit": 35,
+        "security_automation": 10,
+        "ai_governance": 30
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The source provides no technical indicators.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "government",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Watch for official details on how the attackers gained access. Meanwhile, review exfiltration monitoring for large stores of personal data.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+          "source": "BleepingComputer",
+          "published": "2026-12-24T20:35:45+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "The breach involves more than a million records at a healthcare provider. However, the provider is outside the target industries and regions.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 70.75,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 12.75,
+        "industry": 2.5,
+        "practice": 10.5,
+        "weighted_total": 70.75,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "8b3267b39a54f637824b12a4",
+      "headline": "Three Movable Type vulnerabilities exploited in attacks",
+      "summary": "Three flaws in the Movable Type publishing platform are being exploited in attacks. They allow OS command execution and disclosure of sensitive information. The source excerpt gives no CVE identifiers.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "Active exploitation, but Movable Type is a niche content management system rather than widely deployed enterprise software.",
+      "location_relevance": {
+        "US": 45,
+        "Europe": 40,
+        "MEA": 35,
+        "Other": 60
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 20,
+        "telecommunications": 25,
+        "private_banking": 20,
+        "investment_management": 20,
+        "government": 35,
+        "retail_banking": 20,
+        "global_it_services": 30,
+        "logistics": 20,
+        "industrial_manufacturing": 20,
+        "automotive": 20
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 85,
+        "devsecops": 20,
+        "siem_detection": 55,
+        "iam_pam": 5,
+        "email_phishing": 0,
+        "data_protection_dlp": 20,
+        "ot_ics": 0,
+        "grc_audit": 10,
+        "security_automation": 15,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Movable Type"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: watch for processes spawned by the web server on Movable Type hosts.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "government",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Find any Movable Type instances, apply the vendor fixes and check those hosts for signs of compromise.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+          "source": "SecurityWeek",
+          "published": "2026-12-24T12:25:47+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "Active exploitation, but Movable Type is a niche content management system rather than widely deployed enterprise software.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 70.25,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 9.0,
+        "industry": 3.5,
+        "practice": 12.75,
+        "weighted_total": 70.25,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "06498c5f43186a01bb8844a9",
+      "headline": "CISA orders urgent fixes for two exploited Quantum CatDV zero-days",
+      "summary": "CISA has ordered urgent remediation of two zero-day flaws in Quantum CatDV. The flaws could let attackers create administrator accounts and access the application. The CVE identifiers were not given in the source excerpt.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "Exploited zero-days that CISA has flagged, but CatDV is specialist media asset management software, not common enterprise infrastructure.",
+      "location_relevance": {
+        "US": 55,
+        "Europe": 45,
+        "MEA": 35,
+        "Other": 35
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 10,
+        "telecommunications": 30,
+        "private_banking": 5,
+        "investment_management": 5,
+        "government": 40,
+        "retail_banking": 5,
+        "global_it_services": 25,
+        "logistics": 5,
+        "industrial_manufacturing": 10,
+        "automotive": 10
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 85,
+        "devsecops": 5,
+        "siem_detection": 50,
+        "iam_pam": 40,
+        "email_phishing": 0,
+        "data_protection_dlp": 25,
+        "ot_ics": 0,
+        "grc_audit": 20,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Quantum CatDV"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: audit CatDV for unexpected administrator accounts.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "regulatory_deadline",
+        "sector": "government",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Patch Quantum CatDV now, remove any unknown administrator accounts and restrict access to the application.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+          "source": "SecurityWeek",
+          "published": "2026-12-24T12:34:14+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "Exploited zero-days that CISA has flagged, but CatDV is specialist media asset management software, not common enterprise infrastructure.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 70.0,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 8.25,
+        "industry": 4.0,
+        "practice": 12.75,
+        "weighted_total": 70.0,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "3dc2e633a8405778dcf58f69",
+      "headline": "DigiCert website reportedly contained credit card-stealing malware",
+      "summary": "The website of certificate authority DigiCert reportedly contained malware built to steal credit card details. The source does not say how big the impact was, how long the malware was there, or whether certificate issuance was affected.",
+      "category": "data_breach",
+      "importance": "high",
+      "importance_rationale": "A web skimmer was reported at a major certificate authority, which is part of trust infrastructure. Only payment data is reported as targeted, and there is no evidence that PKI was compromised.",
+      "location_relevance": {
+        "US": 75,
+        "Europe": 70,
+        "MEA": 65,
+        "Other": 65
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 40,
+        "private_banking": 40,
+        "investment_management": 40,
+        "government": 40,
+        "retail_banking": 50,
+        "global_it_services": 55,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 15,
+        "vuln_exposure_mgmt": 30,
+        "devsecops": 40,
+        "siem_detection": 30,
+        "iam_pam": 10,
+        "email_phishing": 10,
+        "data_protection_dlp": 55,
+        "ot_ics": 0,
+        "grc_audit": 35,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "DigiCert website",
+        "certificate authorities"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [
+        {
+          "key": "pci_dss",
+          "nature": "enforcement",
+          "effective_or_deadline_date": null
+        }
+      ],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: web skimmers can be detected through client-side script integrity monitoring and Content Security Policy (CSP) reporting.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "global_it_services",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Organisations that bought certificates from DigiCert online should check their card statements and wait for DigiCert to confirm the scope. Merchants should review their own script-integrity controls under PCI DSS.",
+      "confidence": 0.55,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/967331/%27Website+certificaatautoriteit+DigiCert+bevatte+creditcardsteler%27?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-24T08:42:38+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "A web skimmer was reported at a major certificate authority, which is part of trust infrastructure. Only payment data is reported as targeted, and there is no evidence that PKI was compromised.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 70.0,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 11.25,
+        "industry": 5.5,
+        "practice": 8.25,
+        "weighted_total": 70.0,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "e468030a9658dc3ccc0f4c2d",
+      "headline": "Interpol's HAECHI VII operation seizes $142m and identifies over 5,000 financial-crime suspects",
+      "summary": "A coordinated international crackdown on cyber-enabled financial crime, known as HAECHI VII, reportedly led to $142m in seized assets. More than 5,000 suspects were identified. The source does not list the participating countries or the specific fraud types.",
+      "category": "law_enforcement",
+      "importance": "high",
+      "importance_rationale": "This was a major international law-enforcement action against financial fraud.",
+      "location_relevance": {
+        "US": 50,
+        "Europe": 50,
+        "MEA": 50,
+        "Other": 60
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 10,
+        "telecommunications": 20,
+        "private_banking": 60,
+        "investment_management": 45,
+        "government": 40,
+        "retail_banking": 70,
+        "global_it_services": 15,
+        "logistics": 10,
+        "industrial_manufacturing": 10,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 5,
+        "devsecops": 0,
+        "siem_detection": 15,
+        "iam_pam": 15,
+        "email_phishing": 50,
+        "data_protection_dlp": 15,
+        "ot_ics": 0,
+        "grc_audit": 25,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "No technical indicators were provided. In our assessment, existing BEC and fraud controls remain the relevant coverage.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "sector_campaign",
+        "sector": "retail_banking",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Fraud teams should watch for published indicators from the operation and confirm that payment-fraud escalation paths with law enforcement are in place.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.infosecurity-magazine.com/news/haechi-vii-operation-yields-142m/",
+          "source": "Infosecurity Magazine",
+          "published": "2026-12-24T10:30:00+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "This was a major international law-enforcement action against financial fraud.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 68.5,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 9.0,
+        "industry": 7.0,
+        "practice": 7.5,
+        "weighted_total": 68.5,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "37572d9232b5fd4ead06d36e",
+      "headline": "US AI task force directs federal agencies to use existing laws to address AI risks",
+      "summary": "A US administration AI task force memo identifies existing statutes that federal agencies can use for enforcement actions involving AI systems. The memo points agencies to current law rather than proposing new AI-specific rules.",
+      "category": "regulation_policy",
+      "importance": "medium",
+      "importance_rationale": "This is regulator guidance on AI enforcement. It is not binding new regulation.",
+      "location_relevance": {
+        "US": 90,
+        "Europe": 5,
+        "MEA": 5,
+        "Other": 5
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 20,
+        "telecommunications": 20,
+        "private_banking": 25,
+        "investment_management": 30,
+        "government": 75,
+        "retail_banking": 30,
+        "global_it_services": 35,
+        "logistics": 15,
+        "industrial_manufacturing": 15,
+        "automotive": 15
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 5,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 15,
+        "ot_ics": 0,
+        "grc_audit": 55,
+        "security_automation": 0,
+        "ai_governance": 80
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable. This is a policy item.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "regulatory_deadline",
+        "sector": "government",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "US organizations using AI should check their AI governance against existing consumer-protection, privacy and sector laws that may be enforced. Track agency follow-up actions.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
+          "source": "CyberScoop",
+          "published": "2026-12-24T14:56:44+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is regulator guidance on AI enforcement. It is not binding new regulation.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 60.0,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 13.5,
+        "industry": 7.5,
+        "practice": 12.0,
+        "weighted_total": 60.0,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "113713eb57b6f53a40833a01",
+      "headline": "Data leak at Dutch municipality Oldenzaal exposes citizen service numbers of thousands of residents",
+      "summary": "The municipality of Oldenzaal in the Netherlands reported a data leak. Thousands of residents' names, gender, dates of birth and citizen service numbers (BSN) were affected. The source does not say how the leak happened.",
+      "category": "data_breach",
+      "importance": "medium",
+      "importance_rationale": "A local government breach affecting thousands of national identifiers. It is limited to one municipality.",
+      "location_relevance": {
+        "US": 0,
+        "Europe": 70,
+        "MEA": 0,
+        "Other": 0
+      },
+      "countries_mentioned": [
+        "NL"
+      ],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 0,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 90,
+        "retail_banking": 5,
+        "global_it_services": 10,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 5,
+        "devsecops": 0,
+        "siem_detection": 10,
+        "iam_pam": 10,
+        "email_phishing": 10,
+        "data_protection_dlp": 80,
+        "ot_ics": 0,
+        "grc_audit": 45,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [
+        {
+          "key": "gdpr",
+          "nature": "enforcement",
+          "effective_or_deadline_date": null
+        }
+      ],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The cause is unknown, so no specific detection guidance can be given.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "government",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Public bodies should check how they handle and minimise BSN data and review their GDPR breach-response processes.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/967315/Datalek+Oldenzaal+raakt+burgerservicenummers+duizenden+inwoners?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-24T07:34:22+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "A local government breach affecting thousands of national identifiers. It is limited to one municipality.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 58.5,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 10.5,
+        "industry": 9.0,
+        "practice": 12.0,
+        "weighted_total": 58.5,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "93b08514a512a6471652bd2f",
+      "headline": "MoneyGram settles US case over data breach caused by help-desk social engineering",
+      "summary": "Payment processor MoneyGram has settled a US case over a data breach. The breach was caused by attackers socially engineering its help desk. The source does not give the settlement terms.",
+      "category": "data_breach",
+      "importance": "medium",
+      "importance_rationale": "This is a legal settlement over a past breach at a payments firm, not a new incident.",
+      "location_relevance": {
+        "US": 90,
+        "Europe": 15,
+        "MEA": 10,
+        "Other": 10
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 10,
+        "private_banking": 30,
+        "investment_management": 20,
+        "government": 5,
+        "retail_banking": 75,
+        "global_it_services": 30,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 20,
+        "iam_pam": 65,
+        "email_phishing": 30,
+        "data_protection_dlp": 50,
+        "ot_ics": 0,
+        "grc_audit": 45,
+        "security_automation": 5,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "In our assessment, monitoring for help-desk-driven credential and MFA resets is the relevant control.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "sector_campaign",
+        "sector": "retail_banking",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Tighten identity verification for help-desk password and MFA resets.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/967355/MoneyGram+schikt+datalek+veroorzaakt+door+social+engineering+van+helpdesk?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-24T10:37:33+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is a legal settlement over a past breach at a payments firm, not a new incident.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 57.75,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 13.5,
+        "industry": 7.5,
+        "practice": 9.75,
+        "weighted_total": 57.75,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "512773064f91325065acc40b",
+      "headline": "JFrog finds 40+ Hugging Face repositories used to test attacks on AI model infrastructure",
+      "summary": "JFrog reported a coordinated set of more than 40 systematically named Hugging Face repositories containing malicious pickle payloads, crafted model files and malformed SafeTensors objects. The repositories appear to have been used to test ways of attacking AI model-loading infrastructure. The source does not report confirmed compromises of organisations.",
+      "category": "research",
+      "importance": "medium",
+      "importance_rationale": "This is threat research describing new AI model supply-chain techniques. No compromise of organisations has been reported.",
+      "location_relevance": {
+        "US": 60,
+        "Europe": 60,
+        "MEA": 55,
+        "Other": 55
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 30,
+        "telecommunications": 35,
+        "private_banking": 35,
+        "investment_management": 40,
+        "government": 40,
+        "retail_banking": 35,
+        "global_it_services": 60,
+        "logistics": 30,
+        "industrial_manufacturing": 30,
+        "automotive": 30
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 30,
+        "vuln_exposure_mgmt": 30,
+        "devsecops": 75,
+        "siem_detection": 35,
+        "iam_pam": 5,
+        "email_phishing": 0,
+        "data_protection_dlp": 15,
+        "ot_ics": 0,
+        "grc_audit": 20,
+        "security_automation": 15,
+        "ai_governance": 90
+      },
+      "affected_technologies": [
+        "Hugging Face",
+        "pickle",
+        "SafeTensors"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Our assessment: model scanning tools and monitoring of where models are loaded from would likely help detect this. The source links no detection rules.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Limit model downloads to vetted sources. Prefer SafeTensors over pickle formats, and scan models before loading them.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+          "source": "The Hacker News",
+          "published": "2026-12-24T09:24:19+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is threat research describing new AI model supply-chain techniques. No compromise of organisations has been reported.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 55.5,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 9.0,
+        "industry": 6.0,
+        "practice": 13.5,
+        "weighted_total": 55.5,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "001bbb5193fc9d14b0230608",
+      "headline": "'Demon Cookies' phishing kit uses fake Adobe Sign pages to steal Microsoft 365 logins",
+      "summary": "A phishing kit called Demon Cookies shows a fake Adobe Sign page before sending victims to a fake Microsoft login page. The page checks its own code before the redirect, likely to avoid analysis. The source gives no information on targeted sectors or regions.",
+      "category": "fraud_phishing",
+      "importance": "medium",
+      "importance_rationale": "This is new phishing tradecraft aimed at a widely used platform. The source does not report the campaign's scale or sector targeting.",
+      "location_relevance": {
+        "US": 70,
+        "Europe": 70,
+        "MEA": 65,
+        "Other": 65
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 40,
+        "private_banking": 45,
+        "investment_management": 45,
+        "government": 40,
+        "retail_banking": 45,
+        "global_it_services": 45,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 35,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 40,
+        "iam_pam": 60,
+        "email_phishing": 85,
+        "data_protection_dlp": 15,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 15,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Microsoft 365",
+        "Adobe Sign"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: watch for Microsoft 365 sign-ins from unusual locations and for Adobe Sign lures in email. No detection rules were provided.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "sector_campaign",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Warn users about fake document-signing lures. Enforce phishing-resistant MFA and check sign-in logs for token or session theft.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.infosecurity-magazine.com/news/demon-cookies-fake-adobe-sign/",
+          "source": "Infosecurity Magazine",
+          "published": "2026-12-24T09:00:00+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is new phishing tradecraft aimed at a widely used platform. The source does not report the campaign's scale or sector targeting.",
+      "watch_tech": [
+        {
+          "name": "Microsoft 365",
+          "aliases": [
+            "Office 365",
+            "M365"
+          ],
+          "cross_industry": true,
+          "vendor": "microsoft"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 54.75,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 10.5,
+        "industry": 4.5,
+        "practice": 12.75,
+        "weighted_total": 54.75,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "5ba2ef40ddbe9e0694701b83",
+      "headline": "Pentagon publishes new cyber strategy focused on AI threats and opportunities",
+      "summary": "The US Defense Department released its long-awaited cyber strategy, signed by Secretary of Defense Pete Hegseth. The strategy highlights both the threats and the opportunities AI brings to cyber operations.",
+      "category": "regulation_policy",
+      "importance": "medium",
+      "importance_rationale": "This is a government strategy document, not binding regulation for enterprises.",
+      "location_relevance": {
+        "US": 75,
+        "Europe": 10,
+        "MEA": 5,
+        "Other": 5
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 15,
+        "telecommunications": 15,
+        "private_banking": 5,
+        "investment_management": 5,
+        "government": 80,
+        "retail_banking": 5,
+        "global_it_services": 30,
+        "logistics": 5,
+        "industrial_manufacturing": 15,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 5,
+        "devsecops": 5,
+        "siem_detection": 5,
+        "iam_pam": 5,
+        "email_phishing": 0,
+        "data_protection_dlp": 5,
+        "ot_ics": 5,
+        "grc_audit": 25,
+        "security_automation": 5,
+        "ai_governance": 45
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "government",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Defense contractors should review the strategy for AI-related security expectations that may later appear in contracts.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+          "source": "CyberScoop",
+          "published": "2026-12-24T17:36:29+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is a government strategy document, not binding regulation for enterprises.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 53.0,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 11.25,
+        "industry": 8.0,
+        "practice": 6.75,
+        "weighted_total": 53.0,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "6bdec2ca564572cbff779867",
+      "headline": "Open source maintainers fix about 21,000 issues flagged by Anthropic's AI scanner",
+      "summary": "Since October, Anthropic's OSS Scanner has sent more than 85,000 reports to open source projects. Maintainers have fixed about a quarter of them, roughly 21,000 issues. The source does not give a breakdown of severity or say whether any of the issues were exploited.",
+      "category": "research",
+      "importance": "medium",
+      "importance_rationale": "AI-assisted vulnerability discovery at large scale matters for software supply-chain hygiene. No exploitation or specific critical flaw is reported.",
+      "location_relevance": {
+        "US": 50,
+        "Europe": 50,
+        "MEA": 45,
+        "Other": 45
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 30,
+        "telecommunications": 30,
+        "private_banking": 30,
+        "investment_management": 30,
+        "government": 30,
+        "retail_banking": 30,
+        "global_it_services": 50,
+        "logistics": 30,
+        "industrial_manufacturing": 30,
+        "automotive": 30
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 55,
+        "devsecops": 70,
+        "siem_detection": 5,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 5,
+        "ot_ics": 0,
+        "grc_audit": 15,
+        "security_automation": 30,
+        "ai_governance": 50
+      },
+      "affected_technologies": [
+        "open source software"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable. This is research on finding vulnerabilities, not a threat that can be detected.",
+      "related_case_studies": [
+        "vendor-release-automation"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Keep open source dependencies up to date through software composition analysis (SCA), and expect more upstream fixes as AI-generated reports keep arriving.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+          "source": "SecurityWeek",
+          "published": "2026-12-24T06:29:15+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "AI-assisted vulnerability discovery at large scale matters for software supply-chain hygiene. No exploitation or specific critical flaw is reported.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 50.0,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 7.5,
+        "industry": 5.0,
+        "practice": 10.5,
+        "weighted_total": 50.0,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "500c5ebc8d82d82f1ca35cc4",
+      "headline": "Pentagon turns to private sector to expand offensive cyber capabilities",
+      "summary": "The US Defense Department is reported to be engaging private companies to strengthen its offensive cyber operations. The report describes this as a departure from the more restrained approach of earlier administrations, which worried about escalation.",
+      "category": "regulation_policy",
+      "importance": "medium",
+      "importance_rationale": "This is a notable government policy shift. It has no direct operational impact on enterprises.",
+      "location_relevance": {
+        "US": 70,
+        "Europe": 15,
+        "MEA": 10,
+        "Other": 10
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 15,
+        "telecommunications": 15,
+        "private_banking": 5,
+        "investment_management": 5,
+        "government": 75,
+        "retail_banking": 5,
+        "global_it_services": 30,
+        "logistics": 5,
+        "industrial_manufacturing": 10,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 5,
+        "devsecops": 0,
+        "siem_detection": 5,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 5,
+        "grc_audit": 15,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "government",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Monitor for awareness only. Consider possible geopolitical escalation in critical-infrastructure threat models.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+          "source": "The Record",
+          "published": "2026-12-24T15:00:00+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is a notable government policy shift. It has no direct operational impact on enterprises.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 47.25,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 10.5,
+        "industry": 7.5,
+        "practice": 2.25,
+        "weighted_total": 47.25,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "58b0a7c550920b6330c3a2d5",
+      "headline": "Amsterdam court bans sales of Meta camera glasses in the Netherlands",
+      "summary": "The Amsterdam District Court has prohibited the sale of Meta's camera glasses in the Netherlands. The ruling also restricts Meta from making certain recordings. The source does not state the full legal basis.",
+      "category": "regulation_policy",
+      "importance": "medium",
+      "importance_rationale": "This is a national court ruling on privacy and wearables with limited enterprise impact.",
+      "location_relevance": {
+        "US": 5,
+        "Europe": 70,
+        "MEA": 0,
+        "Other": 0
+      },
+      "countries_mentioned": [
+        "NL"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 10,
+        "private_banking": 10,
+        "investment_management": 10,
+        "government": 15,
+        "retail_banking": 10,
+        "global_it_services": 15,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 45,
+        "ot_ics": 0,
+        "grc_audit": 40,
+        "security_automation": 0,
+        "ai_governance": 25
+      },
+      "affected_technologies": [
+        "Meta camera glasses"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "regulatory_deadline",
+        "sector": "government",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Review workplace policies on recording wearables with privacy counsel.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/967362/Rechtbank+verbiedt+verkoop+van+Meta-camerabril+in+Nederland?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-24T11:09:00+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is a national court ruling on privacy and wearables with limited enterprise impact.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 45.75,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 10.5,
+        "industry": 1.5,
+        "practice": 6.75,
+        "weighted_total": 45.75,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "45c1bdb1e975e3bcb05378bf",
+      "headline": "Dutch parliament questions government on cyber resilience of the national rail network",
+      "summary": "Members of the Dutch House of Representatives have asked the State Secretary for Infrastructure and Water Management about the cyber resilience of the Dutch railway. The excerpt does not describe any specific incident.",
+      "category": "regulation_policy",
+      "importance": "low",
+      "importance_rationale": "These are parliamentary questions only, with no binding measure or reported incident.",
+      "location_relevance": {
+        "US": 0,
+        "Europe": 55,
+        "MEA": 0,
+        "Other": 0
+      },
+      "countries_mentioned": [
+        "NL"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 50,
+        "retail_banking": 0,
+        "global_it_services": 5,
+        "logistics": 55,
+        "industrial_manufacturing": 5,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 10,
+        "devsecops": 0,
+        "siem_detection": 10,
+        "iam_pam": 5,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 45,
+        "grc_audit": 45,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "sector_campaign",
+        "sector": "logistics",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Dutch transport operators should watch for the government's answers and review their OT resilience posture.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/967348/Kamervragen+over+cyberweerbaarheid+van+het+Nederlandse+spoor?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-24T10:12:33+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "These are parliamentary questions only, with no binding measure or reported incident.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 29.5,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 8.25,
+        "industry": 5.5,
+        "practice": 6.75,
+        "weighted_total": 29.5,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "a24d5f3584f0f8c22b387aca",
+      "headline": "Cyber insurers debate whether AI-driven rise in reported vulnerabilities will mean more breaches",
+      "summary": "There is broad agreement that AI tools have increased the number of reported vulnerabilities. Insurers are still divided on whether this will lead to more breaches. The piece is industry commentary and contains no specific incident.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "This is an opinion and analysis piece with no operational event.",
+      "location_relevance": {
+        "US": 40,
+        "Europe": 35,
+        "MEA": 30,
+        "Other": 30
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 20,
+        "telecommunications": 20,
+        "private_banking": 25,
+        "investment_management": 25,
+        "government": 20,
+        "retail_banking": 25,
+        "global_it_services": 30,
+        "logistics": 20,
+        "industrial_manufacturing": 20,
+        "automotive": 20
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 60,
+        "devsecops": 30,
+        "siem_detection": 5,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 10,
+        "ot_ics": 0,
+        "grc_audit": 50,
+        "security_automation": 20,
+        "ai_governance": 45
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Review vulnerability prioritisation so it can handle a growing volume of reported flaws, for example by weighting known exploitation.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+          "source": "Dark Reading",
+          "published": "2026-12-24T14:00:33+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is an opinion and analysis piece with no operational event.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 27.0,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 6.0,
+        "industry": 3.0,
+        "practice": 9.0,
+        "weighted_total": 27.0,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "22e51f2dc010dd63042f80ee",
+      "headline": "Bits of Freedom launches campaign against two Dutch laws it calls far-reaching",
+      "summary": "Dutch civil-rights group Bits of Freedom has started a campaign against two laws it describes as far-reaching \"creeping laws\" in the Netherlands. The source excerpt does not say what the laws contain.",
+      "category": "regulation_policy",
+      "importance": "low",
+      "importance_rationale": "An advocacy campaign. No binding change is described.",
+      "location_relevance": {
+        "US": 0,
+        "Europe": 45,
+        "MEA": 0,
+        "Other": 0
+      },
+      "countries_mentioned": [
+        "NL"
+      ],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 20,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 40,
+        "retail_banking": 0,
+        "global_it_services": 5,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 25,
+        "ot_ics": 0,
+        "grc_audit": 30,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "regulatory_deadline",
+        "sector": "government",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Monitor the legislative process for these laws. No action is needed now.",
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/967318/Bits+of+Freedom+start+campagne+tegen+%27vergaande+sluipwetten+in+Nederland%27?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-24T07:49:19+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "An advocacy campaign. No binding change is described.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 24.25,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 6.75,
+        "industry": 4.0,
+        "practice": 4.5,
+        "weighted_total": 24.25,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "08ed2dd594a42345258aff3e",
+      "headline": "Weekly roundup: Signal tip line hijack, malicious AI model repository and an 83-country botnet",
+      "summary": "A weekly roundup covering the hijacking of a newsroom's confidential Signal tip line, a malicious AI model repository and a botnet spanning 83 countries, plus other short items. The excerpt gives few details on each story.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "This is a recap article with limited detail on any single item.",
+      "location_relevance": {
+        "US": 30,
+        "Europe": 30,
+        "MEA": 25,
+        "Other": 35
+      },
+      "countries_mentioned": [
+        "AU"
+      ],
+      "industry_relevance": {
+        "energy_services": 15,
+        "telecommunications": 25,
+        "private_banking": 15,
+        "investment_management": 15,
+        "government": 30,
+        "retail_banking": 15,
+        "global_it_services": 25,
+        "logistics": 15,
+        "industrial_manufacturing": 15,
+        "automotive": 15
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 20,
+        "devsecops": 30,
+        "siem_detection": 25,
+        "iam_pam": 20,
+        "email_phishing": 15,
+        "data_protection_dlp": 15,
+        "ot_ics": 5,
+        "grc_audit": 5,
+        "security_automation": 5,
+        "ai_governance": 40
+      },
+      "affected_technologies": [
+        "Signal",
+        "AI model repositories"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The excerpt contains no indicators.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Check that AI models are pulled only from vetted sources.",
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+          "source": "The Hacker News",
+          "published": "2026-12-24T14:06:20+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a recap article with limited detail on any single item.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 23.25,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 5.25,
+        "industry": 3.0,
+        "practice": 6.0,
+        "weighted_total": 23.25,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "07fae87c83fbcd0d456fb419",
+      "headline": "Rotterdam bans camera glasses in municipal buildings and public facilities",
+      "summary": "The Dutch city of Rotterdam will ban camera glasses in its own buildings and in public facilities such as city offices. The measure deals with privacy concerns about wearable recording devices.",
+      "category": "regulation_policy",
+      "importance": "low",
+      "importance_rationale": "This is a local municipal policy with little impact on enterprises.",
+      "location_relevance": {
+        "US": 0,
+        "Europe": 40,
+        "MEA": 0,
+        "Other": 0
+      },
+      "countries_mentioned": [
+        "NL"
+      ],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 0,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 35,
+        "retail_banking": 0,
+        "global_it_services": 0,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 25,
+        "ot_ics": 0,
+        "grc_audit": 15,
+        "security_automation": 0,
+        "ai_governance": 10
+      },
+      "affected_technologies": [
+        "Smart glasses"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "regulatory_deadline",
+        "sector": "government",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Consider whether your workplace policies should cover wearable recording devices.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/967332/Rotterdam+verbiedt+camerabrillen+in+gebouwen+en+publieke+voorzieningen?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-24T09:01:02+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a local municipal policy with little impact on enterprises.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 22.25,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 6.0,
+        "industry": 3.5,
+        "practice": 3.75,
+        "weighted_total": 22.25,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "df67dc72eeb4a57801be42a9",
+      "headline": "Opinion: Security basics and routine hygiene remain the most effective defenses",
+      "summary": "An opinion piece says security culture works best when essential routine controls are the easiest option for staff. It does not report a new threat or incident.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "Opinion piece with no new threat, vulnerability or regulation.",
+      "location_relevance": {
+        "US": 30,
+        "Europe": 30,
+        "MEA": 30,
+        "Other": 30
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 20,
+        "telecommunications": 20,
+        "private_banking": 20,
+        "investment_management": 20,
+        "government": 20,
+        "retail_banking": 20,
+        "global_it_services": 20,
+        "logistics": 20,
+        "industrial_manufacturing": 20,
+        "automotive": 20
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 20,
+        "devsecops": 5,
+        "siem_detection": 10,
+        "iam_pam": 15,
+        "email_phishing": 15,
+        "data_protection_dlp": 10,
+        "ot_ics": 5,
+        "grc_audit": 35,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable. The piece contains no detection content.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action needed. Optionally use it when communicating security-culture priorities.",
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+          "source": "Dark Reading",
+          "published": "2026-12-24T14:30:00+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "Opinion piece with no new threat, vulnerability or regulation.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 20.75,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 4.5,
+        "industry": 2.0,
+        "practice": 5.25,
+        "weighted_total": 20.75,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "57a0989869bbdcd4055868a4",
+      "headline": "Palo Alto Networks to acquire AI pentesting firm Terra Security in reported $500M deal",
+      "summary": "Palo Alto Networks plans to buy Terra Security, according to reports. The deal would bring Terra's AI-powered penetration testing and red teaming tools into the Cortex platform. The reported price is about $500 million.",
+      "category": "vendor_product",
+      "importance": "low",
+      "importance_rationale": "M&A news with no direct operational risk.",
+      "location_relevance": {
+        "US": 30,
+        "Europe": 25,
+        "MEA": 25,
+        "Other": 25
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 10,
+        "telecommunications": 10,
+        "private_banking": 10,
+        "investment_management": 10,
+        "government": 10,
+        "retail_banking": 10,
+        "global_it_services": 20,
+        "logistics": 10,
+        "industrial_manufacturing": 10,
+        "automotive": 10
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 35,
+        "devsecops": 10,
+        "siem_detection": 15,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 25,
+        "ai_governance": 20
+      },
+      "affected_technologies": [
+        "Palo Alto Networks Cortex"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable. This is acquisition news.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Cortex customers can track roadmap changes. No security action is needed.",
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+          "source": "SecurityWeek",
+          "published": "2026-12-24T08:59:53+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "M&A news with no direct operational risk.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 20.75,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 4.5,
+        "industry": 2.0,
+        "practice": 5.25,
+        "weighted_total": 20.75,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "4c0d62e809b0c4f9d5cdc85f",
+      "headline": "Reviewers question quality of Anthropic's 222 AI-assisted cryptography research notes",
+      "summary": "Anthropic has published a GitHub repository containing 222 cryptography research notes. Early reviewers found that some of the mathematical work holds up, but many constructions are impractical or rest on flawed assumptions. They also found constant-time claims that do not hold. The episode shows the gap between formal proof badges and real engineering assurance.",
+      "category": "research",
+      "importance": "low",
+      "importance_rationale": "Research commentary with no direct operational threat.",
+      "location_relevance": {
+        "US": 20,
+        "Europe": 20,
+        "MEA": 15,
+        "Other": 15
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 10,
+        "private_banking": 10,
+        "investment_management": 10,
+        "government": 10,
+        "retail_banking": 10,
+        "global_it_services": 15,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 5,
+        "devsecops": 20,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 10,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 0,
+        "ai_governance": 45
+      },
+      "affected_technologies": [
+        "ML-KEM",
+        "Lean"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Do not adopt AI-generated cryptographic constructions or proofs without independent expert review.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+          "source": "Schneier on Security",
+          "published": "2026-12-24T12:07:46+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "Research commentary with no direct operational threat.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 20.25,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 3.0,
+        "industry": 1.5,
+        "practice": 6.75,
+        "weighted_total": 20.25,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "7e4cdd39d8548fee0a94ecc4",
+      "headline": "SpaceX confirms it imposed Starlink speed limit that cut off Ukrainian drones",
+      "summary": "SpaceX said it was responsible for the October restrictions that cut Starlink connections to fast-moving Ukrainian military drones. Earlier, Elon Musk had suggested such decisions rested with the U.S. government.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "This is a geopolitical and policy matter about satellite service. It is not a cyber threat to enterprises.",
+      "location_relevance": {
+        "US": 20,
+        "Europe": 25,
+        "MEA": 5,
+        "Other": 5
+      },
+      "countries_mentioned": [
+        "UA"
+      ],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 30,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 35,
+        "retail_banking": 0,
+        "global_it_services": 5,
+        "logistics": 5,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 5,
+        "grc_audit": 15,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Starlink"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "telecommunications",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No direct action is needed. Organisations that depend on satellite connectivity could review the risk that a provider restricts service.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+          "source": "The Record",
+          "published": "2026-12-24T09:30:00+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a geopolitical and policy matter about satellite service. It is not a cyber threat to enterprises.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 18.5,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 3.75,
+        "industry": 3.5,
+        "practice": 2.25,
+        "weighted_total": 18.5,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "6f70b0afb230e36222cadac5",
+      "headline": "Researcher warns murder plot linked to The Com is not an isolated case",
+      "summary": "Unit 221B researcher Allison Nixon warns that a murder plot linked to The Com reflects a wider pattern of violence. She says many researchers have stopped working on cases involving the group.",
+      "category": "research",
+      "importance": "low",
+      "importance_rationale": "This is commentary on threats to researchers and gives no new TTPs.",
+      "location_relevance": {
+        "US": 30,
+        "Europe": 20,
+        "MEA": 5,
+        "Other": 10
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 20,
+        "private_banking": 10,
+        "investment_management": 10,
+        "government": 15,
+        "retail_banking": 10,
+        "global_it_services": 15,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 10,
+        "iam_pam": 15,
+        "email_phishing": 10,
+        "data_protection_dlp": 5,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [
+        "The Com"
+      ],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "sector_campaign",
+        "sector": "telecommunications",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Consider personal-safety protections for threat-intelligence staff.",
+      "confidence": 0.55,
+      "sources": [
+        {
+          "url": "https://www.infosecurity-magazine.com/news/comlinked-murder-plot-not-isolated/",
+          "source": "Infosecurity Magazine",
+          "published": "2026-12-24T11:15:00+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is commentary on threats to researchers and gives no new TTPs.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 17.75,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 4.5,
+        "industry": 2.0,
+        "practice": 2.25,
+        "weighted_total": 17.75,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "d391d7d98c32d6b01b2786d2",
+      "headline": "Dutch tenant groups open reporting point for problems with digital locks",
+      "summary": "Dutch tenant and student organisations have set up a reporting point where residents can log problems with digital door locks. The initiative is gathering complaints about smart access systems in rented housing.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "This is a local consumer initiative outside enterprise scope.",
+      "location_relevance": {
+        "US": 0,
+        "Europe": 30,
+        "MEA": 0,
+        "Other": 0
+      },
+      "countries_mentioned": [
+        "NL"
+      ],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 0,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 5,
+        "retail_banking": 0,
+        "global_it_services": 0,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 5,
+        "devsecops": 0,
+        "siem_detection": 0,
+        "iam_pam": 5,
+        "email_phishing": 0,
+        "data_protection_dlp": 10,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Digital locks"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "government",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "No action needed.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/967338/Woonbond+start+meldpunt+voor+problemen+met+digitale+sloten?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-24T09:15:09+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a local consumer initiative outside enterprise scope.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 15.5,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 4.5,
+        "industry": 0.5,
+        "practice": 1.5,
+        "weighted_total": 15.5,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "4cbfdd8eeca26412e90b622d",
+      "headline": "dbshare.town project publishes SQLite databases over AT Protocol, demoed with Datasette Lite",
+      "summary": "An advent video series shows dbshare.town, a project that publishes SQLite databases using the AT Protocol, which also underpins Bluesky. It works with Datasette Lite, and the operator does not need to host the shared files. The item has no security content.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "This is a product or tool demo with no security event.",
+      "location_relevance": {
+        "US": 5,
+        "Europe": 5,
+        "MEA": 5,
+        "Other": 5
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 0,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 0,
+        "retail_banking": 0,
+        "global_it_services": 5,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 5,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 10,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "SQLite",
+        "Datasette",
+        "AT Protocol"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action needed.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+          "source": "Simon Willison (prompt injection)",
+          "published": "2026-12-24T22:58:15+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a product or tool demo with no security event.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 11.75,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 0.75,
+        "industry": 0.5,
+        "practice": 1.5,
+        "weighted_total": 11.75,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    }
+  ],
+  "counts": {
+    "critical": 1,
+    "high": 16,
+    "medium": 9,
+    "low": 12
+  },
+  "unclassified": 0,
+  "duplicates_removed": 0,
+  "new_kev": [],
+  "watch_hits": 5,
+  "watch": {
+    "ai": [
+      {
+        "technology": "AI agent frameworks",
+        "headline": "Exposed servers show AI-agent-assisted campaigns targeting US government bodies and defense suppliers",
+        "cluster_id": "a646cab8280606c258527192"
+      }
+    ],
+    "microsoft": [
+      {
+        "technology": "Windows Server",
+        "headline": "Microsoft issues mitigations for unpatched Windows SMB flaw allowing unauthenticated file access",
+        "cluster_id": "149133e2d413c7a46f70c0a3"
+      },
+      {
+        "technology": "Windows Server",
+        "headline": "Microsoft warns of Windows SMB vulnerability, security update in development",
+        "cluster_id": "96311dfd9b772dcb09e244dd"
+      },
+      {
+        "technology": "Windows Server",
+        "headline": "Microsoft warns of unpatched SMB signing bypass in Windows 11 and Windows Server",
+        "cluster_id": "1d81e82624abee63893b676d"
+      },
+      {
+        "technology": "Microsoft 365",
+        "headline": "'Demon Cookies' phishing kit uses fake Adobe Sign pages to steal Microsoft 365 logins",
+        "cluster_id": "001bbb5193fc9d14b0230608"
+      }
+    ]
+  },
+  "regulations": {
+    "all": [
+      {
+        "key": "pci_dss",
+        "nature": "guidance",
+        "effective_or_deadline_date": null,
+        "name": "PCI DSS",
+        "headline": "Card-skimming operation hits more than 300 payment pages in eight countries, including public-service portals",
+        "sources": [
+          {
+            "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+            "source": "The Hacker News",
+            "published": "2026-12-24T14:09:37+00:00",
+            "date_inferred": false
+          }
+        ]
+      },
+      {
+        "key": "pci_dss",
+        "nature": "enforcement",
+        "effective_or_deadline_date": null,
+        "name": "PCI DSS",
+        "headline": "DigiCert website reportedly contained credit card-stealing malware",
+        "sources": [
+          {
+            "url": "https://www.security.nl/posting/967331/%27Website+certificaatautoriteit+DigiCert+bevatte+creditcardsteler%27?channel=rss",
+            "source": "Security.NL",
+            "published": "2026-12-24T08:42:38+00:00",
+            "date_inferred": false
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "key": "gdpr",
+        "nature": "enforcement",
+        "effective_or_deadline_date": null,
+        "name": "GDPR",
+        "headline": "Data leak at Dutch municipality Oldenzaal exposes citizen service numbers of thousands of residents",
+        "sources": [
+          {
+            "url": "https://www.security.nl/posting/967315/Datalek+Oldenzaal+raakt+burgerservicenummers+duizenden+inwoners?channel=rss",
+            "source": "Security.NL",
+            "published": "2026-12-24T07:34:22+00:00",
+            "date_inferred": false
+          }
+        ]
+      }
+    ]
+  },
+  "other_count": 11,
+  "source_health": {
+    "at": "2026-12-25T06:03:34.492662+00:00",
+    "enabled": 41,
+    "failures": 4,
+    "new": 41,
+    "updated": 0,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "ok": true,
+        "new": 7
+      },
+      {
+        "name": "BleepingComputer",
+        "ok": true,
+        "new": 5
+      },
+      {
+        "name": "Ars Technica Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Help Net Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "SecurityWeek",
+        "ok": true,
+        "new": 5
+      },
+      {
+        "name": "Dark Reading",
+        "ok": true,
+        "new": 4
+      },
+      {
+        "name": "Infosecurity Magazine",
+        "ok": true,
+        "new": 3
+      },
+      {
+        "name": "Cybersecurity Dive",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "KrebsOnSecurity",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "The Record",
+        "ok": true,
+        "new": 2
+      },
+      {
+        "name": "CyberScoop",
+        "ok": true,
+        "new": 3
+      },
+      {
+        "name": "Schneier on Security",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "Microsoft Security Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Unit 42",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Cisco Talos",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CISA OT Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 237,
+        "failed": 0
+      },
+      {
+        "name": "Claroty Team82",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "OWASP GenAI Security Project",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Simon Willison (prompt injection)",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "Socket.dev Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "SANS ISC",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "CISA IT Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 55,
+        "failed": 0
+      },
+      {
+        "name": "CISA Vulnerability Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 6,
+        "failed": 0
+      },
+      {
+        "name": "MSRC Update Guide",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CERT-EU Security Advisories",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CERT-EU Threat Intelligence",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Security.NL",
+        "ok": true,
+        "new": 10
+      },
+      {
+        "name": "Contagio",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GitHub Security Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Google Project Zero",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GreyNoise Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GreyNoise Labs",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Metasploit Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Qualys Vulnerabilities and Threat Research",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "ReversingLabs Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Qualys ThreatPROTECT",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Seebug Vulnerabilities",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "Censys Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Shodan Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Amazon Linux Security Center",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "Anthropic Research",
+        "ok": false,
+        "new": 0,
+        "entries": 24,
+        "invalid": 2,
+        "future": 0,
+        "ignored": 0,
+        "error": "Invalid publisher index entries; valid entries retained"
+      }
+    ]
+  },
+  "enrichment_warnings": [
+    "epss: ValueError"
+  ],
+  "kev_provenance": {
+    "released": "2026-12-23T17:48:01.474500+00:00",
+    "version": "2026.12.23",
+    "count": 1867,
+    "source": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "checked": "2026-12-25T06:03:34.492662+00:00"
+  },
+  "coverage_notes": [
+    "CISA coverage includes KEV and structured IT, OT and vulnerability advisories. GovDelivery email announcements are not collected; broader CISA announcements may be absent.",
+    "Threat-intelligence additions use public publisher feeds and EPSS. Vendor research feeds do not provide full commercial database coverage. Contagio and GreyNoise Labs had no entries inside retention, and Seebug RSS was empty at verification on 2026-10-18."
+  ],
+  "cases": {
+    "continuous-vulnerability-management": [
+      "d99f24c7d7d13030b48c9139",
+      "149133e2d413c7a46f70c0a3",
+      "96311dfd9b772dcb09e244dd",
+      "ce0a01345b9eb5a20a05eb29",
+      "1d81e82624abee63893b676d",
+      "af18d1c017e4f059956ca365",
+      "1b7ae7f779631e123a84f23d"
+    ],
+    "vendor-release-automation": [
+      "6bdec2ca564572cbff779867"
+    ]
+  }
+}
