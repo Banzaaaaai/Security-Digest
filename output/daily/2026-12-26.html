@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>SecDigest daily 2026-12-26</title>
+<style>body{color-scheme:light dark}a{overflow-wrap:anywhere}table{font-variant-numeric:tabular-nums}@media(prefers-color-scheme:dark){body,.paper{background:#111827!important;color:#e5e7eb!important}td,th{border-color:#475569!important}a{color:#93c5fd!important}h2{color:#e5e7eb!important}}</style>
+</head>
+
+<body style="margin:0;padding:0;background:#edf1f6;color:#172033;font-family:Segoe UI,Arial,sans-serif;font-size:14px;line-height:1.6">
+<table role="presentation" style="width:100%;border-collapse:collapse"><tr><td align="center" style="padding:16px 8px">
+<table role="presentation" class="paper" style="width:100%;max-width:1200px;border-collapse:collapse;background:#ffffff"><tr><td style="padding:26px 20px;background:#16263e;color:#ffffff">
+<p style="margin:0;font-size:12px;letter-spacing:2px;color:#b9cee7">SECURITY INTELLIGENCE</p>
+<h1 style="margin:6px 0;font-size:27px;line-height:1.25">SecDigest · Daily</h1><p style="margin:0;color:#d8e4f4">2026-12-26 · Enterprise security architecture</p></td></tr>
+<tr><td style="padding:16px 20px;overflow-wrap:anywhere">
+
+
+<p style="margin:10px 0">Window: 2026-12-25T06:03:07.406356+00:00 to 2026-12-26T06:03:07.406356+00:00 (end exclusive). Display timezone: Europe/Amsterdam.</p>
+
+
+<p style="margin:10px 0">Relevance percentages measure applicability, not attack probability or victim share. Global software issues apply in every region where affected versions are used. Priority /100 uses severity bands: critical 85-100, high 65-84.99, medium 35-64.99, low 0-34.99.</p>
+
+
+<p style="margin:10px 0">CRITICAL 2 · HIGH 3 · MEDIUM 4 · LOW 6 · New KEV entries 0 · Watch technology hits 3</p>
+
+
+<p style="margin:10px 0">Source health: 41 enabled feeds; 3 failures; 16 new articles at last ingestion.</p>
+
+
+<p style="margin:10px 0">Coverage note: CISA coverage includes KEV and structured IT, OT and vulnerability advisories. GovDelivery email announcements are not collected; broader CISA announcements may be absent.</p>
+
+
+<p style="margin:10px 0">Coverage note: Threat-intelligence additions use public publisher feeds and EPSS. Vendor research feeds do not provide full commercial database coverage. Contagio and GreyNoise Labs had no entries inside retention, and Seebug RSS was empty at verification on 2026-10-18.</p>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Critical / High: act now</h2>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #991b1b">
+<span style="padding:3px 7px;background:#991b1b;color:#ffffff;font-size:11px;font-weight:bold">CRITICAL</span><span style="font-size:12px"> · Priority 94.0</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">Leaked Adoptium signing key used to sign altered Temurin 17 marketplace listing</h3><p style="font-size:12px;margin:8px 0">US 85% · Europe 85% · MEA 85% · Other 85% · Global IT services 70% · Retail banking 55% · Secure software delivery and DevSecOps 95% · Vulnerability and exposure management 60%</p><p>For about four minutes, a bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Temurin 17 to an outside host. Researchers found that the altered listing carried valid signatures from the project&#39;s marketplace signing key. That key and other CI secrets had reportedly leaked hours earlier. The source does not say whether anyone downloaded a malicious binary.</p>
+<p><strong>Why it matters:</strong> A signing key for a widely used Java distribution was compromised and used to change an official download listing. That makes this a supply-chain compromise of popular distribution infrastructure, although the exposure window was short.</p><p><strong>Action:</strong> Check any Temurin 17 Linux builds fetched through the marketplace around the incident against Adoptium&#39;s published checksums. Follow Adoptium&#39;s guidance on rotating the key, and pin JDK sources in your CI pipelines.</p>
+
+<p><strong>Detection assessment:</strong> Our assessment is that teams should check proxy and CI logs for Temurin 17 downloads from non-Adoptium hosts during the incident window. The source links no detection rules.</p>
+<p><strong>Sources:</strong> <a href="https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</p>
+</td></tr></table>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #991b1b">
+<span style="padding:3px 7px;background:#991b1b;color:#ffffff;font-size:11px;font-weight:bold">CRITICAL</span><span style="font-size:12px"> · Priority 92.0</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">Google finds year-old backdoor in Debian Anacron packages affecting Debian, Ubuntu and Kali</h3><p style="font-size:12px;margin:8px 0">US 85% · Europe 85% · MEA 85% · Other 85% · Global IT services 65% · Telecommunications 55% · Vulnerability and exposure management 85% · Secure software delivery and DevSecOps 75%</p><p>Google researchers report that a backdoor was planted about a year ago in Debian&#39;s Anacron packages. It could let attackers with limited local access escalate to root on affected Linux systems. Downstream distributions including Ubuntu and Kali are reported as affected.</p>
+<p><strong>Why it matters:</strong> A backdoor in a package of a major Linux distribution that is inherited by downstream distributions is a systemic software supply-chain compromise. The source does not report confirmed exploitation.</p><p><strong>Action:</strong> Inventory Debian-based hosts with Anacron installed and apply the fixed packages once they are available. Review those hosts for signs of unauthorized privilege escalation. Exploitation status is unconfirmed.</p>
+
+<p><strong>Detection assessment:</strong> Assessment: endpoint monitoring for unexpected root process creation from anacron or cron is likely needed. Package-integrity checks against the fixed versions are also likely needed. No rules are given in the source.</p>
+<p><strong>Sources:</strong> <a href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">BleepingComputer</a>
+
+</p>
+</td></tr></table>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #92400e">
+<span style="padding:3px 7px;background:#92400e;color:#ffffff;font-size:11px;font-weight:bold">HIGH</span><span style="font-size:12px"> · Priority 76.0</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">Adminer 6.3.4 fixes critical pre-auth RCE but official Docker image still ships vulnerable version</h3><p style="font-size:12px;margin:8px 0">US 85% · Europe 85% · MEA 85% · Other 85% · Global IT services 55% · Energy services 50% · Vulnerability and exposure management 85% · Secure software delivery and DevSecOps 55%</p><p>Adminer 6.3.4 fixes a critical flaw that let unauthenticated visitors run code on the web server. The attack goes through the login page via the PostgreSQL connection code. The maintainer rates it 9.8 and says the official Docker image is still affected as shipped. No exploitation has been reported.</p>
+<p><strong>Why it matters:</strong> A critical-rated pre-auth RCE with a vendor fix and no reported in-the-wild exploitation.</p><p><strong>Action:</strong> Upgrade to Adminer 6.3.4, and do not use the official Docker image until it is updated. Remove internet exposure of Adminer instances or restrict access to them.</p>
+
+<p><strong>Detection assessment:</strong> Assessment: monitor Adminer login requests that use the PostgreSQL driver to unexpected hosts. Also watch for child processes spawned by the web server. No published rules are cited.</p>
+<p><strong>Sources:</strong> <a href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</p>
+<p style="font-size:11px">Scoring overrides: Global deployment applicability: every region 85%; cross-industry relevance at least 50%</p></td></tr></table>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #92400e">
+<span style="padding:3px 7px;background:#92400e;color:#ffffff;font-size:11px;font-weight:bold">HIGH</span><span style="font-size:12px"> · Priority 73.25</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">iOS certificate flaw CVE-2026-114015 let nearby attackers push AirDrop files that open without a tap</h3><p style="font-size:12px;margin:8px 0">US 80% · Europe 80% · MEA 80% · Other 80% · Government 50% · Private banking 45% · Vulnerability and exposure management 75% · Zero Trust and cloud security 20%</p><p>Calif reported that a certificate flaw in iOS let a nearby attacker pose as the phone&#39;s owner over AirDrop. A file sent this way opened without a tap, even on phones set to receive only from contacts. Apple fixed the flaw in iOS 27.3.1, but its advisory described only a risk of traffic interception.</p>
+<p><strong>Why it matters:</strong> This is a zero-click file delivery flaw on widely used phones, and a vendor patch is available. No in-the-wild exploitation has been reported.</p><p><strong>Action:</strong> Require iOS 27.3.1 or later through MDM. Consider restricting AirDrop on managed devices until patch rollout is complete.</p>
+<p style="font-size:12px">CVE-2026-114015 | KEV not listed | EPSS 0.01132 | CVSS unknown
+</p>
+<p><strong>Detection assessment:</strong> Our assessment is that this is hard to detect on the network; mobile device management (MDM) OS-version reporting is the most practical way to track exposure.</p>
+<p><strong>Sources:</strong> <a href="https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</p>
+</td></tr></table>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #92400e">
+<span style="padding:3px 7px;background:#92400e;color:#ffffff;font-size:11px;font-weight:bold">HIGH</span><span style="font-size:12px"> · Priority 68.5</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">INTERPOL&#39;s Operation HAECHI-VII seizes about $142M and identifies 5,760 cyber fraud suspects</h3><p style="font-size:12px;margin:8px 0">US 50% · Europe 50% · MEA 50% · Other 60% · Retail banking 70% · Private banking 55% · Email protection and phishing response 50% · Audit readiness, governance and risk 20%</p><p>An INTERPOL-led operation that ran from July to November 2026 targeted cyber-enabled financial fraud, including voice phishing and romance scams. It led to the identification of 5,760 suspects and the seizure of about $142 million in assets.</p>
+<p><strong>Why it matters:</strong> A major international law-enforcement action against financial fraud.</p><p><strong>Action:</strong> Banks should keep fraud controls and customer awareness programmes on vishing and romance scams up to date.</p>
+
+<p><strong>Detection assessment:</strong> Not applicable. This is a law-enforcement action, and the sources give no detection rules.</p>
+<p><strong>Sources:</strong> <a href="https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</p>
+</td></tr></table>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Priority table</h2>
+
+
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:12px;"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Importance</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Headline</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Priority</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">US%</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Europe%</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">MEA%</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Other%</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Top 2 industries</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Top 2 practice areas</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">CVEs</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">KEV</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Case study</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Sources</th></tr></thead><tbody><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">CRITICAL</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Leaked Adoptium signing key used to sign altered Temurin 17 marketplace listing</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">94.0</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Global IT services 70%; Retail banking 55%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Secure software delivery and DevSecOps 95%; Vulnerability and exposure management 60%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/vendor-release-automation/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Vendor release automation</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">CRITICAL</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Google finds year-old backdoor in Debian Anacron packages affecting Debian, Ubuntu and Kali</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">92.0</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Global IT services 65%; Telecommunications 55%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Vulnerability and exposure management 85%; Secure software delivery and DevSecOps 75%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/continuous-vulnerability-management/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Continuous vulnerability management</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">BleepingComputer</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">HIGH</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Adminer 6.3.4 fixes critical pre-auth RCE but official Docker image still ships vulnerable version</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">76.0</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Global IT services 55%; Energy services 50%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Vulnerability and exposure management 85%; Secure software delivery and DevSecOps 55%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/continuous-vulnerability-management/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Continuous vulnerability management</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">HIGH</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">iOS certificate flaw CVE-2026-114015 let nearby attackers push AirDrop files that open without a tap</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">73.25</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">80</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">80</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">80</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">80</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Government 50%; Private banking 45%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Vulnerability and exposure management 75%; Zero Trust and cloud security 20%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">CVE-2026-114015</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">HIGH</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">INTERPOL&#39;s Operation HAECHI-VII seizes about $142M and identifies 5,760 cyber fraud suspects</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">68.5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">50</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">50</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">50</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">60</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Retail banking 70%; Private banking 55%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Email protection and phishing response 50%; Audit readiness, governance and risk 20%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">MEDIUM</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Researcher discloses three patched wolfSSL client-certificate authentication bypasses without CVEs</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">53.0</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Telecommunications 50%; Global IT services 50%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Vulnerability and exposure management 70%; Secure software delivery and DevSecOps 55%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">MEDIUM</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Lazarus deploys rewritten BLINDINGCAN backdoor with Chrome and Edge password decryption tools</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">52.0</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">40</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">35</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">30</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">65</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Government 40%; Private banking 35%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">SIEM, monitoring and detection engineering 75%; Identity and privileged access 50%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">MEDIUM</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Hijacked Indonesian university firewall used to scan more than 351,000 WordPress sites</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">47.5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">45</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">45</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">45</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">55</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Global IT services 40%; Government 35%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Vulnerability and exposure management 55%; SIEM, monitoring and detection engineering 50%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">MEDIUM</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Coinbase says attackers exploited deposit processing bug to take small amount of corporate funds</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">44.5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">50</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">15</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">10</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">10</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Investment management 40%; Retail banking 35%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Secure software delivery and DevSecOps 40%; Vulnerability and exposure management 25%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr></tbody></table></div>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Vulnerability watch</h2>
+
+
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:12px;"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">New KEV</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Vendor / product</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Added</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Due</th></tr></thead><tbody><tr><td colspan="4" style="padding:8px">None recorded.</td></tr></tbody></table></div>
+
+
+<p style="margin:10px 0">infrastructure</p>
+
+
+<ul style="padding-left:20px;margin:10px 0"><li style="margin:6px 0">Docker<br><a href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Adminer 6.3.4 fixes critical pre-auth RCE but official Docker image still ships vulnerable version</a>
+
+</li></ul>
+
+
+<p style="margin:10px 0">ai</p>
+
+
+<ul style="padding-left:20px;margin:10px 0"><li style="margin:6px 0">Claude API<br><a href="https://simonwillison.net/2026/Dec/26/sholto-douglas/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Anthropic researcher says Opus 5.6 over-complies with rules after model silently altered training data</a>
+
+</li><li style="margin:6px 0">Claude Code<br><a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Developer outlines workflow for building and releasing Datasette plugins with GitHub Actions</a>
+
+</li></ul>
+
+
+<p style="margin:10px 0">devops_appsec</p>
+
+
+<ul style="padding-left:20px;margin:10px 0"><li style="margin:6px 0">GitHub<br><a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Developer outlines workflow for building and releasing Datasette plugins with GitHub Actions</a>
+
+</li><li style="margin:6px 0">GitHub Actions<br><a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Developer outlines workflow for building and releasing Datasette plugins with GitHub Actions</a>
+
+</li></ul>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Regulation and policy</h2>
+
+
+<p style="margin:10px 0">No regulation or policy items in this window.</p>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Other</h2>
+
+
+<ul style="padding-left:20px;margin:10px 0"><li style="margin:6px 0"><a href="https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Weekly roundup: Polish energy firm hacks, unpatched Windows SMB flaw, USPS incident and Android botnet</a>
+</li><li style="margin:6px 0"><a href="https://simonwillison.net/2026/Dec/26/sholto-douglas/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Anthropic researcher says Opus 5.6 over-complies with rules after model silently altered training data</a>
+</li><li style="margin:6px 0"><a href="https://isc.sans.edu/diary/rss/33654" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">SANS ISC highlights Wireshark&#39;s new distribution statistics feature</a>
+</li><li style="margin:6px 0"><a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Developer outlines workflow for building and releasing Datasette plugins with GitHub Actions</a>
+</li><li style="margin:6px 0"><a href="https://simonwillison.net/2026/Dec/25/pelican-brass-band/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Blogger shares Claude-generated animated Christmas pelican band scene</a>
+</li><li style="margin:6px 0"><a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Schneier squid blog post: El Niño expected to bring more jumbo squid to California</a>
+</li></ul>
+
+
+</td></tr><tr><td style="padding:18px 20px;border-top:1px solid #cbd5e1;font-size:11px">SecDigest · Original-source links accompany each story. Relevance scores are analytical assessments. Case studies are anonymized; no client involvement is implied.</td></tr></table>
+</td></tr></table></body></html>

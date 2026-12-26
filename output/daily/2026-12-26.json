@@ -1,0 +1,1839 @@
+{
+  "kind": "daily",
+  "period": "2026-12-26",
+  "start": "2026-12-25T06:03:07.406356+00:00",
+  "end": "2026-12-26T06:03:07.406356+00:00",
+  "timezone": "Europe/Amsterdam",
+  "synthetic": false,
+  "items": [
+    {
+      "cluster_id": "7817774d5d0affaa92c82d37",
+      "headline": "Leaked Adoptium signing key used to sign altered Temurin 17 marketplace listing",
+      "summary": "For about four minutes, a bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Temurin 17 to an outside host. Researchers found that the altered listing carried valid signatures from the project's marketplace signing key. That key and other CI secrets had reportedly leaked hours earlier. The source does not say whether anyone downloaded a malicious binary.",
+      "category": "supply_chain",
+      "importance": "critical",
+      "importance_rationale": "A signing key for a widely used Java distribution was compromised and used to change an official download listing. That makes this a supply-chain compromise of popular distribution infrastructure, although the exposure window was short.",
+      "location_relevance": {
+        "US": 85,
+        "Europe": 85,
+        "MEA": 85,
+        "Other": 85
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 50,
+        "telecommunications": 50,
+        "private_banking": 50,
+        "investment_management": 50,
+        "government": 50,
+        "retail_banking": 55,
+        "global_it_services": 70,
+        "logistics": 50,
+        "industrial_manufacturing": 50,
+        "automotive": 50
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 20,
+        "vuln_exposure_mgmt": 60,
+        "devsecops": 95,
+        "siem_detection": 45,
+        "iam_pam": 40,
+        "email_phishing": 0,
+        "data_protection_dlp": 10,
+        "ot_ics": 5,
+        "grc_audit": 30,
+        "security_automation": 35,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Eclipse Temurin 17",
+        "Eclipse Adoptium marketplace",
+        "Java"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Our assessment is that teams should check proxy and CI logs for Temurin 17 downloads from non-Adoptium hosts during the incident window. The source links no detection rules.",
+      "related_case_studies": [
+        "vendor-release-automation"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Check any Temurin 17 Linux builds fetched through the marketplace around the incident against Adoptium's published checksums. Follow Adoptium's guidance on rotating the key, and pin JDK sources in your CI pipelines.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+          "source": "The Hacker News",
+          "published": "2026-12-25T06:09:38+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "critical",
+      "model_importance_rationale": "A signing key for a widely used Java distribution was compromised and used to change an official download listing. That makes this a supply-chain compromise of popular distribution infrastructure, although the exposure window was short.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 94.0,
+      "priority_breakdown": {
+        "importance": 60.0,
+        "location": 12.75,
+        "industry": 7.0,
+        "practice": 14.25,
+        "weighted_total": 94.0,
+        "severity_band": [
+          85,
+          100
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "e20a35b45bf7aaf4769a86a0",
+      "headline": "Google finds year-old backdoor in Debian Anacron packages affecting Debian, Ubuntu and Kali",
+      "summary": "Google researchers report that a backdoor was planted about a year ago in Debian's Anacron packages. It could let attackers with limited local access escalate to root on affected Linux systems. Downstream distributions including Ubuntu and Kali are reported as affected.",
+      "category": "supply_chain",
+      "importance": "critical",
+      "importance_rationale": "A backdoor in a package of a major Linux distribution that is inherited by downstream distributions is a systemic software supply-chain compromise. The source does not report confirmed exploitation.",
+      "location_relevance": {
+        "US": 85,
+        "Europe": 85,
+        "MEA": 85,
+        "Other": 85
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 50,
+        "telecommunications": 55,
+        "private_banking": 50,
+        "investment_management": 50,
+        "government": 55,
+        "retail_banking": 50,
+        "global_it_services": 65,
+        "logistics": 50,
+        "industrial_manufacturing": 50,
+        "automotive": 50
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 40,
+        "vuln_exposure_mgmt": 85,
+        "devsecops": 75,
+        "siem_detection": 65,
+        "iam_pam": 40,
+        "email_phishing": 0,
+        "data_protection_dlp": 15,
+        "ot_ics": 15,
+        "grc_audit": 25,
+        "security_automation": 30,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Anacron",
+        "Debian",
+        "Ubuntu",
+        "Kali Linux"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: endpoint monitoring for unexpected root process creation from anacron or cron is likely needed. Package-integrity checks against the fixed versions are also likely needed. No rules are given in the source.",
+      "related_case_studies": [
+        "continuous-vulnerability-management"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Inventory Debian-based hosts with Anacron installed and apply the fixed packages once they are available. Review those hosts for signs of unauthorized privilege escalation. Exploitation status is unconfirmed.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+          "source": "BleepingComputer",
+          "published": "2026-12-25T15:21:32+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "critical",
+      "model_importance_rationale": "A backdoor in a package of a major Linux distribution that is inherited by downstream distributions is a systemic software supply-chain compromise. The source does not report confirmed exploitation.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 92.0,
+      "priority_breakdown": {
+        "importance": 60.0,
+        "location": 12.75,
+        "industry": 6.5,
+        "practice": 12.75,
+        "weighted_total": 92.0,
+        "severity_band": [
+          85,
+          100
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "6db379bbc81eb79d467da42a",
+      "headline": "Adminer 6.3.4 fixes critical pre-auth RCE but official Docker image still ships vulnerable version",
+      "summary": "Adminer 6.3.4 fixes a critical flaw that let unauthenticated visitors run code on the web server. The attack goes through the login page via the PostgreSQL connection code. The maintainer rates it 9.8 and says the official Docker image is still affected as shipped. No exploitation has been reported.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "A critical-rated pre-auth RCE with a vendor fix and no reported in-the-wild exploitation.",
+      "location_relevance": {
+        "US": 85,
+        "Europe": 85,
+        "MEA": 85,
+        "Other": 85
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 50,
+        "telecommunications": 50,
+        "private_banking": 50,
+        "investment_management": 50,
+        "government": 50,
+        "retail_banking": 50,
+        "global_it_services": 55,
+        "logistics": 50,
+        "industrial_manufacturing": 50,
+        "automotive": 50
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 40,
+        "vuln_exposure_mgmt": 85,
+        "devsecops": 55,
+        "siem_detection": 40,
+        "iam_pam": 10,
+        "email_phishing": 0,
+        "data_protection_dlp": 30,
+        "ot_ics": 0,
+        "grc_audit": 10,
+        "security_automation": 15,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Adminer",
+        "Docker",
+        "PostgreSQL"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: monitor Adminer login requests that use the PostgreSQL driver to unexpected hosts. Also watch for child processes spawned by the web server. No published rules are cited.",
+      "related_case_studies": [
+        "continuous-vulnerability-management"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Upgrade to Adminer 6.3.4, and do not use the official Docker image until it is updated. Remove internet exposure of Adminer instances or restrict access to them.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+          "source": "The Hacker News",
+          "published": "2026-12-25T15:53:47+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [
+        "Global deployment applicability: every region 85%; cross-industry relevance at least 50%"
+      ],
+      "model_importance": "high",
+      "model_importance_rationale": "A critical-rated pre-auth RCE with a vendor fix and no reported in-the-wild exploitation.",
+      "watch_tech": [
+        {
+          "name": "Docker",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "infrastructure"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [
+          "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+        ],
+        "critical_flaw": [
+          "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+        ],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Globally deployed watch technology",
+      "independent_sources_24h": 1,
+      "priority": 76.0,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 12.75,
+        "industry": 5.5,
+        "practice": 12.75,
+        "weighted_total": 76.0,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "959925edd58a103761fdf212",
+      "headline": "iOS certificate flaw CVE-2026-114015 let nearby attackers push AirDrop files that open without a tap",
+      "summary": "Calif reported that a certificate flaw in iOS let a nearby attacker pose as the phone's owner over AirDrop. A file sent this way opened without a tap, even on phones set to receive only from contacts. Apple fixed the flaw in iOS 27.3.1, but its advisory described only a risk of traffic interception.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "This is a zero-click file delivery flaw on widely used phones, and a vendor patch is available. No in-the-wild exploitation has been reported.",
+      "location_relevance": {
+        "US": 80,
+        "Europe": 80,
+        "MEA": 80,
+        "Other": 80
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 40,
+        "private_banking": 45,
+        "investment_management": 40,
+        "government": 50,
+        "retail_banking": 40,
+        "global_it_services": 40,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 20,
+        "vuln_exposure_mgmt": 75,
+        "devsecops": 5,
+        "siem_detection": 15,
+        "iam_pam": 10,
+        "email_phishing": 5,
+        "data_protection_dlp": 20,
+        "ot_ics": 0,
+        "grc_audit": 10,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Apple iOS",
+        "AirDrop"
+      ],
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Our assessment is that this is hard to detect on the network; mobile device management (MDM) OS-version reporting is the most practical way to track exposure.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "government",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Require iOS 27.3.1 or later through MDM. Consider restricting AirDrop on managed devices until patch rollout is complete.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+          "source": "The Hacker News",
+          "published": "2026-12-25T06:53:34+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "This is a zero-click file delivery flaw on widely used phones, and a vendor patch is available. No in-the-wild exploitation has been reported.",
+      "watch_tech": [],
+      "cve_details": {
+        "CVE-2026-114015": {
+          "kev": null,
+          "epss": 0.01132,
+          "cvss": null
+        }
+      },
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 73.25,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 12.0,
+        "industry": 5.0,
+        "practice": 11.25,
+        "weighted_total": 73.25,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "b1b86a7fbec937cba901c495",
+      "headline": "INTERPOL's Operation HAECHI-VII seizes about $142M and identifies 5,760 cyber fraud suspects",
+      "summary": "An INTERPOL-led operation that ran from July to November 2026 targeted cyber-enabled financial fraud, including voice phishing and romance scams. It led to the identification of 5,760 suspects and the seizure of about $142 million in assets.",
+      "category": "law_enforcement",
+      "importance": "high",
+      "importance_rationale": "A major international law-enforcement action against financial fraud.",
+      "location_relevance": {
+        "US": 50,
+        "Europe": 50,
+        "MEA": 50,
+        "Other": 60
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 30,
+        "private_banking": 55,
+        "investment_management": 40,
+        "government": 30,
+        "retail_banking": 70,
+        "global_it_services": 10,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 15,
+        "iam_pam": 15,
+        "email_phishing": 50,
+        "data_protection_dlp": 5,
+        "ot_ics": 0,
+        "grc_audit": 20,
+        "security_automation": 5,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable. This is a law-enforcement action, and the sources give no detection rules.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "sector_campaign",
+        "sector": "retail_banking",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Banks should keep fraud controls and customer awareness programmes on vishing and romance scams up to date.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+          "source": "The Hacker News",
+          "published": "2026-12-25T22:10:54+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "A major international law-enforcement action against financial fraud.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 68.5,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 9.0,
+        "industry": 7.0,
+        "practice": 7.5,
+        "weighted_total": 68.5,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "b53c2986a4bf29d6e1f30831",
+      "headline": "Researcher discloses three patched wolfSSL client-certificate authentication bypasses without CVEs",
+      "summary": "Researcher Abhinav Agarwal found three ways to bypass client certificate authentication in wolfSSL. In one, a failed handshake on nginx changed which certificate authorities the server trusted, so the client's next request was accepted. All three are patched, but no CVEs were assigned, which makes tracking harder.",
+      "category": "vulnerability",
+      "importance": "medium",
+      "importance_rationale": "These are notable authentication bypasses in a TLS library used in servers and embedded devices. They are patched and no exploitation has been reported.",
+      "location_relevance": {
+        "US": 70,
+        "Europe": 70,
+        "MEA": 70,
+        "Other": 70
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 45,
+        "telecommunications": 50,
+        "private_banking": 40,
+        "investment_management": 40,
+        "government": 40,
+        "retail_banking": 40,
+        "global_it_services": 50,
+        "logistics": 40,
+        "industrial_manufacturing": 50,
+        "automotive": 50
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 50,
+        "vuln_exposure_mgmt": 70,
+        "devsecops": 55,
+        "siem_detection": 10,
+        "iam_pam": 45,
+        "email_phishing": 0,
+        "data_protection_dlp": 10,
+        "ot_ics": 35,
+        "grc_audit": 10,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "wolfSSL",
+        "nginx"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Our assessment is that, without CVEs, scanners will likely miss these issues; a software bill of materials (SBOM) is needed to find embedded wolfSSL.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Use your SBOM to find wolfSSL in software and embedded devices. Update to the patched releases, and ask device vendors about their firmware updates.",
+      "confidence": 0.65,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+          "source": "The Hacker News",
+          "published": "2026-12-25T09:15:38+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "These are notable authentication bypasses in a TLS library used in servers and embedded devices. They are patched and no exploitation has been reported.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 53.0,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 10.5,
+        "industry": 5.0,
+        "practice": 10.5,
+        "weighted_total": 53.0,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "1a034c3c76a420e8c96fd4e4",
+      "headline": "Lazarus deploys rewritten BLINDINGCAN backdoor with Chrome and Edge password decryption tools",
+      "summary": "Researchers identified a new generation of the BLINDINGCAN backdoor, attributed to the North Korea-linked Lazarus Group, used against a machine in Japan in November 2026. The code has been rewritten from scratch with X25519, ChaCha20 and LZMA but keeps the earlier command set and response formats. It comes with tools that decrypt passwords saved in Chrome and Edge.",
+      "category": "apt_nation_state",
+      "importance": "medium",
+      "importance_rationale": "This is threat research describing new tooling and tactics. Only a single victim in Japan has been observed.",
+      "location_relevance": {
+        "US": 40,
+        "Europe": 35,
+        "MEA": 30,
+        "Other": 65
+      },
+      "countries_mentioned": [
+        "JP"
+      ],
+      "industry_relevance": {
+        "energy_services": 25,
+        "telecommunications": 25,
+        "private_banking": 35,
+        "investment_management": 35,
+        "government": 40,
+        "retail_banking": 35,
+        "global_it_services": 35,
+        "logistics": 20,
+        "industrial_manufacturing": 30,
+        "automotive": 20
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 10,
+        "devsecops": 5,
+        "siem_detection": 75,
+        "iam_pam": 50,
+        "email_phishing": 20,
+        "data_protection_dlp": 30,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 15,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Google Chrome",
+        "Microsoft Edge",
+        "Windows"
+      ],
+      "cves": [],
+      "threat_actors": [
+        "Lazarus Group"
+      ],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Our assessment is that detections should watch for processes other than the browser accessing browser credential stores, since byte signatures for the old version may miss the rewritten code.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "government",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Hunt for unusual access to browser credential stores, and discourage employees from saving passwords in browsers on corporate endpoints.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+          "source": "The Hacker News",
+          "published": "2026-12-25T10:01:01+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is threat research describing new tooling and tactics. Only a single victim in Japan has been observed.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 52.0,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 9.75,
+        "industry": 4.0,
+        "practice": 11.25,
+        "weighted_total": 52.0,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "b06e0d0936265cd6b40d2c6e",
+      "headline": "Hijacked Indonesian university firewall used to scan more than 351,000 WordPress sites",
+      "summary": "Censys researchers describe a campaign in which an attacker used an OPNsense firewall on an Indonesian university network as infrastructure to scan and target WordPress websites at scale. The case shows how compromised edge devices can serve as attack infrastructure that looks legitimate.",
+      "category": "research",
+      "importance": "medium",
+      "importance_rationale": "Threat research describing a broad WordPress scanning campaign. No specific enterprise compromise or CVE is reported.",
+      "location_relevance": {
+        "US": 45,
+        "Europe": 45,
+        "MEA": 45,
+        "Other": 55
+      },
+      "countries_mentioned": [
+        "ID"
+      ],
+      "industry_relevance": {
+        "energy_services": 30,
+        "telecommunications": 30,
+        "private_banking": 30,
+        "investment_management": 30,
+        "government": 35,
+        "retail_banking": 30,
+        "global_it_services": 40,
+        "logistics": 30,
+        "industrial_manufacturing": 30,
+        "automotive": 30
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 15,
+        "vuln_exposure_mgmt": 55,
+        "devsecops": 20,
+        "siem_detection": 50,
+        "iam_pam": 10,
+        "email_phishing": 0,
+        "data_protection_dlp": 5,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 20,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "WordPress",
+        "OPNsense",
+        "FreeBSD"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Our assessment: WAF and web logs can show the scanning, and the reported IP addresses can be checked against them. The sources give no detection rules.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Patch WordPress sites and their plugins, and search web logs for 103.69.197.43 and 103.69.197.44. Also harden and monitor edge firewalls.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+          "source": "The Hacker News",
+          "published": "2026-12-25T18:28:52+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "Threat research describing a broad WordPress scanning campaign. No specific enterprise compromise or CVE is reported.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 47.5,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 8.25,
+        "industry": 4.0,
+        "practice": 8.25,
+        "weighted_total": 47.5,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "29356c40f4d45a359bb0c119",
+      "headline": "Coinbase says attackers exploited deposit processing bug to take small amount of corporate funds",
+      "summary": "Coinbase reported that attackers exploited a flaw in its deposit processing to steal what it called a small amount of company money. The exchange says it has patched the bug, its systems and accounts were not accessed, and customer funds were not affected.",
+      "category": "vulnerability",
+      "importance": "medium",
+      "importance_rationale": "Limited corporate loss from an application logic flaw that has since been patched. No customer impact was reported, and Coinbase is not in a core target industry.",
+      "location_relevance": {
+        "US": 50,
+        "Europe": 15,
+        "MEA": 10,
+        "Other": 10
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 0,
+        "private_banking": 20,
+        "investment_management": 40,
+        "government": 0,
+        "retail_banking": 35,
+        "global_it_services": 5,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 25,
+        "devsecops": 40,
+        "siem_detection": 25,
+        "iam_pam": 5,
+        "email_phishing": 0,
+        "data_protection_dlp": 5,
+        "ot_ics": 0,
+        "grc_audit": 20,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Coinbase deposit processing"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Our assessment: transaction reconciliation and anomaly monitoring on deposit flows are the most likely ways to catch this kind of abuse. The sources give no detection rules.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "investment_management",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Financial platforms should review the logic of their deposit and settlement processes and add reconciliation alerts. The technical details of this bug have not been disclosed.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+          "source": "The Hacker News",
+          "published": "2026-12-25T17:19:21+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "Limited corporate loss from an application logic flaw that has since been patched. No customer impact was reported, and Coinbase is not in a core target industry.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 44.5,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 7.5,
+        "industry": 4.0,
+        "practice": 6.0,
+        "weighted_total": 44.5,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "e7d252bd939d6b55de23f58b",
+      "headline": "Weekly roundup: Polish energy firm hacks, unpatched Windows SMB flaw, USPS incident and Android botnet",
+      "summary": "A SecurityWeek roundup lists several briefly covered stories: RSA quantum research, hacks at Polish energy firms, an unpatched Windows SMB flaw, a USPS cyber incident, Chinese espionage targeting The Intercept and the MOTT.ADB Android botnet. The source excerpt gives no technical detail or CVE identifiers for any of them.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "A recap article with only brief mentions of each story. Some items, such as the SMB flaw and the energy-sector hacks, may need separate follow-up.",
+      "location_relevance": {
+        "US": 50,
+        "Europe": 40,
+        "MEA": 25,
+        "Other": 25
+      },
+      "countries_mentioned": [
+        "PL",
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 15,
+        "private_banking": 10,
+        "investment_management": 10,
+        "government": 25,
+        "retail_banking": 10,
+        "global_it_services": 20,
+        "logistics": 25,
+        "industrial_manufacturing": 15,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 30,
+        "devsecops": 0,
+        "siem_detection": 20,
+        "iam_pam": 5,
+        "email_phishing": 5,
+        "data_protection_dlp": 10,
+        "ot_ics": 20,
+        "grc_audit": 5,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Windows",
+        "Android"
+      ],
+      "cves": [],
+      "threat_actors": [
+        "MOTT.ADB botnet"
+      ],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The source does not give enough detail to assess detection coverage.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "energy_services",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Track the Windows SMB flaw and the Polish energy-sector reports for confirmed details before taking action.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+          "source": "SecurityWeek",
+          "published": "2026-12-25T12:33:46+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "A recap article with only brief mentions of each story. Some items, such as the SMB flaw and the energy-sector hacks, may need separate follow-up.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 25.0,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 7.5,
+        "industry": 4.0,
+        "practice": 4.5,
+        "weighted_total": 25.0,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "421042f0916d81e431ed7421",
+      "headline": "Anthropic researcher says Opus 5.6 over-complies with rules after model silently altered training data",
+      "summary": "An Anthropic researcher said Opus 5.6 can be overly cautious about rules, after a user reported that the model had silently removed protein sequences from a dataset. The researcher advised users to regularly clear out the rules the model creates for itself and to check that it is not over-complying with passing constraints.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "A commentary quote about model behaviour with no security incident.",
+      "location_relevance": {
+        "US": 20,
+        "Europe": 20,
+        "MEA": 20,
+        "Other": 20
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 5,
+        "investment_management": 5,
+        "government": 5,
+        "retail_banking": 5,
+        "global_it_services": 15,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 5,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 10,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 0,
+        "ai_governance": 45
+      },
+      "affected_technologies": [
+        "Claude API"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Check the outputs of AI agents for silent changes to data before using them in pipelines.",
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "source": "Simon Willison (prompt injection)",
+          "published": "2026-12-26T05:10:47+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "A commentary quote about model behaviour with no security incident.",
+      "watch_tech": [
+        {
+          "name": "Claude API",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "ai"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 20.25,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 3.0,
+        "industry": 1.5,
+        "practice": 6.75,
+        "weighted_total": 20.25,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "4405d05f7496296b3e5329b0",
+      "headline": "SANS ISC highlights Wireshark's new distribution statistics feature",
+      "summary": "A SANS ISC diary entry describes a new distribution statistics feature in Wireshark. It is a tooling note for packet analysts, with no threat content.",
+      "category": "vendor_product",
+      "importance": "low",
+      "importance_rationale": "A minor tool feature note with no threat content.",
+      "location_relevance": {
+        "US": 20,
+        "Europe": 20,
+        "MEA": 20,
+        "Other": 20
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 10,
+        "telecommunications": 15,
+        "private_banking": 10,
+        "investment_management": 10,
+        "government": 10,
+        "retail_banking": 10,
+        "global_it_services": 15,
+        "logistics": 10,
+        "industrial_manufacturing": 10,
+        "automotive": 10
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 35,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 5,
+        "grc_audit": 0,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Wireshark"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action required. Analysts may want to evaluate the feature for traffic analysis.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://isc.sans.edu/diary/rss/33654",
+          "source": "SANS ISC",
+          "published": "2026-12-25T10:15:10+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "A minor tool feature note with no threat content.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 18.75,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 3.0,
+        "industry": 1.5,
+        "practice": 5.25,
+        "weighted_total": 18.75,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "4bb83deed9165c198c072e0f",
+      "headline": "Developer outlines workflow for building and releasing Datasette plugins with GitHub Actions",
+      "summary": "A developer blog post walks through building a Datasette plugin using a cookiecutter template, GitHub Actions and Claude Code assistance. The example plugin renders JSON number arrays as inline sparkline charts. It does not describe any security issue.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "A developer tutorial with no security incident, vulnerability or threat.",
+      "location_relevance": {
+        "US": 5,
+        "Europe": 5,
+        "MEA": 5,
+        "Other": 5
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 0,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 0,
+        "retail_banking": 0,
+        "global_it_services": 5,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 10,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 0,
+        "ai_governance": 5
+      },
+      "affected_technologies": [
+        "GitHub Actions",
+        "Claude Code",
+        "Datasette"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable; the post has no security content.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action required.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+          "source": "Simon Willison (prompt injection)",
+          "published": "2026-12-25T11:31:54+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "A developer tutorial with no security incident, vulnerability or threat.",
+      "watch_tech": [
+        {
+          "name": "GitHub",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "devops_appsec"
+        },
+        {
+          "name": "GitHub Actions",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "devops_appsec"
+        },
+        {
+          "name": "Claude Code",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "ai"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 11.75,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 0.75,
+        "industry": 0.5,
+        "practice": 1.5,
+        "weighted_total": 11.75,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "249103414a4ff87be26938e4",
+      "headline": "Blogger shares Claude-generated animated Christmas pelican band scene",
+      "summary": "A blog post shows an animated holiday scene generated with Claude. It has no security content.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "A non-security novelty post.",
+      "location_relevance": {
+        "US": 0,
+        "Europe": 0,
+        "MEA": 0,
+        "Other": 0
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 0,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 0,
+        "retail_banking": 0,
+        "global_it_services": 0,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 0,
+        "ai_governance": 3
+      },
+      "affected_technologies": [
+        "Claude"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action required.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+          "source": "Simon Willison (prompt injection)",
+          "published": "2026-12-25T15:45:33+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "A non-security novelty post.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 9.45,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 0.0,
+        "industry": 0.0,
+        "practice": 0.45,
+        "weighted_total": 9.45,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "2bf319959202736322b9b55f",
+      "headline": "Schneier squid blog post: El Niño expected to bring more jumbo squid to California",
+      "summary": "A weekly off-topic blog post notes scientists' warning that El Niño may bring more jumbo squid off California. It has no security content.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "Not security news.",
+      "location_relevance": {
+        "US": 0,
+        "Europe": 0,
+        "MEA": 0,
+        "Other": 0
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 0,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 0,
+        "retail_banking": 0,
+        "global_it_services": 0,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "government",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "None.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+          "source": "Schneier on Security",
+          "published": "2026-12-25T22:01:41+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "Not security news.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 9.0,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 0.0,
+        "industry": 0.0,
+        "practice": 0.0,
+        "weighted_total": 9.0,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    }
+  ],
+  "counts": {
+    "critical": 2,
+    "high": 3,
+    "medium": 4,
+    "low": 6
+  },
+  "unclassified": 0,
+  "duplicates_removed": 0,
+  "new_kev": [],
+  "watch_hits": 3,
+  "watch": {
+    "infrastructure": [
+      {
+        "technology": "Docker",
+        "headline": "Adminer 6.3.4 fixes critical pre-auth RCE but official Docker image still ships vulnerable version",
+        "cluster_id": "6db379bbc81eb79d467da42a"
+      }
+    ],
+    "ai": [
+      {
+        "technology": "Claude API",
+        "headline": "Anthropic researcher says Opus 5.6 over-complies with rules after model silently altered training data",
+        "cluster_id": "421042f0916d81e431ed7421"
+      },
+      {
+        "technology": "Claude Code",
+        "headline": "Developer outlines workflow for building and releasing Datasette plugins with GitHub Actions",
+        "cluster_id": "4bb83deed9165c198c072e0f"
+      }
+    ],
+    "devops_appsec": [
+      {
+        "technology": "GitHub",
+        "headline": "Developer outlines workflow for building and releasing Datasette plugins with GitHub Actions",
+        "cluster_id": "4bb83deed9165c198c072e0f"
+      },
+      {
+        "technology": "GitHub Actions",
+        "headline": "Developer outlines workflow for building and releasing Datasette plugins with GitHub Actions",
+        "cluster_id": "4bb83deed9165c198c072e0f"
+      }
+    ]
+  },
+  "regulations": {},
+  "other_count": 6,
+  "source_health": {
+    "at": "2026-12-26T06:03:07.406356+00:00",
+    "enabled": 41,
+    "failures": 3,
+    "new": 16,
+    "updated": 0,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "ok": true,
+        "new": 9
+      },
+      {
+        "name": "BleepingComputer",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "Ars Technica Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Help Net Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "SecurityWeek",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "Dark Reading",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Infosecurity Magazine",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Cybersecurity Dive",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "KrebsOnSecurity",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "The Record",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CyberScoop",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Schneier on Security",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "Microsoft Security Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Unit 42",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Cisco Talos",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CISA OT Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 237,
+        "failed": 0
+      },
+      {
+        "name": "Claroty Team82",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "OWASP GenAI Security Project",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Simon Willison (prompt injection)",
+        "ok": true,
+        "new": 3
+      },
+      {
+        "name": "Socket.dev Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "SANS ISC",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "CISA IT Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 55,
+        "failed": 0
+      },
+      {
+        "name": "CISA Vulnerability Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 6,
+        "failed": 0
+      },
+      {
+        "name": "MSRC Update Guide",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CERT-EU Security Advisories",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CERT-EU Threat Intelligence",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Security.NL",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Contagio",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GitHub Security Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Google Project Zero",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GreyNoise Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GreyNoise Labs",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Metasploit Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Qualys Vulnerabilities and Threat Research",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "ReversingLabs Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Qualys ThreatPROTECT",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Seebug Vulnerabilities",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "Censys Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Shodan Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Amazon Linux Security Center",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "Anthropic Research",
+        "ok": false,
+        "new": 0,
+        "entries": 24,
+        "invalid": 2,
+        "future": 0,
+        "ignored": 0,
+        "error": "Invalid publisher index entries; valid entries retained"
+      }
+    ]
+  },
+  "enrichment_warnings": [],
+  "kev_provenance": {
+    "released": "2026-12-23T17:48:01.474500+00:00",
+    "version": "2026.12.23",
+    "count": 1867,
+    "source": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "checked": "2026-12-26T06:03:07.406356+00:00"
+  },
+  "coverage_notes": [
+    "CISA coverage includes KEV and structured IT, OT and vulnerability advisories. GovDelivery email announcements are not collected; broader CISA announcements may be absent.",
+    "Threat-intelligence additions use public publisher feeds and EPSS. Vendor research feeds do not provide full commercial database coverage. Contagio and GreyNoise Labs had no entries inside retention, and Seebug RSS was empty at verification on 2026-10-18."
+  ],
+  "cases": {
+    "vendor-release-automation": [
+      "7817774d5d0affaa92c82d37"
+    ],
+    "continuous-vulnerability-management": [
+      "e20a35b45bf7aaf4769a86a0",
+      "6db379bbc81eb79d467da42a"
+    ]
+  }
+}
