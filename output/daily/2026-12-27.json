@@ -1,0 +1,1370 @@
+{
+  "kind": "daily",
+  "period": "2026-12-27",
+  "start": "2026-12-26T06:03:19.969169+00:00",
+  "end": "2026-12-27T06:03:19.969169+00:00",
+  "timezone": "Europe/Amsterdam",
+  "synthetic": false,
+  "items": [
+    {
+      "cluster_id": "e2f7fc1710f01712751d2938",
+      "headline": "Nexi discloses unauthorized access exposing card data from about 42,000 transactions",
+      "summary": "Italian payments group Nexi detected unauthorized access to its systems on December 10, 2026. Attackers took payment transaction data, including card details, from roughly 42,000 transactions, and in a few cases CVVs were also taken. The attackers have not been identified.",
+      "category": "data_breach",
+      "importance": "critical",
+      "importance_rationale": "This is a breach at a major European payments processor, which falls in a target industry and region.",
+      "location_relevance": {
+        "US": 25,
+        "Europe": 90,
+        "MEA": 15,
+        "Other": 15
+      },
+      "countries_mentioned": [
+        "IT"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 40,
+        "investment_management": 20,
+        "government": 10,
+        "retail_banking": 95,
+        "global_it_services": 30,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 30,
+        "vuln_exposure_mgmt": 30,
+        "devsecops": 20,
+        "siem_detection": 45,
+        "iam_pam": 35,
+        "email_phishing": 10,
+        "data_protection_dlp": 75,
+        "ot_ics": 0,
+        "grc_audit": 60,
+        "security_automation": 20,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Payment processing systems"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [
+        {
+          "key": "pci_dss",
+          "nature": "guidance",
+          "effective_or_deadline_date": null
+        },
+        {
+          "key": "gdpr",
+          "nature": "guidance",
+          "effective_or_deadline_date": null
+        },
+        {
+          "key": "dora",
+          "nature": "guidance",
+          "effective_or_deadline_date": null
+        }
+      ],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: the intrusion vector has not been disclosed. Unusual bulk access to transaction data is a sensible area for detection.",
+      "related_case_studies": [
+        "vendor-release-automation"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "retail_banking",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Card issuers should watch for fraud on cards that may be affected. Payment firms should review access controls around stored cardholder data, including any CVV storage that PCI DSS does not allow, and DORA incident reporting.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+          "source": "The Hacker News",
+          "published": "2026-12-26T08:47:44+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "critical",
+      "model_importance_rationale": "This is a breach at a major European payments processor, which falls in a target industry and region.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 94.25,
+      "priority_breakdown": {
+        "importance": 60.0,
+        "location": 13.5,
+        "industry": 9.5,
+        "practice": 11.25,
+        "weighted_total": 94.25,
+        "severity_band": [
+          85,
+          100
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "0bfe43e6c35e20abd865844d",
+      "headline": "Dutch insurers Achmea, Menzis and DELA warn 350,000 customers of data breach after hack",
+      "summary": "Dutch insurers Achmea, Menzis and DELA have told about 350,000 customers that their data may have been exposed after a hack. The source says the breach followed a hack at another organization but gives few details on its scope or cause.",
+      "category": "data_breach",
+      "importance": "high",
+      "importance_rationale": "This is a significant breach affecting hundreds of thousands of customers of regulated insurers in the Netherlands.",
+      "location_relevance": {
+        "US": 10,
+        "Europe": 95,
+        "MEA": 5,
+        "Other": 5
+      },
+      "countries_mentioned": [
+        "NL"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 20,
+        "investment_management": 25,
+        "government": 10,
+        "retail_banking": 30,
+        "global_it_services": 35,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 20,
+        "vuln_exposure_mgmt": 20,
+        "devsecops": 10,
+        "siem_detection": 25,
+        "iam_pam": 25,
+        "email_phishing": 30,
+        "data_protection_dlp": 75,
+        "ot_ics": 0,
+        "grc_audit": 60,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [
+        {
+          "key": "gdpr",
+          "nature": "guidance",
+          "effective_or_deadline_date": null
+        }
+      ],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: there are no technical details to base detection on. Because the source points to a hack at another party, third-party data flows are worth reviewing.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "investment_management",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Review which third parties hold customer data and what breach notification terms apply. Warn affected customers about follow-on phishing.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/967502/Achmea%2C+Menzis+en+DELA+waarschuwen+350_000+klanten+voor+datalek?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-26T13:50:01+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "This is a significant breach affecting hundreds of thousands of customers of regulated insurers in the Netherlands.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 74.0,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 14.25,
+        "industry": 3.5,
+        "practice": 11.25,
+        "weighted_total": 74.0,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "2319e33f5ea35cc898089be7",
+      "headline": "Fake NCSC app in the Netherlands abuses NFC to defraud victims' bank cards",
+      "summary": "A malicious app impersonating the Dutch National Cyber Security Centre, which the Fraudehelpdesk previously warned about, reportedly commits fraud by relaying victims' payment cards over NFC. The campaign targets Dutch banking customers.",
+      "category": "fraud_phishing",
+      "importance": "high",
+      "importance_rationale": "An active fraud campaign hitting retail banking customers in a target region.",
+      "location_relevance": {
+        "US": 15,
+        "Europe": 85,
+        "MEA": 15,
+        "Other": 15
+      },
+      "countries_mentioned": [
+        "NL"
+      ],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 10,
+        "private_banking": 30,
+        "investment_management": 5,
+        "government": 40,
+        "retail_banking": 90,
+        "global_it_services": 5,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 30,
+        "iam_pam": 15,
+        "email_phishing": 45,
+        "data_protection_dlp": 10,
+        "ot_ics": 0,
+        "grc_audit": 10,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Android",
+        "NFC payment cards"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: banks' transaction monitoring for anomalous contactless use is the most practical detection point.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "sector_campaign",
+        "sector": "retail_banking",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Banks should warn customers and tune contactless fraud monitoring. Organizations should block sideloaded apps on managed devices.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/967518/%27Malafide+NCSC-app+fraudeert+via+NFC+met+betaalpas+van+slachtoffers%27?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-26T15:07:06+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "An active fraud campaign hitting retail banking customers in a target region.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 73.5,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 12.75,
+        "industry": 9.0,
+        "practice": 6.75,
+        "weighted_total": 73.5,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "f39e47a4fc6adac95227ebec",
+      "headline": "iOS and macOS flaw enables zero-click attack via AirDrop",
+      "summary": "A reported vulnerability in iOS and macOS reportedly allows a zero-click attack over AirDrop, even under restricted AirDrop settings. The source does not give a CVE, patch status or any report of exploitation.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "A zero-click flaw in widely deployed Apple platforms is serious, but no exploitation has been reported.",
+      "location_relevance": {
+        "US": 75,
+        "Europe": 75,
+        "MEA": 75,
+        "Other": 75
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 40,
+        "private_banking": 45,
+        "investment_management": 45,
+        "government": 50,
+        "retail_banking": 40,
+        "global_it_services": 40,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 20,
+        "vuln_exposure_mgmt": 75,
+        "devsecops": 0,
+        "siem_detection": 20,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 20,
+        "ot_ics": 0,
+        "grc_audit": 5,
+        "security_automation": 5,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "iOS",
+        "macOS",
+        "AirDrop"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: endpoint detection of AirDrop-based exploitation is likely limited, so MDM posture and patch status are the main controls.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "government",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Track Apple advisories and push updates through MDM once available. Until then, consider disabling AirDrop on high-risk managed devices.",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/967512/Apple-lek+maakt+zero-click-aanval+via+AirDrop+mogelijk?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-26T14:39:12+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "A zero-click flaw in widely deployed Apple platforms is serious, but no exploitation has been reported.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 72.5,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 11.25,
+        "industry": 5.0,
+        "practice": 11.25,
+        "weighted_total": 72.5,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "e2fe1620f584796033f0c8ab",
+      "headline": "Coinbase reports theft of corporate funds through a platform bug",
+      "summary": "Crypto exchange Coinbase says attackers exploited a bug in its platform to steal an undisclosed amount of corporate cash. The source does not say how much was taken or how the bug worked.",
+      "category": "fraud_phishing",
+      "importance": "high",
+      "importance_rationale": "This was a theft of funds through a platform flaw at a major US trading platform. Details are limited.",
+      "location_relevance": {
+        "US": 85,
+        "Europe": 30,
+        "MEA": 15,
+        "Other": 20
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 5,
+        "private_banking": 25,
+        "investment_management": 60,
+        "government": 5,
+        "retail_banking": 40,
+        "global_it_services": 10,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 35,
+        "devsecops": 50,
+        "siem_detection": 30,
+        "iam_pam": 20,
+        "email_phishing": 5,
+        "data_protection_dlp": 10,
+        "ot_ics": 0,
+        "grc_audit": 35,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Coinbase platform"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: transaction-anomaly monitoring is the most relevant control. No technical details have been published.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "investment_management",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Trading platforms should review business-logic testing and controls on movements of treasury funds. Watch for a fuller disclosure from Coinbase.",
+      "confidence": 0.55,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/967507/Coinbase+meldt+diefstal+van+%27corporate+cash%27+via+bug+in+platform?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-26T14:08:23+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "This was a theft of funds through a platform flaw at a major US trading platform. Details are limited.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 71.25,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 12.75,
+        "industry": 6.0,
+        "practice": 7.5,
+        "weighted_total": 71.25,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "a5074d175fa4fdbc43be57ed",
+      "headline": "Coinbase confirms platform flaw exploited on Christmas Day to steal corporate crypto funds",
+      "summary": "Coinbase confirmed that attackers exploited a vulnerability in its platform on Christmas Day to steal corporate funds. Reports put suspicious withdrawals at more than $80 million, though the exact figures vary across reports. The technical details have not been disclosed.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "A major theft at a regulated US financial platform. It is a single-platform flaw with no reported systemic impact.",
+      "location_relevance": {
+        "US": 80,
+        "Europe": 30,
+        "MEA": 20,
+        "Other": 20
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 0,
+        "private_banking": 35,
+        "investment_management": 70,
+        "government": 5,
+        "retail_banking": 45,
+        "global_it_services": 10,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 20,
+        "vuln_exposure_mgmt": 35,
+        "devsecops": 35,
+        "siem_detection": 35,
+        "iam_pam": 30,
+        "email_phishing": 0,
+        "data_protection_dlp": 10,
+        "ot_ics": 0,
+        "grc_audit": 30,
+        "security_automation": 15,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Coinbase platform"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: anomalous withdrawal monitoring and holiday-period alerting are the key controls; no technical indicators have been published.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "investment_management",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Trading platforms should review withdrawal anomaly controls and holiday on-call coverage. Watch for Coinbase's technical disclosure.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+          "source": "BleepingComputer",
+          "published": "2026-12-26T15:32:34+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "A major theft at a regulated US financial platform. It is a single-platform flaw with no reported systemic impact.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 69.25,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 12.0,
+        "industry": 7.0,
+        "practice": 5.25,
+        "weighted_total": 69.25,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "ae7e46dbea821d3fb7302c59",
+      "headline": "WebRTC skimmer on Supré checkout may have exposed card data of over 32,000 customers",
+      "summary": "Australian fashion retailer Supré disclosed that a skimmer sat on its checkout page between November 10 and December 24, 2026. More than 32,000 customers may have had their payment card details stolen. Reporting says the skimmer used WebRTC, which can get around common exfiltration controls.",
+      "category": "data_breach",
+      "importance": "medium",
+      "importance_rationale": "This was a mid-size card skimming breach at a retailer outside the target industries and regions. The WebRTC exfiltration technique is the main point of interest.",
+      "location_relevance": {
+        "US": 35,
+        "Europe": 35,
+        "MEA": 30,
+        "Other": 75
+      },
+      "countries_mentioned": [
+        "AU"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 15,
+        "investment_management": 5,
+        "government": 5,
+        "retail_banking": 45,
+        "global_it_services": 20,
+        "logistics": 10,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 15,
+        "vuln_exposure_mgmt": 30,
+        "devsecops": 45,
+        "siem_detection": 40,
+        "iam_pam": 5,
+        "email_phishing": 5,
+        "data_protection_dlp": 55,
+        "ot_ics": 0,
+        "grc_audit": 40,
+        "security_automation": 15,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "E-commerce checkout pages",
+        "WebRTC"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [
+        {
+          "key": "pci_dss",
+          "nature": "guidance",
+          "effective_or_deadline_date": null
+        }
+      ],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: monitoring that relies on Content Security Policy (CSP) or HTTP traffic may miss data sent over WebRTC. Monitoring changes to payment-page scripts is advisable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "retail_banking",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Check that payment pages have script integrity monitoring in line with PCI DSS. Also review whether WebRTC connections from checkout pages can be restricted.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+          "source": "The Hacker News",
+          "published": "2026-12-26T06:46:11+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This was a mid-size card skimming breach at a retailer outside the target industries and regions. The WebRTC exfiltration technique is the main point of interest.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 51.0,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 11.25,
+        "industry": 4.5,
+        "practice": 8.25,
+        "weighted_total": 51.0,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "d83bcec0872da0222a12bc35",
+      "headline": "Orlando Health confirms disruption caused by 'AI-powered' ARTEX cyberattack",
+      "summary": "The Florida healthcare system Orlando Health says recent disruptions were caused by a cyberattack it attributes to ARTEX, described as AI-powered. The organization took IT systems offline. Details of the intrusion have not been disclosed.",
+      "category": "ransomware",
+      "importance": "medium",
+      "importance_rationale": "A disruptive attack on a US healthcare provider, which is outside the configured target industries.",
+      "location_relevance": {
+        "US": 70,
+        "Europe": 20,
+        "MEA": 15,
+        "Other": 15
+      },
+      "countries_mentioned": [
+        "US"
+      ],
+      "industry_relevance": {
+        "energy_services": 15,
+        "telecommunications": 15,
+        "private_banking": 15,
+        "investment_management": 15,
+        "government": 20,
+        "retail_banking": 15,
+        "global_it_services": 20,
+        "logistics": 15,
+        "industrial_manufacturing": 15,
+        "automotive": 15
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 20,
+        "vuln_exposure_mgmt": 20,
+        "devsecops": 0,
+        "siem_detection": 45,
+        "iam_pam": 25,
+        "email_phishing": 15,
+        "data_protection_dlp": 25,
+        "ot_ics": 0,
+        "grc_audit": 20,
+        "security_automation": 20,
+        "ai_governance": 25
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [
+        "ARTEX"
+      ],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: no TTPs have been published yet, so standard ransomware precursor detections still apply.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "government",
+        "region": "US",
+        "rationale": ""
+      },
+      "recommended_action": "Watch for ARTEX TTP disclosures and check that offline backups and incident response plans are ready.",
+      "confidence": 0.65,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+          "source": "BleepingComputer",
+          "published": "2026-12-26T16:49:38+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "A disruptive attack on a US healthcare provider, which is outside the configured target industries.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [
+          "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+        ],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 46.25,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 10.5,
+        "industry": 2.0,
+        "practice": 6.75,
+        "weighted_total": 46.25,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "af483e5cd7df3e39037b2a83",
+      "headline": "Dutch consumer group welcomes court ban on Meta camera glasses",
+      "summary": "The Dutch consumer association Consumentenbond welcomed a court ruling that bans Meta's camera glasses, calling it good news for society. The excerpt does not give details of the ruling or its legal basis.",
+      "category": "regulation_policy",
+      "importance": "low",
+      "importance_rationale": "This is a reaction to a consumer privacy court decision and has little direct effect on enterprise security.",
+      "location_relevance": {
+        "US": 5,
+        "Europe": 55,
+        "MEA": 0,
+        "Other": 0
+      },
+      "countries_mentioned": [
+        "NL"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 5,
+        "investment_management": 5,
+        "government": 10,
+        "retail_banking": 5,
+        "global_it_services": 10,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 35,
+        "ot_ics": 0,
+        "grc_audit": 30,
+        "security_automation": 0,
+        "ai_governance": 25
+      },
+      "affected_technologies": [
+        "Meta smart glasses"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "regulatory_deadline",
+        "sector": "government",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Consider covering wearable camera devices in workplace privacy policies.",
+      "confidence": 0.5,
+      "sources": [
+        {
+          "url": "https://www.security.nl/posting/967509/Consumentenbond%3A+%27Verbod+Meta-camerabril+fantastisch+nieuws+voor+samenleving%27?channel=rss",
+          "source": "Security.NL",
+          "published": "2026-12-26T14:17:28+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a reaction to a consumer privacy court decision and has little direct effect on enterprise security.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 23.5,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 8.25,
+        "industry": 1.0,
+        "practice": 5.25,
+        "weighted_total": 23.5,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "d2c15a6e4daa0fc9341d2627",
+      "headline": "Kali Linux 2026.4 released with five new tools and GNOME 51 desktop",
+      "summary": "Offensive Security published Kali Linux 2026.4, the last release of the year. It adds five new tools, the GNOME 51 desktop, security updates and better NetHunter support for smartwatches.",
+      "category": "vendor_product",
+      "importance": "low",
+      "importance_rationale": "Routine tooling release with no direct operational risk.",
+      "location_relevance": {
+        "US": 20,
+        "Europe": 20,
+        "MEA": 20,
+        "Other": 20
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 5,
+        "investment_management": 5,
+        "government": 5,
+        "retail_banking": 5,
+        "global_it_services": 15,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 20,
+        "devsecops": 10,
+        "siem_detection": 5,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 5,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Kali Linux"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable; this is a product release.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Red teams can review the new tools before upgrading. No defensive action is needed.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+          "source": "BleepingComputer",
+          "published": "2026-12-26T14:31:40+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "Routine tooling release with no direct operational risk.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 16.5,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 3.0,
+        "industry": 1.5,
+        "practice": 3.0,
+        "weighted_total": 16.5,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    }
+  ],
+  "counts": {
+    "critical": 1,
+    "high": 5,
+    "medium": 2,
+    "low": 2
+  },
+  "unclassified": 0,
+  "duplicates_removed": 0,
+  "new_kev": [],
+  "watch_hits": 0,
+  "watch": {},
+  "regulations": {
+    "all": [
+      {
+        "key": "pci_dss",
+        "nature": "guidance",
+        "effective_or_deadline_date": null,
+        "name": "PCI DSS",
+        "headline": "Nexi discloses unauthorized access exposing card data from about 42,000 transactions",
+        "sources": [
+          {
+            "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+            "source": "The Hacker News",
+            "published": "2026-12-26T08:47:44+00:00",
+            "date_inferred": false
+          }
+        ]
+      },
+      {
+        "key": "pci_dss",
+        "nature": "guidance",
+        "effective_or_deadline_date": null,
+        "name": "PCI DSS",
+        "headline": "WebRTC skimmer on Supré checkout may have exposed card data of over 32,000 customers",
+        "sources": [
+          {
+            "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+            "source": "The Hacker News",
+            "published": "2026-12-26T06:46:11+00:00",
+            "date_inferred": false
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "key": "gdpr",
+        "nature": "guidance",
+        "effective_or_deadline_date": null,
+        "name": "GDPR",
+        "headline": "Nexi discloses unauthorized access exposing card data from about 42,000 transactions",
+        "sources": [
+          {
+            "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+            "source": "The Hacker News",
+            "published": "2026-12-26T08:47:44+00:00",
+            "date_inferred": false
+          }
+        ]
+      },
+      {
+        "key": "dora",
+        "nature": "guidance",
+        "effective_or_deadline_date": null,
+        "name": "DORA",
+        "headline": "Nexi discloses unauthorized access exposing card data from about 42,000 transactions",
+        "sources": [
+          {
+            "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+            "source": "The Hacker News",
+            "published": "2026-12-26T08:47:44+00:00",
+            "date_inferred": false
+          }
+        ]
+      },
+      {
+        "key": "gdpr",
+        "nature": "guidance",
+        "effective_or_deadline_date": null,
+        "name": "GDPR",
+        "headline": "Dutch insurers Achmea, Menzis and DELA warn 350,000 customers of data breach after hack",
+        "sources": [
+          {
+            "url": "https://www.security.nl/posting/967502/Achmea%2C+Menzis+en+DELA+waarschuwen+350_000+klanten+voor+datalek?channel=rss",
+            "source": "Security.NL",
+            "published": "2026-12-26T13:50:01+00:00",
+            "date_inferred": false
+          }
+        ]
+      }
+    ]
+  },
+  "other_count": 2,
+  "source_health": {
+    "at": "2026-12-27T06:03:19.969169+00:00",
+    "enabled": 41,
+    "failures": 3,
+    "new": 10,
+    "updated": 0,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "ok": true,
+        "new": 2
+      },
+      {
+        "name": "BleepingComputer",
+        "ok": true,
+        "new": 3
+      },
+      {
+        "name": "Ars Technica Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Help Net Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "SecurityWeek",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Dark Reading",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Infosecurity Magazine",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Cybersecurity Dive",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "KrebsOnSecurity",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "The Record",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CyberScoop",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Schneier on Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Microsoft Security Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Unit 42",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Cisco Talos",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CISA OT Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 237,
+        "failed": 0
+      },
+      {
+        "name": "Claroty Team82",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "OWASP GenAI Security Project",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Simon Willison (prompt injection)",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Socket.dev Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "SANS ISC",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CISA IT Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 55,
+        "failed": 0
+      },
+      {
+        "name": "CISA Vulnerability Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 6,
+        "failed": 0
+      },
+      {
+        "name": "MSRC Update Guide",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CERT-EU Security Advisories",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CERT-EU Threat Intelligence",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Security.NL",
+        "ok": true,
+        "new": 5
+      },
+      {
+        "name": "Contagio",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GitHub Security Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Google Project Zero",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GreyNoise Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GreyNoise Labs",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Metasploit Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Qualys Vulnerabilities and Threat Research",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "ReversingLabs Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Qualys ThreatPROTECT",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Seebug Vulnerabilities",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "Censys Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Shodan Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Amazon Linux Security Center",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "Anthropic Research",
+        "ok": false,
+        "new": 0,
+        "entries": 24,
+        "invalid": 2,
+        "future": 0,
+        "ignored": 0,
+        "error": "Invalid publisher index entries; valid entries retained"
+      }
+    ]
+  },
+  "enrichment_warnings": [],
+  "kev_provenance": {
+    "released": "2026-12-23T17:48:01.474500+00:00",
+    "version": "2026.12.23",
+    "count": 1867,
+    "source": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "checked": "2026-12-27T06:03:19.969169+00:00"
+  },
+  "coverage_notes": [
+    "CISA coverage includes KEV and structured IT, OT and vulnerability advisories. GovDelivery email announcements are not collected; broader CISA announcements may be absent.",
+    "Threat-intelligence additions use public publisher feeds and EPSS. Vendor research feeds do not provide full commercial database coverage. Contagio and GreyNoise Labs had no entries inside retention, and Seebug RSS was empty at verification on 2026-10-18."
+  ],
+  "cases": {
+    "vendor-release-automation": [
+      "e2f7fc1710f01712751d2938"
+    ]
+  }
+}
