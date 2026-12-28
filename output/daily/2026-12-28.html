@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>SecDigest daily 2026-12-28</title>
+<style>body{color-scheme:light dark}a{overflow-wrap:anywhere}table{font-variant-numeric:tabular-nums}@media(prefers-color-scheme:dark){body,.paper{background:#111827!important;color:#e5e7eb!important}td,th{border-color:#475569!important}a{color:#93c5fd!important}h2{color:#e5e7eb!important}}</style>
+</head>
+
+<body style="margin:0;padding:0;background:#edf1f6;color:#172033;font-family:Segoe UI,Arial,sans-serif;font-size:14px;line-height:1.6">
+<table role="presentation" style="width:100%;border-collapse:collapse"><tr><td align="center" style="padding:16px 8px">
+<table role="presentation" class="paper" style="width:100%;max-width:1200px;border-collapse:collapse;background:#ffffff"><tr><td style="padding:26px 20px;background:#16263e;color:#ffffff">
+<p style="margin:0;font-size:12px;letter-spacing:2px;color:#b9cee7">SECURITY INTELLIGENCE</p>
+<h1 style="margin:6px 0;font-size:27px;line-height:1.25">SecDigest · Daily</h1><p style="margin:0;color:#d8e4f4">2026-12-28 · Enterprise security architecture</p></td></tr>
+<tr><td style="padding:16px 20px;overflow-wrap:anywhere">
+
+
+<p style="margin:10px 0">Window: 2026-12-27T06:03:50.348721+00:00 to 2026-12-28T06:03:50.348721+00:00 (end exclusive). Display timezone: Europe/Amsterdam.</p>
+
+
+<p style="margin:10px 0">Relevance percentages measure applicability, not attack probability or victim share. Global software issues apply in every region where affected versions are used. Priority /100 uses severity bands: critical 85-100, high 65-84.99, medium 35-64.99, low 0-34.99.</p>
+
+
+<p style="margin:10px 0">CRITICAL 1 · HIGH 4 · MEDIUM 3 · LOW 6 · New KEV entries 0 · Watch technology hits 2</p>
+
+
+<p style="margin:10px 0">Source health: 41 enabled feeds; 3 failures; 15 new articles at last ingestion.</p>
+
+
+<p style="margin:10px 0">Coverage note: CISA coverage includes KEV and structured IT, OT and vulnerability advisories. GovDelivery email announcements are not collected; broader CISA announcements may be absent.</p>
+
+
+<p style="margin:10px 0">Coverage note: Threat-intelligence additions use public publisher feeds and EPSS. Vendor research feeds do not provide full commercial database coverage. Contagio and GreyNoise Labs had no entries inside retention, and Seebug RSS was empty at verification on 2026-10-18.</p>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Critical / High: act now</h2>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #991b1b">
+<span style="padding:3px 7px;background:#991b1b;color:#ffffff;font-size:11px;font-weight:bold">CRITICAL</span><span style="font-size:12px"> · Priority 97.25</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">Vodafone confirms breach exposing banking details of under 25,000 UK customers</h3><p style="font-size:12px;margin:8px 0">US 10% · Europe 100% · MEA 5% · Other 5% · Telecommunications 95% · Retail banking 35% · Data protection and DLP 85% · Audit readiness, governance and risk 55%</p><p>Vodafone confirmed a data breach affecting fewer than 25,000 UK customers. Exposed data may include personal information, bank account details and partial payment card data. The source does not describe how the breach happened.</p>
+<p><strong>Why it matters:</strong> This is a breach at a major telecom operator, a target industry, in Europe. It exposed regulated financial data, but the number of affected customers is limited.</p><p><strong>Action:</strong> Telecom operators should review who can access customer billing data. Affected customers and banks should watch for social engineering that uses the leaked banking details.</p>
+
+<p><strong>Detection assessment:</strong> The attack vector has not been disclosed. In our assessment, follow-on phishing and fraud that impersonates Vodafone is likely.</p>
+<p><strong>Sources:</strong> <a href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">BleepingComputer</a>
+
+</p>
+</td></tr></table>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #92400e">
+<span style="padding:3px 7px;background:#92400e;color:#ffffff;font-size:11px;font-weight:bold">HIGH</span><span style="font-size:12px"> · Priority 79.25</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">Public no-login RCE exploit chain for HaloPSA prompts Halo to take its hosted platform offline</h3><p style="font-size:12px;margin:8px 0">US 80% · Europe 80% · MEA 70% · Other 70% · Global IT services 95% · Energy services 40% · Vulnerability and exposure management 85% · SIEM, monitoring and detection engineering 50%</p><p>A researcher published an exploit chain with working proof-of-concept code that lets attackers run code on HaloPSA servers without logging in. Halo took its whole hosted PSA platform offline in response. MSPs use HaloPSA for ticketing, billing and client work, which makes it a possible supply-chain risk.</p>
+<p><strong>Why it matters:</strong> This is an unauthenticated RCE with a public PoC in MSP tooling. The source does not report in-the-wild exploitation.</p><p><strong>Action:</strong> Take self-hosted HaloPSA instances off the internet until they are patched. Review logs for signs of compromise, and ask your MSPs whether they are exposed.</p>
+
+<p><strong>Detection assessment:</strong> No detection rules were provided. In our assessment, teams should monitor self-hosted HaloPSA servers for unusual child processes and web requests.</p>
+<p><strong>Sources:</strong> <a href="https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</p>
+</td></tr></table>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #92400e">
+<span style="padding:3px 7px;background:#92400e;color:#ffffff;font-size:11px;font-weight:bold">HIGH</span><span style="font-size:12px"> · Priority 77.25</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">Critical Apache ActiveMQ Classic flaw allows unauthenticated RCE when WebSocket connector is enabled</h3><p style="font-size:12px;margin:8px 0">US 85% · Europe 85% · MEA 85% · Other 85% · Global IT services 60% · Telecommunications 50% · Vulnerability and exposure management 90% · SIEM, monitoring and detection engineering 45%</p><p>Apache disclosed a critical flaw in ActiveMQ Classic that allows code execution without login on any broker with a reachable WebSocket connector. Fixed releases 5.19.13 and 6.4.1 are available. Apache also issued 11 advisories for Airflow provider packages.</p>
+<p><strong>Why it matters:</strong> This is a critical unauthenticated RCE in a widely deployed message broker. No exploitation has been reported.</p><p><strong>Action:</strong> Upgrade to ActiveMQ 5.19.13 or 6.4.1. Until then, disable WebSocket connectors or restrict who can reach them.</p>
+
+<p><strong>Detection assessment:</strong> In our assessment, teams should watch for unexpected processes spawned by the ActiveMQ Java process and for unusual WebSocket traffic.</p>
+<p><strong>Sources:</strong> <a href="https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</p>
+</td></tr></table>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #92400e">
+<span style="padding:3px 7px;background:#92400e;color:#ffffff;font-size:11px;font-weight:bold">HIGH</span><span style="font-size:12px"> · Priority 75.0</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">Rogers Communications reports breach of internet and TV customer data</h3><p style="font-size:12px;margin:8px 0">US 15% · Europe 5% · MEA 5% · Other 70% · Telecommunications 90% · Retail banking 10% · Data protection and DLP 70% · SIEM, monitoring and detection engineering 30%</p><p>Canadian telecom company Rogers Communications says attackers accessed an internal system that held customer information. Internet and TV customers are affected. The source does not say how many records were exposed or how the attackers got in.</p>
+<p><strong>Why it matters:</strong> This is a significant breach at a major carrier in a target industry. It is in Canada, which is outside the US, Europe and MEA, and the scale is undisclosed.</p><p><strong>Action:</strong> Telecoms should review access controls and monitoring on internal customer-data systems. Phishing that uses the leaked data to target customers is likely and should be expected.</p>
+
+<p><strong>Detection assessment:</strong> No TTPs were disclosed. As an assessment, monitoring for unusual access to customer data stores is the relevant control.</p>
+<p><strong>Sources:</strong> <a href="https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">BleepingComputer</a>
+
+</p>
+</td></tr></table>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #92400e">
+<span style="padding:3px 7px;background:#92400e;color:#ffffff;font-size:11px;font-weight:bold">HIGH</span><span style="font-size:12px"> · Priority 74.5</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">Vim flaw lets crafted text files run commands despite strict modeline setting</h3><p style="font-size:12px;margin:8px 0">US 80% · Europe 80% · MEA 80% · Other 80% · Global IT services 55% · Telecommunications 45% · Vulnerability and exposure management 80% · Secure software delivery and DevSecOps 50%</p><p>Opening a crafted text file in a vulnerable version of terminal Vim can run OS commands with the privileges of the user who opened it. The strict modeline setting does not block it. The flaw is CVE-2026-160591, rated 8.5, and patch 9.2.1608 fixes it.</p>
+<p><strong>Why it matters:</strong> This is a high-severity code execution flaw in a widely used editor, and a vendor patch is available. No exploitation has been reported.</p><p><strong>Action:</strong> Update Vim to patch 9.2.1608 or later on servers and developer workstations. Until then, consider disabling modelines.</p>
+<p style="font-size:12px">CVE-2026-160591 | KEV not listed | EPSS unknown | CVSS unknown
+</p>
+<p><strong>Detection assessment:</strong> In our assessment, process-lineage detection for shells spawned by vim would help catch exploitation.</p>
+<p><strong>Sources:</strong> <a href="https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</p>
+</td></tr></table>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Priority table</h2>
+
+
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:12px;"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Importance</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Headline</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Priority</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">US%</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Europe%</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">MEA%</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Other%</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Top 2 industries</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Top 2 practice areas</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">CVEs</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">KEV</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Case study</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Sources</th></tr></thead><tbody><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">CRITICAL</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Vodafone confirms breach exposing banking details of under 25,000 UK customers</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">97.25</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">10</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">100</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Telecommunications 95%; Retail banking 35%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Data protection and DLP 85%; Audit readiness, governance and risk 55%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/security-at-telecom-scale/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Security at telecom scale</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">BleepingComputer</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">HIGH</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Public no-login RCE exploit chain for HaloPSA prompts Halo to take its hosted platform offline</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">79.25</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">80</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">80</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Global IT services 95%; Energy services 40%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Vulnerability and exposure management 85%; SIEM, monitoring and detection engineering 50%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">HIGH</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Critical Apache ActiveMQ Classic flaw allows unauthenticated RCE when WebSocket connector is enabled</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">77.25</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Global IT services 60%; Telecommunications 50%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Vulnerability and exposure management 90%; SIEM, monitoring and detection engineering 45%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/continuous-vulnerability-management/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Continuous vulnerability management</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">HIGH</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Rogers Communications reports breach of internet and TV customer data</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">75.0</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">15</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Telecommunications 90%; Retail banking 10%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Data protection and DLP 70%; SIEM, monitoring and detection engineering 30%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/security-at-telecom-scale/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Security at telecom scale</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">BleepingComputer</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">HIGH</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Vim flaw lets crafted text files run commands despite strict modeline setting</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">74.5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">80</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">80</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">80</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">80</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Global IT services 55%; Telecommunications 45%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Vulnerability and exposure management 80%; Secure software delivery and DevSecOps 50%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">CVE-2026-160591</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/continuous-vulnerability-management/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Continuous vulnerability management</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">MEDIUM</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Mistral AI reports intrusion into some Vibe sandboxes; exposure of customer code and secrets unresolved</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">55.75</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">50</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">40</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">40</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Global IT services 55%; Energy services 30%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">AI-assisted work and AI governance 85%; Secure software delivery and DevSecOps 70%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">MEDIUM</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Rogers reports second data breach of 2026, affecting internet and TV customer data</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">55.5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">15</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Telecommunications 90%; Global IT services 10%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Data protection and DLP 60%; Audit readiness, governance and risk 30%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/security-at-telecom-scale/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Security at telecom scale</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">SecurityWeek</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">MEDIUM</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Wireshark 5.0.1 fixes 17 vulnerabilities and 8 bugs</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">53.0</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Telecommunications 50%; Global IT services 50%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Vulnerability and exposure management 70%; SIEM, monitoring and detection engineering 40%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/continuous-vulnerability-management/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Continuous vulnerability management</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://isc.sans.edu/diary/rss/33656" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">SANS ISC</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">LOW</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Ory survey: AI agents with human-level permissions often lack tracing and kill controls</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">27.75</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">35</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">35</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">30</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">30</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Global IT services 30%; Energy services 20%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">AI-assisted work and AI governance 70%; Identity and privileged access 60%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Help Net Security</a>
+
+</td></tr></tbody></table></div>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Vulnerability watch</h2>
+
+
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:12px;"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">New KEV</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Vendor / product</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Added</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Due</th></tr></thead><tbody><tr><td colspan="4" style="padding:8px">None recorded.</td></tr></tbody></table></div>
+
+
+<p style="margin:10px 0">devops_appsec</p>
+
+
+<ul style="padding-left:20px;margin:10px 0"><li style="margin:6px 0">GitHub<br><a href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Mistral AI reports intrusion into some Vibe sandboxes; exposure of customer code and secrets unresolved</a>
+
+</li></ul>
+
+
+<p style="margin:10px 0">ai</p>
+
+
+<ul style="padding-left:20px;margin:10px 0"><li style="margin:6px 0">AI agent frameworks<br><a href="https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Ory survey: AI agents with human-level permissions often lack tracing and kill controls</a>
+
+</li></ul>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Regulation and policy</h2>
+
+
+<p style="margin:10px 0">Europe</p>
+
+
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:12px;"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Regulation</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Nature</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Reported date</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Sources</th></tr></thead><tbody><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">UK GDPR</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">enforcement</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Not stated</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">BleepingComputer</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">GDPR</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">enforcement</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Not stated</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr></tbody></table></div>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Other</h2>
+
+
+<ul style="padding-left:20px;margin:10px 0"><li style="margin:6px 0"><a href="https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Seagate survey: firms deleting old data to cut storage costs later find they needed it</a>
+</li><li style="margin:6px 0"><a href="https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Help Net Security roundup of CISO interviews on AI trust, vulnerability priorities and budgets</a>
+</li><li style="margin:6px 0"><a href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Armin Ronacher&#39;s year-end essay on agentic engineering and open source</a>
+</li><li style="margin:6px 0"><a href="https://simonwillison.net/2026/Dec/27/hn-51072289/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Commentary: coding agents lower tolerance for technical debt</a>
+</li><li style="margin:6px 0"><a href="https://simonwillison.net/2026/Dec/27/git-repos-static/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Developer hosts Git repos on a static site using Git&#39;s dumb HTTP protocol</a>
+</li></ul>
+
+
+</td></tr><tr><td style="padding:18px 20px;border-top:1px solid #cbd5e1;font-size:11px">SecDigest · Original-source links accompany each story. Relevance scores are analytical assessments. Case studies are anonymized; no client involvement is implied.</td></tr></table>
+</td></tr></table></body></html>

@@ -1,0 +1,1735 @@
+{
+  "kind": "daily",
+  "period": "2026-12-28",
+  "start": "2026-12-27T06:03:50.348721+00:00",
+  "end": "2026-12-28T06:03:50.348721+00:00",
+  "timezone": "Europe/Amsterdam",
+  "synthetic": false,
+  "items": [
+    {
+      "cluster_id": "38569d1f2dc8e07e280ab9b3",
+      "headline": "Vodafone confirms breach exposing banking details of under 25,000 UK customers",
+      "summary": "Vodafone confirmed a data breach affecting fewer than 25,000 UK customers. Exposed data may include personal information, bank account details and partial payment card data. The source does not describe how the breach happened.",
+      "category": "data_breach",
+      "importance": "critical",
+      "importance_rationale": "This is a breach at a major telecom operator, a target industry, in Europe. It exposed regulated financial data, but the number of affected customers is limited.",
+      "location_relevance": {
+        "US": 10,
+        "Europe": 100,
+        "MEA": 5,
+        "Other": 5
+      },
+      "countries_mentioned": [
+        "GB"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 95,
+        "private_banking": 15,
+        "investment_management": 5,
+        "government": 5,
+        "retail_banking": 35,
+        "global_it_services": 10,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 15,
+        "vuln_exposure_mgmt": 15,
+        "devsecops": 5,
+        "siem_detection": 30,
+        "iam_pam": 25,
+        "email_phishing": 40,
+        "data_protection_dlp": 85,
+        "ot_ics": 0,
+        "grc_audit": 55,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [
+        {
+          "key": "uk_gdpr",
+          "nature": "enforcement",
+          "effective_or_deadline_date": null
+        }
+      ],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "The attack vector has not been disclosed. In our assessment, follow-on phishing and fraud that impersonates Vodafone is likely.",
+      "related_case_studies": [
+        "security-at-telecom-scale"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "telecommunications",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Telecom operators should review who can access customer billing data. Affected customers and banks should watch for social engineering that uses the leaked banking details.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+          "source": "BleepingComputer",
+          "published": "2026-12-27T16:40:59+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "critical",
+      "model_importance_rationale": "This is a breach at a major telecom operator, a target industry, in Europe. It exposed regulated financial data, but the number of affected customers is limited.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 97.25,
+      "priority_breakdown": {
+        "importance": 60.0,
+        "location": 15.0,
+        "industry": 9.5,
+        "practice": 12.75,
+        "weighted_total": 97.25,
+        "severity_band": [
+          85,
+          100
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "6b6899539012a11970f6d81c",
+      "headline": "Public no-login RCE exploit chain for HaloPSA prompts Halo to take its hosted platform offline",
+      "summary": "A researcher published an exploit chain with working proof-of-concept code that lets attackers run code on HaloPSA servers without logging in. Halo took its whole hosted PSA platform offline in response. MSPs use HaloPSA for ticketing, billing and client work, which makes it a possible supply-chain risk.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "This is an unauthenticated RCE with a public PoC in MSP tooling. The source does not report in-the-wild exploitation.",
+      "location_relevance": {
+        "US": 80,
+        "Europe": 80,
+        "MEA": 70,
+        "Other": 70
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 40,
+        "private_banking": 40,
+        "investment_management": 40,
+        "government": 40,
+        "retail_banking": 40,
+        "global_it_services": 95,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 30,
+        "vuln_exposure_mgmt": 85,
+        "devsecops": 20,
+        "siem_detection": 50,
+        "iam_pam": 40,
+        "email_phishing": 5,
+        "data_protection_dlp": 30,
+        "ot_ics": 0,
+        "grc_audit": 30,
+        "security_automation": 20,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "HaloPSA"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "No detection rules were provided. In our assessment, teams should monitor self-hosted HaloPSA servers for unusual child processes and web requests.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Take self-hosted HaloPSA instances off the internet until they are patched. Review logs for signs of compromise, and ask your MSPs whether they are exposed.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+          "source": "The Hacker News",
+          "published": "2026-12-28T03:49:24+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "This is an unauthenticated RCE with a public PoC in MSP tooling. The source does not report in-the-wild exploitation.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [
+          "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+        ],
+        "critical_flaw": [],
+        "emergency_patch": [
+          "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+        ],
+        "public_poc": [
+          "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+        ],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 79.25,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 12.0,
+        "industry": 9.5,
+        "practice": 12.75,
+        "weighted_total": 79.25,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "7554ecbe47e372d1516c610c",
+      "headline": "Critical Apache ActiveMQ Classic flaw allows unauthenticated RCE when WebSocket connector is enabled",
+      "summary": "Apache disclosed a critical flaw in ActiveMQ Classic that allows code execution without login on any broker with a reachable WebSocket connector. Fixed releases 5.19.13 and 6.4.1 are available. Apache also issued 11 advisories for Airflow provider packages.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "This is a critical unauthenticated RCE in a widely deployed message broker. No exploitation has been reported.",
+      "location_relevance": {
+        "US": 85,
+        "Europe": 85,
+        "MEA": 85,
+        "Other": 85
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 45,
+        "telecommunications": 50,
+        "private_banking": 45,
+        "investment_management": 50,
+        "government": 45,
+        "retail_banking": 50,
+        "global_it_services": 60,
+        "logistics": 50,
+        "industrial_manufacturing": 45,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 20,
+        "vuln_exposure_mgmt": 90,
+        "devsecops": 30,
+        "siem_detection": 45,
+        "iam_pam": 5,
+        "email_phishing": 0,
+        "data_protection_dlp": 10,
+        "ot_ics": 5,
+        "grc_audit": 10,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Apache ActiveMQ Classic",
+        "Apache Airflow"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "In our assessment, teams should watch for unexpected processes spawned by the ActiveMQ Java process and for unusual WebSocket traffic.",
+      "related_case_studies": [
+        "continuous-vulnerability-management"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Upgrade to ActiveMQ 5.19.13 or 6.4.1. Until then, disable WebSocket connectors or restrict who can reach them.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+          "source": "The Hacker News",
+          "published": "2026-12-28T04:16:20+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "This is a critical unauthenticated RCE in a widely deployed message broker. No exploitation has been reported.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [
+          "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+        ],
+        "critical_flaw": [
+          "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+        ],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 77.25,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 12.75,
+        "industry": 6.0,
+        "practice": 13.5,
+        "weighted_total": 77.25,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "f3a6a4f5a1c8a7d8f4f8ad70",
+      "headline": "Rogers Communications reports breach of internet and TV customer data",
+      "summary": "Canadian telecom company Rogers Communications says attackers accessed an internal system that held customer information. Internet and TV customers are affected. The source does not say how many records were exposed or how the attackers got in.",
+      "category": "data_breach",
+      "importance": "high",
+      "importance_rationale": "This is a significant breach at a major carrier in a target industry. It is in Canada, which is outside the US, Europe and MEA, and the scale is undisclosed.",
+      "location_relevance": {
+        "US": 15,
+        "Europe": 5,
+        "MEA": 5,
+        "Other": 70
+      },
+      "countries_mentioned": [
+        "CA"
+      ],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 90,
+        "private_banking": 5,
+        "investment_management": 5,
+        "government": 5,
+        "retail_banking": 10,
+        "global_it_services": 10,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 20,
+        "vuln_exposure_mgmt": 15,
+        "devsecops": 5,
+        "siem_detection": 30,
+        "iam_pam": 30,
+        "email_phishing": 30,
+        "data_protection_dlp": 70,
+        "ot_ics": 0,
+        "grc_audit": 30,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "No TTPs were disclosed. As an assessment, monitoring for unusual access to customer data stores is the relevant control.",
+      "related_case_studies": [
+        "security-at-telecom-scale"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "telecommunications",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Telecoms should review access controls and monitoring on internal customer-data systems. Phishing that uses the leaked data to target customers is likely and should be expected.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+          "source": "BleepingComputer",
+          "published": "2026-12-27T15:37:46+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "This is a significant breach at a major carrier in a target industry. It is in Canada, which is outside the US, Europe and MEA, and the scale is undisclosed.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 75.0,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 10.5,
+        "industry": 9.0,
+        "practice": 10.5,
+        "weighted_total": 75.0,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "a7016433e97b5adcb89b71e2",
+      "headline": "Vim flaw lets crafted text files run commands despite strict modeline setting",
+      "summary": "Opening a crafted text file in a vulnerable version of terminal Vim can run OS commands with the privileges of the user who opened it. The strict modeline setting does not block it. The flaw is CVE-2026-160591, rated 8.5, and patch 9.2.1608 fixes it.",
+      "category": "vulnerability",
+      "importance": "high",
+      "importance_rationale": "This is a high-severity code execution flaw in a widely used editor, and a vendor patch is available. No exploitation has been reported.",
+      "location_relevance": {
+        "US": 80,
+        "Europe": 80,
+        "MEA": 80,
+        "Other": 80
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 45,
+        "private_banking": 40,
+        "investment_management": 40,
+        "government": 40,
+        "retail_banking": 40,
+        "global_it_services": 55,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 10,
+        "vuln_exposure_mgmt": 80,
+        "devsecops": 50,
+        "siem_detection": 30,
+        "iam_pam": 5,
+        "email_phishing": 20,
+        "data_protection_dlp": 5,
+        "ot_ics": 5,
+        "grc_audit": 10,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Vim"
+      ],
+      "cves": [
+        "CVE-2026-160591"
+      ],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "In our assessment, process-lineage detection for shells spawned by vim would help catch exploitation.",
+      "related_case_studies": [
+        "continuous-vulnerability-management"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Update Vim to patch 9.2.1608 or later on servers and developer workstations. Until then, consider disabling modelines.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+          "source": "The Hacker News",
+          "published": "2026-12-28T03:04:29+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "high",
+      "model_importance_rationale": "This is a high-severity code execution flaw in a widely used editor, and a vendor patch is available. No exploitation has been reported.",
+      "watch_tech": [],
+      "cve_details": {
+        "CVE-2026-160591": {
+          "kev": null,
+          "epss": null,
+          "cvss": null
+        }
+      },
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 74.5,
+      "priority_breakdown": {
+        "importance": 45.0,
+        "location": 12.0,
+        "industry": 5.5,
+        "practice": 12.0,
+        "weighted_total": 74.5,
+        "severity_band": [
+          65,
+          84.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "c9236509423e6aa4a46ed062",
+      "headline": "Mistral AI reports intrusion into some Vibe sandboxes; exposure of customer code and secrets unresolved",
+      "summary": "Mistral AI told affected customers that an unidentified intruder accessed a limited number of Vibe sandboxes in early November. Depending on the task, those sandboxes may have held source code from GitHub repositories, uploaded files and secrets. It remains unclear whether that data was actually exposed.",
+      "category": "data_breach",
+      "importance": "medium",
+      "importance_rationale": "The breach hit a limited number of sandboxes at an AI vendor, and it is not yet clear what data was exposed. It could have downstream impact if customer secrets were compromised.",
+      "location_relevance": {
+        "US": 50,
+        "Europe": 70,
+        "MEA": 40,
+        "Other": 40
+      },
+      "countries_mentioned": [
+        "FR"
+      ],
+      "industry_relevance": {
+        "energy_services": 30,
+        "telecommunications": 30,
+        "private_banking": 30,
+        "investment_management": 30,
+        "government": 30,
+        "retail_banking": 30,
+        "global_it_services": 55,
+        "logistics": 30,
+        "industrial_manufacturing": 30,
+        "automotive": 30
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 50,
+        "vuln_exposure_mgmt": 15,
+        "devsecops": 70,
+        "siem_detection": 25,
+        "iam_pam": 55,
+        "email_phishing": 0,
+        "data_protection_dlp": 60,
+        "ot_ics": 0,
+        "grc_audit": 35,
+        "security_automation": 10,
+        "ai_governance": 85
+      },
+      "affected_technologies": [
+        "Mistral Vibe",
+        "GitHub"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [
+        {
+          "key": "gdpr",
+          "nature": "enforcement",
+          "effective_or_deadline_date": null
+        }
+      ],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "In our assessment, customers should check GitHub audit logs and token usage for anomalies since November.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Europe",
+        "rationale": ""
+      },
+      "recommended_action": "Vibe customers should rotate any secrets and tokens used in sandboxes and review repository access. AI coding-agent data flows should go through their AI governance process.",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+          "source": "The Hacker News",
+          "published": "2026-12-28T04:34:56+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "The breach hit a limited number of sandboxes at an AI vendor, and it is not yet clear what data was exposed. It could have downstream impact if customer secrets were compromised.",
+      "watch_tech": [
+        {
+          "name": "GitHub",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "devops_appsec"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 55.75,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 10.5,
+        "industry": 5.5,
+        "practice": 12.75,
+        "weighted_total": 55.75,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "bebef230bc11398a91a590df",
+      "headline": "Rogers reports second data breach of 2026, affecting internet and TV customer data",
+      "summary": "Canadian telecom company Rogers says attackers got into an internal system that holds data on some internet and TV customers in three provinces. It is the company's second disclosed breach of 2026. The source does not give the number of people affected or how the attackers got in.",
+      "category": "data_breach",
+      "importance": "medium",
+      "importance_rationale": "A breach at a large telecom company, but it is in Canada, which falls outside the US, Europe and MEA target regions, and its scale is not disclosed.",
+      "location_relevance": {
+        "US": 15,
+        "Europe": 5,
+        "MEA": 5,
+        "Other": 70
+      },
+      "countries_mentioned": [
+        "CA"
+      ],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 90,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 5,
+        "retail_banking": 5,
+        "global_it_services": 10,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 15,
+        "vuln_exposure_mgmt": 15,
+        "devsecops": 5,
+        "siem_detection": 25,
+        "iam_pam": 25,
+        "email_phishing": 15,
+        "data_protection_dlp": 60,
+        "ot_ics": 0,
+        "grc_audit": 30,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: watch for unusual access to customer data stores and for bulk data exports. The attack method has not been disclosed.",
+      "related_case_studies": [
+        "security-at-telecom-scale"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "major_incident_wave",
+        "sector": "telecommunications",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Telecom operators should review access controls and monitoring on systems that hold customer data. Affected customers should watch for phishing that uses their leaked details.",
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+          "source": "SecurityWeek",
+          "published": "2026-12-28T05:41:08+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "A breach at a large telecom company, but it is in Canada, which falls outside the US, Europe and MEA target regions, and its scale is not disclosed.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 55.5,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 10.5,
+        "industry": 9.0,
+        "practice": 9.0,
+        "weighted_total": 55.5,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "a92b9aedac3d6773f6b35079",
+      "headline": "Wireshark 5.0.1 fixes 17 vulnerabilities and 8 bugs",
+      "summary": "Wireshark 5.0.1 is out and fixes 17 vulnerabilities and 8 bugs. The source does not list CVEs or severity, and it does not report any exploitation. Wireshark is used widely by network and security analysts.",
+      "category": "vulnerability",
+      "importance": "medium",
+      "importance_rationale": "This is a notable security release for a widely used analysis tool. No exploitation or severity details were reported.",
+      "location_relevance": {
+        "US": 70,
+        "Europe": 70,
+        "MEA": 70,
+        "Other": 70
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 40,
+        "telecommunications": 50,
+        "private_banking": 40,
+        "investment_management": 40,
+        "government": 40,
+        "retail_banking": 40,
+        "global_it_services": 50,
+        "logistics": 40,
+        "industrial_manufacturing": 40,
+        "automotive": 40
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 70,
+        "devsecops": 5,
+        "siem_detection": 40,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 5,
+        "ot_ics": 15,
+        "grc_audit": 5,
+        "security_automation": 10,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Wireshark"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "This looks like a patch-management task, not a detection one. Untrusted capture files are the likely way these flaws would be triggered.",
+      "related_case_studies": [
+        "continuous-vulnerability-management"
+      ],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Update analyst workstations to Wireshark 5.0.1. Avoid opening untrusted capture files until they are patched.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://isc.sans.edu/diary/rss/33656",
+          "source": "SANS ISC",
+          "published": "2026-12-27T09:37:43+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "medium",
+      "model_importance_rationale": "This is a notable security release for a widely used analysis tool. No exploitation or severity details were reported.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 53.0,
+      "priority_breakdown": {
+        "importance": 27.0,
+        "location": 10.5,
+        "industry": 5.0,
+        "practice": 10.5,
+        "weighted_total": 53.0,
+        "severity_band": [
+          35,
+          64.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "7643e4c1ac6989c00e565355",
+      "headline": "Ory survey: AI agents with human-level permissions often lack tracing and kill controls",
+      "summary": "A survey by identity company Ory found that 51% of organisations giving AI agents human-level or broader permissions lack at least one of five controls for tracing and stopping those agents. Organisations whose agents hold narrower permissions reported such gaps less than half as often.",
+      "category": "research",
+      "importance": "low",
+      "importance_rationale": "A vendor survey about governance gaps, with no incident or vulnerability.",
+      "location_relevance": {
+        "US": 35,
+        "Europe": 35,
+        "MEA": 30,
+        "Other": 30
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 20,
+        "telecommunications": 20,
+        "private_banking": 20,
+        "investment_management": 20,
+        "government": 20,
+        "retail_banking": 20,
+        "global_it_services": 30,
+        "logistics": 20,
+        "industrial_manufacturing": 20,
+        "automotive": 20
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 30,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 10,
+        "siem_detection": 20,
+        "iam_pam": 60,
+        "email_phishing": 0,
+        "data_protection_dlp": 15,
+        "ot_ics": 0,
+        "grc_audit": 25,
+        "security_automation": 10,
+        "ai_governance": 70
+      },
+      "affected_technologies": [
+        "AI agent frameworks"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Assessment: make sure agent identities and their actions are logged and can be traced in the SIEM.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "List every AI agent identity, limit each to the permissions it actually needs, and make sure agent activity can be audited and quickly revoked.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+          "source": "Help Net Security",
+          "published": "2026-12-28T06:00:46+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "A vendor survey about governance gaps, with no incident or vulnerability.",
+      "watch_tech": [
+        {
+          "name": "AI agent frameworks",
+          "aliases": [],
+          "cross_industry": false,
+          "vendor": "ai"
+        }
+      ],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 27.75,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 5.25,
+        "industry": 3.0,
+        "practice": 10.5,
+        "weighted_total": 27.75,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": true
+    },
+    {
+      "cluster_id": "3e9b75d72a58930e58807953",
+      "headline": "Seagate survey: firms deleting old data to cut storage costs later find they needed it",
+      "summary": "A Seagate survey of technology leaders found that some organisations deleted old data to save on storage and later needed it. Some had to redo work or ended up paying unexpected costs. The piece looks at data retention decisions as AI workloads change, and it does not describe a security incident.",
+      "category": "research",
+      "importance": "low",
+      "importance_rationale": "A vendor survey about storage and data retention. There is no threat, vulnerability or incident.",
+      "location_relevance": {
+        "US": 25,
+        "Europe": 25,
+        "MEA": 20,
+        "Other": 20
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 10,
+        "telecommunications": 10,
+        "private_banking": 10,
+        "investment_management": 10,
+        "government": 10,
+        "retail_banking": 10,
+        "global_it_services": 15,
+        "logistics": 10,
+        "industrial_manufacturing": 10,
+        "automotive": 10
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 0,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 35,
+        "ot_ics": 0,
+        "grc_audit": 30,
+        "security_automation": 0,
+        "ai_governance": 25
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable. The article describes no threat activity.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "Check that data retention policies weigh legal, security and future business needs before data is deleted.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
+          "source": "Help Net Security",
+          "published": "2026-12-28T05:00:31+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "A vendor survey about storage and data retention. There is no threat, vulnerability or incident.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 19.5,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 3.75,
+        "industry": 1.5,
+        "practice": 5.25,
+        "weighted_total": 19.5,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "c74f296eb4304f44f349285e",
+      "headline": "Help Net Security roundup of CISO interviews on AI trust, vulnerability priorities and budgets",
+      "summary": "This is a recap of interviews with CISOs from several industries, including U.S. Bank. Topics include the growing security leadership role, AI governance, which vulnerabilities to fix first, industrial security and how to allocate budgets.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "A recap of opinion interviews with no specific threat or incident.",
+      "location_relevance": {
+        "US": 25,
+        "Europe": 20,
+        "MEA": 15,
+        "Other": 15
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 10,
+        "telecommunications": 10,
+        "private_banking": 10,
+        "investment_management": 10,
+        "government": 10,
+        "retail_banking": 20,
+        "global_it_services": 10,
+        "logistics": 10,
+        "industrial_manufacturing": 15,
+        "automotive": 10
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 5,
+        "vuln_exposure_mgmt": 25,
+        "devsecops": 5,
+        "siem_detection": 15,
+        "iam_pam": 5,
+        "email_phishing": 0,
+        "data_protection_dlp": 5,
+        "ot_ics": 15,
+        "grc_audit": 25,
+        "security_automation": 15,
+        "ai_governance": 25
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action needed. Optional reading for strategic planning.",
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+          "source": "Help Net Security",
+          "published": "2026-12-28T05:30:31+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "A recap of opinion interviews with no specific threat or incident.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 18.5,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 3.75,
+        "industry": 2.0,
+        "practice": 3.75,
+        "weighted_total": 18.5,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "0a8fe079a7b55dc6bffacd89",
+      "headline": "Armin Ronacher's year-end essay on agentic engineering and open source",
+      "summary": "This is a commentary on Armin Ronacher's year-end essay about agentic engineering. It covers how LLMs may affect open-source communities and work. It contains no security incident or vulnerability.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "This is an opinion piece.",
+      "location_relevance": {
+        "US": 10,
+        "Europe": 10,
+        "MEA": 10,
+        "Other": 10
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 0,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 0,
+        "retail_banking": 0,
+        "global_it_services": 15,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 10,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 0,
+        "ai_governance": 25
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action needed.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+          "source": "Simon Willison (prompt injection)",
+          "published": "2026-12-27T11:54:04+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is an opinion piece.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 15.75,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 1.5,
+        "industry": 1.5,
+        "practice": 3.75,
+        "weighted_total": 15.75,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "447b87e5e785ae3e965bd87c",
+      "headline": "Commentary: coding agents lower tolerance for technical debt",
+      "summary": "This is an opinion comment on a Hacker News interview. The author says coding agents make refactoring cheap enough that technical debt is less acceptable. It reports no security incident.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "This is an opinion piece.",
+      "location_relevance": {
+        "US": 10,
+        "Europe": 10,
+        "MEA": 10,
+        "Other": 10
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 5,
+        "telecommunications": 5,
+        "private_banking": 5,
+        "investment_management": 5,
+        "government": 5,
+        "retail_banking": 5,
+        "global_it_services": 15,
+        "logistics": 5,
+        "industrial_manufacturing": 5,
+        "automotive": 5
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 20,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 0,
+        "ai_governance": 20
+      },
+      "affected_technologies": [],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action needed.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+          "source": "Simon Willison (prompt injection)",
+          "published": "2026-12-27T10:05:56+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is an opinion piece.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 15.0,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 1.5,
+        "industry": 1.5,
+        "practice": 3.0,
+        "weighted_total": 15.0,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    },
+    {
+      "cluster_id": "58cf9baac8631fedf2982851",
+      "headline": "Developer hosts Git repos on a static site using Git's dumb HTTP protocol",
+      "summary": "A developer moved public projects off GitHub to self-hosted static hosting. The setup uses Git's dumb HTTP protocol to serve read-only repositories. It has no security impact.",
+      "category": "other",
+      "importance": "low",
+      "importance_rationale": "This is a general technical post with no security event.",
+      "location_relevance": {
+        "US": 5,
+        "Europe": 5,
+        "MEA": 5,
+        "Other": 5
+      },
+      "countries_mentioned": [],
+      "industry_relevance": {
+        "energy_services": 0,
+        "telecommunications": 0,
+        "private_banking": 0,
+        "investment_management": 0,
+        "government": 0,
+        "retail_banking": 0,
+        "global_it_services": 5,
+        "logistics": 0,
+        "industrial_manufacturing": 0,
+        "automotive": 0
+      },
+      "practice_area_relevance": {
+        "zero_trust_cloud": 0,
+        "vuln_exposure_mgmt": 0,
+        "devsecops": 10,
+        "siem_detection": 0,
+        "iam_pam": 0,
+        "email_phishing": 0,
+        "data_protection_dlp": 0,
+        "ot_ics": 0,
+        "grc_audit": 0,
+        "security_automation": 0,
+        "ai_governance": 0
+      },
+      "affected_technologies": [
+        "Git"
+      ],
+      "cves": [],
+      "threat_actors": [],
+      "regulations": [],
+      "attack_techniques": [],
+      "detection_refs": [],
+      "detection_coverage_note": "Not applicable.",
+      "related_case_studies": [],
+      "business_signal": {
+        "present": false,
+        "type": "technology_shift",
+        "sector": "global_it_services",
+        "region": "Other",
+        "rationale": ""
+      },
+      "recommended_action": "No action needed.",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+          "source": "Simon Willison (prompt injection)",
+          "published": "2026-12-27T12:25:25+00:00",
+          "date_inferred": false
+        }
+      ],
+      "overrides": [],
+      "model_importance": "low",
+      "model_importance_rationale": "This is a general technical post with no security event.",
+      "watch_tech": [],
+      "cve_details": {},
+      "risk_evidence": {
+        "exploitation_reported": [],
+        "rce": [],
+        "critical_flaw": [],
+        "emergency_patch": [],
+        "public_poc": [],
+        "supply_chain_compromise": [],
+        "certificate_compromise": [],
+        "worldwide": []
+      },
+      "exposure_scope": "Source-specific or unestablished",
+      "independent_sources_24h": 1,
+      "priority": 11.75,
+      "priority_breakdown": {
+        "importance": 9.0,
+        "location": 0.75,
+        "industry": 0.5,
+        "practice": 1.5,
+        "weighted_total": 11.75,
+        "severity_band": [
+          0,
+          34.99
+        ]
+      },
+      "included": false
+    }
+  ],
+  "counts": {
+    "critical": 1,
+    "high": 4,
+    "medium": 3,
+    "low": 6
+  },
+  "unclassified": 0,
+  "duplicates_removed": 0,
+  "new_kev": [],
+  "watch_hits": 2,
+  "watch": {
+    "devops_appsec": [
+      {
+        "technology": "GitHub",
+        "headline": "Mistral AI reports intrusion into some Vibe sandboxes; exposure of customer code and secrets unresolved",
+        "cluster_id": "c9236509423e6aa4a46ed062"
+      }
+    ],
+    "ai": [
+      {
+        "technology": "AI agent frameworks",
+        "headline": "Ory survey: AI agents with human-level permissions often lack tracing and kill controls",
+        "cluster_id": "7643e4c1ac6989c00e565355"
+      }
+    ]
+  },
+  "regulations": {
+    "Europe": [
+      {
+        "key": "uk_gdpr",
+        "nature": "enforcement",
+        "effective_or_deadline_date": null,
+        "name": "UK GDPR",
+        "headline": "Vodafone confirms breach exposing banking details of under 25,000 UK customers",
+        "sources": [
+          {
+            "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+            "source": "BleepingComputer",
+            "published": "2026-12-27T16:40:59+00:00",
+            "date_inferred": false
+          }
+        ]
+      },
+      {
+        "key": "gdpr",
+        "nature": "enforcement",
+        "effective_or_deadline_date": null,
+        "name": "GDPR",
+        "headline": "Mistral AI reports intrusion into some Vibe sandboxes; exposure of customer code and secrets unresolved",
+        "sources": [
+          {
+            "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+            "source": "The Hacker News",
+            "published": "2026-12-28T04:34:56+00:00",
+            "date_inferred": false
+          }
+        ]
+      }
+    ]
+  },
+  "other_count": 5,
+  "source_health": {
+    "at": "2026-12-28T06:03:50.348721+00:00",
+    "enabled": 41,
+    "failures": 3,
+    "new": 15,
+    "updated": 0,
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "ok": true,
+        "new": 4
+      },
+      {
+        "name": "BleepingComputer",
+        "ok": true,
+        "new": 2
+      },
+      {
+        "name": "Ars Technica Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Help Net Security",
+        "ok": true,
+        "new": 3
+      },
+      {
+        "name": "SecurityWeek",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "Dark Reading",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Infosecurity Magazine",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Cybersecurity Dive",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "KrebsOnSecurity",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "The Record",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CyberScoop",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Schneier on Security",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Microsoft Security Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Unit 42",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Cisco Talos",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CISA OT Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 237,
+        "failed": 0
+      },
+      {
+        "name": "Claroty Team82",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "OWASP GenAI Security Project",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Simon Willison (prompt injection)",
+        "ok": true,
+        "new": 4
+      },
+      {
+        "name": "Socket.dev Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "SANS ISC",
+        "ok": true,
+        "new": 1
+      },
+      {
+        "name": "CISA IT Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 55,
+        "failed": 0
+      },
+      {
+        "name": "CISA Vulnerability Advisories",
+        "ok": true,
+        "new": 0,
+        "updated": 0,
+        "unchanged": 6,
+        "failed": 0
+      },
+      {
+        "name": "MSRC Update Guide",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CERT-EU Security Advisories",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "CERT-EU Threat Intelligence",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Security.NL",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Contagio",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GitHub Security Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Google Project Zero",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GreyNoise Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "GreyNoise Labs",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Metasploit Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Qualys Vulnerabilities and Threat Research",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "ReversingLabs Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Qualys ThreatPROTECT",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Seebug Vulnerabilities",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "Censys Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Shodan Blog",
+        "ok": true,
+        "new": 0
+      },
+      {
+        "name": "Amazon Linux Security Center",
+        "ok": false,
+        "new": 0,
+        "error": "ValueError"
+      },
+      {
+        "name": "Anthropic Research",
+        "ok": false,
+        "new": 0,
+        "entries": 24,
+        "invalid": 2,
+        "future": 0,
+        "ignored": 0,
+        "error": "Invalid publisher index entries; valid entries retained"
+      }
+    ]
+  },
+  "enrichment_warnings": [],
+  "kev_provenance": {
+    "released": "2026-12-23T17:48:01.474500+00:00",
+    "version": "2026.12.23",
+    "count": 1867,
+    "source": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "checked": "2026-12-28T06:03:50.348721+00:00"
+  },
+  "coverage_notes": [
+    "CISA coverage includes KEV and structured IT, OT and vulnerability advisories. GovDelivery email announcements are not collected; broader CISA announcements may be absent.",
+    "Threat-intelligence additions use public publisher feeds and EPSS. Vendor research feeds do not provide full commercial database coverage. Contagio and GreyNoise Labs had no entries inside retention, and Seebug RSS was empty at verification on 2026-10-18."
+  ],
+  "cases": {
+    "security-at-telecom-scale": [
+      "38569d1f2dc8e07e280ab9b3",
+      "f3a6a4f5a1c8a7d8f4f8ad70",
+      "bebef230bc11398a91a590df"
+    ],
+    "continuous-vulnerability-management": [
+      "7554ecbe47e372d1516c610c",
+      "a7016433e97b5adcb89b71e2",
+      "a92b9aedac3d6773f6b35079"
+    ]
+  }
+}
