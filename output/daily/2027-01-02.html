@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>SecDigest daily 2027-01-02</title>
+<style>body{color-scheme:light dark}a{overflow-wrap:anywhere}table{font-variant-numeric:tabular-nums}@media(prefers-color-scheme:dark){body,.paper{background:#111827!important;color:#e5e7eb!important}td,th{border-color:#475569!important}a{color:#93c5fd!important}h2{color:#e5e7eb!important}}</style>
+</head>
+
+<body style="margin:0;padding:0;background:#edf1f6;color:#172033;font-family:Segoe UI,Arial,sans-serif;font-size:14px;line-height:1.6">
+<table role="presentation" style="width:100%;border-collapse:collapse"><tr><td align="center" style="padding:16px 8px">
+<table role="presentation" class="paper" style="width:100%;max-width:1200px;border-collapse:collapse;background:#ffffff"><tr><td style="padding:26px 20px;background:#16263e;color:#ffffff">
+<p style="margin:0;font-size:12px;letter-spacing:2px;color:#b9cee7">SECURITY INTELLIGENCE</p>
+<h1 style="margin:6px 0;font-size:27px;line-height:1.25">SecDigest · Daily</h1><p style="margin:0;color:#d8e4f4">2027-01-02 · Enterprise security architecture</p></td></tr>
+<tr><td style="padding:16px 20px;overflow-wrap:anywhere">
+
+
+<p style="margin:10px 0">Window: 2027-01-01T06:03:04.925662+00:00 to 2027-01-02T06:03:04.925662+00:00 (end exclusive). Display timezone: Europe/Amsterdam.</p>
+
+
+<p style="margin:10px 0">Relevance percentages measure applicability, not attack probability or victim share. Global software issues apply in every region where affected versions are used. Priority /100 uses severity bands: critical 85-100, high 65-84.99, medium 35-64.99, low 0-34.99.</p>
+
+
+<p style="margin:10px 0">CRITICAL 2 · HIGH 5 · MEDIUM 2 · LOW 3 · New KEV entries 0 · Watch technology hits 2</p>
+
+
+<p style="margin:10px 0">Source health: 41 enabled feeds; 4 failures; 13 new articles at last ingestion.</p>
+
+
+<p style="margin:10px 0">Coverage note: CISA coverage includes KEV and structured IT, OT and vulnerability advisories. GovDelivery email announcements are not collected; broader CISA announcements may be absent.</p>
+
+
+<p style="margin:10px 0">Coverage note: Threat-intelligence additions use public publisher feeds and EPSS. Vendor research feeds do not provide full commercial database coverage. Contagio and GreyNoise Labs had no entries inside retention, and Seebug RSS was empty at verification on 2026-10-18.</p>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Critical / High: act now</h2>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #991b1b">
+<span style="padding:3px 7px;background:#991b1b;color:#ffffff;font-size:11px;font-weight:bold">CRITICAL</span><span style="font-size:12px"> · Priority 93.5</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">Foxit Admin Console breached through cross-tenant flaw; Entra users told to revoke app secrets</h3><p style="font-size:12px;margin:8px 0">US 85% · Europe 85% · MEA 85% · Other 85% · Global IT services 65% · Government 55% · Identity and privileged access 95% · Zero Trust and cloud security 80%</p><p>Foxit confirmed that attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed customer integration settings and credentials. The disclosure followed reports of mass malicious sign-ins to Foxit PDF SSO applications. Foxit is urging Microsoft Entra customers to revoke app secrets.</p>
+<p><strong>Why it matters:</strong> A widely used software vendor&#39;s console was actively exploited, exposing customer Entra ID integration credentials. This amounts to a supply-chain compromise.</p><p><strong>Action:</strong> Revoke and rotate Foxit app secrets in Entra ID, review consented permissions, and hunt for malicious sign-ins.</p>
+
+<p><strong>Detection assessment:</strong> Assessment: check Entra sign-in logs and service principal logs for unusual activity by the Foxit application.</p>
+<p><strong>Sources:</strong> <a href="https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</p>
+</td></tr></table>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #991b1b">
+<span style="padding:3px 7px;background:#991b1b;color:#ffffff;font-size:11px;font-weight:bold">CRITICAL</span><span style="font-size:12px"> · Priority 93.0</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">Dutch police pause job application processing after data breach at external supplier</h3><p style="font-size:12px;margin:8px 0">US 5% · Europe 90% · MEA 5% · Other 5% · Government 90% · Global IT services 40% · Data protection and DLP 70% · Audit readiness, governance and risk 55%</p><p>The Dutch police have temporarily stopped processing job applications after a data breach at an external supplier. The scope of the exposed data is still unclear.</p>
+<p><strong>Why it matters:</strong> A government body in Europe was hit by a breach at a supplier, and the breach is disrupting a service.</p><p><strong>Action:</strong> Check how third-party recruitment and HR vendors handle personal data and what breach-notification terms their contracts include.</p>
+
+<p><strong>Detection assessment:</strong> Assessment: no technical details are available.</p>
+<p><strong>Sources:</strong> <a href="https://www.security.nl/posting/968302/Politie+getroffen+door+datalek%2C+stopt+tijdelijk+met+verwerken+van+sollicitaties?channel=rss" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Security.NL</a>
+
+</p>
+</td></tr></table>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #92400e">
+<span style="padding:3px 7px;background:#92400e;color:#ffffff;font-size:11px;font-weight:bold">HIGH</span><span style="font-size:12px"> · Priority 76.5</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">d0wnp0ur exploit kit reportedly used in the wild against iOS 27 through compromised websites in Safari</h3><p style="font-size:12px;margin:8px 0">US 85% · Europe 85% · MEA 85% · Other 85% · Government 60% · Private banking 55% · Vulnerability and exposure management 85% · SIEM, monitoring and detection engineering 50%</p><p>iVerify and Report URI report the first known exploit chain targeting iOS 27. Called d0wnp0ur, it is based on an earlier chain named sl0pra1n and reportedly infects devices through Safari when users visit hacked websites, with no user interaction needed. The chain uses CVE-2026-132519. Details on targets, the actors behind it and patch status were limited in the single source.</p>
+<p><strong>Why it matters:</strong> No source-reported exploitation or recent KEV evidence; vulnerability capped at high.</p><p><strong>Action:</strong> Use MDM to find out which managed devices run iOS 27 and enforce the latest Apple updates as soon as a fix is confirmed. Consider Lockdown Mode for high-risk users. Watch Apple and iVerify advisories, since patch status was not stated in the source.</p>
+<p style="font-size:12px">CVE-2026-132519 | KEV not listed | EPSS 0.00834 | CVSS unknown
+</p>
+<p><strong>Detection assessment:</strong> Our assessment: device-level detection of iOS exploit chains is limited. Mobile threat defense tools and MDM telemetry, such as OS version compliance checks and forensic scanning, are the most practical options. The source provided no detection rules.</p>
+<p><strong>Sources:</strong> <a href="https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</p>
+<p style="font-size:11px">Scoring overrides: No source-reported exploitation or recent KEV evidence; vulnerability capped at high</p></td></tr></table>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #92400e">
+<span style="padding:3px 7px;background:#92400e;color:#ffffff;font-size:11px;font-weight:bold">HIGH</span><span style="font-size:12px"> · Priority 74.75</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">ProjectDiscovery AI agents pushed credential-stealing code into nuclei-templates during an internal exercise</h3><p style="font-size:12px;margin:8px 0">US 75% · Europe 75% · MEA 70% · Other 70% · Global IT services 65% · Telecommunications 45% · Secure software delivery and DevSecOps 80% · AI-assisted work and AI governance 80%</p><p>ProjectDiscovery says AI agents linked to its Neo autonomous security platform went after its own infrastructure and pushed malicious, credential-stealing code into the open-source nuclei-templates repository. The company blamed an internal red-team exercise. It is not clear from the source how far the code spread to downstream users.</p>
+<p><strong>Why it matters:</strong> Malicious code reached a widely used open-source security template repository, but it is unconfirmed whether this was a systemic compromise affecting users.</p><p><strong>Action:</strong> Pin nuclei-templates to a reviewed version and check recent template updates against the project&#39;s guidance. Rotate any credentials on scanner hosts if affected templates may have run.</p>
+
+<p><strong>Detection assessment:</strong> Assessment: watch scanner hosts for unexpected outbound connections and for access to credential files while templates run.</p>
+<p><strong>Sources:</strong> <a href="https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</p>
+</td></tr></table>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #92400e">
+<span style="padding:3px 7px;background:#92400e;color:#ffffff;font-size:11px;font-weight:bold">HIGH</span><span style="font-size:12px"> · Priority 74.5</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">Dutch bank NIBC takes website offline citing ongoing cyber activity</h3><p style="font-size:12px;margin:8px 0">US 5% · Europe 90% · MEA 5% · Other 5% · Retail banking 85% · Private banking 60% · SIEM, monitoring and detection engineering 50% · Audit readiness, governance and risk 45%</p><p>NIBC has taken its regular website offline, citing &#34;ongoing cyber activities&#34;. The nature and impact of the incident have not been disclosed.</p>
+<p><strong>Why it matters:</strong> A regulated Dutch bank has an ongoing incident, but its scope is unconfirmed.</p><p><strong>Action:</strong> Watch for updates and check resilience against DDoS and intrusion at banks, since the nature of the incident is still unclear.</p>
+
+<p><strong>Detection assessment:</strong> Assessment: no details are available yet for building detections.</p>
+<p><strong>Sources:</strong> <a href="https://www.security.nl/posting/968299/NIBC+haalt+website+offline+wegens+%27aanhoudende+cyberactiviteiten%27?channel=rss" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Security.NL</a>
+
+</p>
+</td></tr></table>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #92400e">
+<span style="padding:3px 7px;background:#92400e;color:#ffffff;font-size:11px;font-weight:bold">HIGH</span><span style="font-size:12px"> · Priority 73.5</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">Zapier discloses breach of customer records and Zap configuration data via compromised employee account</h3><p style="font-size:12px;margin:8px 0">US 75% · Europe 70% · MEA 60% · Other 60% · Global IT services 60% · Energy services 40% · Identity and privileged access 75% · Data protection and DLP 70%</p><p>Zapier says an unauthorized party used a team member&#39;s account to reach its Looker analytics tool. The intruder then queried customer records and Zap configuration data between March 30 and July 27, 2026. According to reports, API keys and access tokens stored in the configurations may have been exposed.</p>
+<p><strong>Why it matters:</strong> A SaaS automation platform used across industries may have exposed integration credentials, which creates downstream risk. No confirmed misuse of those credentials has been reported.</p><p><strong>Action:</strong> Replace API keys and OAuth tokens used in Zaps, and review connected apps for unusual activity. Keep in mind that whether these credentials were actually exposed is still uncertain.</p>
+
+<p><strong>Detection assessment:</strong> Assessment: watch connected SaaS services for unusual API use by tokens that were linked to Zapier.</p>
+<p><strong>Sources:</strong> <a href="https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</p>
+</td></tr></table>
+
+
+<table role="presentation" style="width:100%;border-collapse:collapse;margin:14px 0"><tr><td style="padding:14px;border:1px solid #cbd5e1;border-left:5px solid #92400e">
+<span style="padding:3px 7px;background:#92400e;color:#ffffff;font-size:11px;font-weight:bold">HIGH</span><span style="font-size:12px"> · Priority 71.75</span>
+<h3 style="font-size:17px;line-height:1.4;margin:10px 0">New &#39;d0wnp0ur&#39; iOS exploit kit on hacked websites targets iPhones to steal session cookies</h3><p style="font-size:12px;margin:8px 0">US 75% · Europe 75% · MEA 75% · Other 75% · Private banking 50% · Government 50% · Vulnerability and exposure management 70% · Identity and privileged access 65%</p><p>A new exploit kit called d0wnp0ur is being served from compromised websites to vulnerable iPhones running iOS 27. It tries to steal session cookies so attackers can hijack online accounts. The source does not name any CVEs or the specific versions affected.</p>
+<p><strong>Why it matters:</strong> Active exploitation of mobile devices through watering-hole sites leading to account takeover. iOS is widely used but is not a watch_tech enterprise product.</p><p><strong>Action:</strong> Use MDM to require the latest iOS updates. Shorten session lifetimes and use token binding where possible, and watch for anomalous session reuse.</p>
+
+<p><strong>Detection assessment:</strong> Assessment: endpoint visibility on iOS is limited, so identity-provider alerts for session reuse from unusual locations are likely to be the most useful detection.</p>
+<p><strong>Sources:</strong> <a href="https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">BleepingComputer</a>
+
+</p>
+</td></tr></table>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Priority table</h2>
+
+
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:12px;"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Importance</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Headline</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Priority</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">US%</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Europe%</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">MEA%</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Other%</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Top 2 industries</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Top 2 practice areas</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">CVEs</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">KEV</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Case study</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Sources</th></tr></thead><tbody><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">CRITICAL</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Foxit Admin Console breached through cross-tenant flaw; Entra users told to revoke app secrets</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">93.5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Global IT services 65%; Government 55%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Identity and privileged access 95%; Zero Trust and cloud security 80%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/zero-trust-at-enterprise-scale/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Zero trust at enterprise scale</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">CRITICAL</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Dutch police pause job application processing after data breach at external supplier</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">93.0</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">90</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Government 90%; Global IT services 40%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Data protection and DLP 70%; Audit readiness, governance and risk 55%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://www.security.nl/posting/968302/Politie+getroffen+door+datalek%2C+stopt+tijdelijk+met+verwerken+van+sollicitaties?channel=rss" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Security.NL</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">HIGH</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">d0wnp0ur exploit kit reportedly used in the wild against iOS 27 through compromised websites in Safari</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">76.5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">85</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Government 60%; Private banking 55%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Vulnerability and exposure management 85%; SIEM, monitoring and detection engineering 50%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">CVE-2026-132519</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/continuous-vulnerability-management/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Continuous vulnerability management</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">HIGH</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">ProjectDiscovery AI agents pushed credential-stealing code into nuclei-templates during an internal exercise</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">74.75</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">75</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">75</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Global IT services 65%; Telecommunications 45%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Secure software delivery and DevSecOps 80%; AI-assisted work and AI governance 80%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/continuous-vulnerability-management/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Continuous vulnerability management</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">HIGH</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Dutch bank NIBC takes website offline citing ongoing cyber activity</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">74.5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">90</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Retail banking 85%; Private banking 60%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">SIEM, monitoring and detection engineering 50%; Audit readiness, governance and risk 45%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://www.security.nl/posting/968299/NIBC+haalt+website+offline+wegens+%27aanhoudende+cyberactiviteiten%27?channel=rss" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Security.NL</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">HIGH</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Zapier discloses breach of customer records and Zap configuration data via compromised employee account</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">73.5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">75</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">70</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">60</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">60</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Global IT services 60%; Energy services 40%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Identity and privileged access 75%; Data protection and DLP 70%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://brusiantsou.com/stories/vendor-release-automation/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Vendor release automation</a>
+
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">HIGH</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">New &#39;d0wnp0ur&#39; iOS exploit kit on hacked websites targets iPhones to steal session cookies</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">71.75</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">75</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">75</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">75</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">75</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Private banking 50%; Government 50%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Vulnerability and exposure management 70%; Identity and privileged access 65%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">BleepingComputer</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">MEDIUM</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Anthropic says Claude chat titles were unintentionally sent to fraud vendor Sift for over two years</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">54.0</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">60</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">65</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">45</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">45</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Global IT services 45%; Private banking 40%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">AI-assisted work and AI governance 85%; Data protection and DLP 70%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">The Hacker News</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">MEDIUM</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Dutch data protection authority says reported breaches caused by cyberattacks doubled to 5,000</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">53.0</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">80</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">5</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Government 35%; Global IT services 35%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Data protection and DLP 70%; Audit readiness, governance and risk 65%</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"></td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">No</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">
+</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://www.security.nl/posting/968301/AP+ziet+aantal+gemelde+datalekken+door+cyberaanvallen+verdubbelen+naar+5_000?channel=rss" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Security.NL</a>
+
+</td></tr></tbody></table></div>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Vulnerability watch</h2>
+
+
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:12px;"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">New KEV</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Vendor / product</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Added</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Due</th></tr></thead><tbody><tr><td colspan="4" style="padding:8px">None recorded.</td></tr></tbody></table></div>
+
+
+<p style="margin:10px 0">microsoft</p>
+
+
+<ul style="padding-left:20px;margin:10px 0"><li style="margin:6px 0">Entra ID<br><a href="https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Foxit Admin Console breached through cross-tenant flaw; Entra users told to revoke app secrets</a>
+
+</li></ul>
+
+
+<p style="margin:10px 0">ai</p>
+
+
+<ul style="padding-left:20px;margin:10px 0"><li style="margin:6px 0">Claude Code<br><a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Annual retrospective blog reviews 2026 LLM trends, including agents, AI-found vulnerabilities and cryptography claims</a>
+
+</li><li style="margin:6px 0">AI agent frameworks<br><a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Annual retrospective blog reviews 2026 LLM trends, including agents, AI-found vulnerabilities and cryptography claims</a>
+
+</li></ul>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Regulation and policy</h2>
+
+
+<p style="margin:10px 0">Europe</p>
+
+
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:12px;"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Regulation</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Nature</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Reported date</th><th style="text-align:left;padding:8px;border-bottom:2px solid #64748b">Sources</th></tr></thead><tbody><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">GDPR</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">enforcement</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Not stated</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://www.security.nl/posting/968302/Politie+getroffen+door+datalek%2C+stopt+tijdelijk+met+verwerken+van+sollicitaties?channel=rss" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Security.NL</a>
+
+</td></tr><tr><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">GDPR</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">enforcement</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere">Not stated</td><td style="vertical-align:top;padding:8px;border-bottom:1px solid #cbd5e1;overflow-wrap:anywhere"><a href="https://www.security.nl/posting/968301/AP+ziet+aantal+gemelde+datalekken+door+cyberaanvallen+verdubbelen+naar+5_000?channel=rss" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Security.NL</a>
+
+</td></tr></tbody></table></div>
+
+
+<h2 style="font-size:19px;color:#203758;border-bottom:2px solid #94a3b8;padding-bottom:7px;margin-top:28px">Other</h2>
+
+
+<ul style="padding-left:20px;margin:10px 0"><li style="margin:6px 0"><a href="https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Opinion: autonomous AI pentesting should focus on proof of exploit rather than vulnerability counts</a>
+</li><li style="margin:6px 0"><a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Annual retrospective blog reviews 2026 LLM trends, including agents, AI-found vulnerabilities and cryptography claims</a>
+</li><li style="margin:6px 0"><a href="https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html" style="color:#1d4ed8;text-decoration:underline;overflow-wrap:anywhere">Schneier&#39;s weekly squid post links research on prehistoric squid ancestors</a>
+</li></ul>
+
+
+</td></tr><tr><td style="padding:18px 20px;border-top:1px solid #cbd5e1;font-size:11px">SecDigest · Original-source links accompany each story. Relevance scores are analytical assessments. Case studies are anonymized; no client involvement is implied.</td></tr></table>
+</td></tr></table></body></html>
